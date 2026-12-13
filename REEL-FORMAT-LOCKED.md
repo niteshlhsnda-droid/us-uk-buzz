@@ -39,8 +39,15 @@ Audience is US + UK, so prime time is inverted vs India lanes:
 - **17:30 IST** — UK lunch / US morning
 - **00:30 IST** — UK evening prime
 - **06:30 IST** — US evening prime
-Cap **~4 posts/day** (breaking + trailer launches exempt). Poster cron
-ticks at the prime slots and is created **DISABLED with a launch guard** —
+**Target 10 posts/day** (founder order 13 Dec 2026 23:45 IST, superseding
+the earlier ~4/day cap; breaking + trailer launches exempt above 10).
+Slots IST: 00:30, 02:30, 04:30, 06:30, 08:30, 11:30, 14:30, 17:30, 20:30,
+22:30 (UK evening 00:30, US evening 06:30, UK lunch/US morning 17:30;
+IST is fixed so London/New York local times shift ~1h across DST — slots
+stay IST-anchored). ≥60–90 min spacing (these ticks are ≥2h apart).
+Pool <10 convertible stories = post what passes, never filler.
+Rate-limit/block = stop, no retries that run. Quality/HD/QC/verified
+gates unchanged. Poster crons are created **DISABLED with a launch guard** —
 the coordinator enables it only after handle rename/archive is confirmed.
 Do not post as any previous persona/handle.
 
