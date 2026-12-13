@@ -25,7 +25,7 @@ first, every story sourced and credited. Brand-neutral working name
 - `NEW-FORMAT.md` / `REEL-FORMAT-LOCKED.md` — reel + caption + QC rules:
   English narration, 2s hook, biggest face first, related HD pics AND
   HD video every reel (no HD = hold/drop), trailer-launch must-post,
-  US/UK prime slots IST (17:30 / 00:30 / 06:30), cap ~4/day.
+  target 10 posts/day, slots IST 00:30/02:30/04:30/06:30/08:30/11:30/14:30/17:30/20:30/22:30 (breaking/trailer exempt).
 - Poster cron stays DISABLED behind a launch guard until the coordinator
   confirms handle rename/archive. Site sync runs every 30 min (:10/:40).
 
