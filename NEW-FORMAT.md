@@ -52,10 +52,15 @@ prompt (question) → WhatsApp send line → rotating reason-to-follow →
 (photo/video sources). No credit anywhere else in the caption.
 
 ## 5. Pacing + slots (IST)
-US/UK audiences: **17:30 IST** (UK lunch / US morning), **00:30 IST**
-(UK evening prime), **06:30 IST** (US evening prime). Cap **~4/day**;
-breaking news and trailer launches are exempt and post promptly.
-Poster cron is created DISABLED behind a launch guard; coordinator
+US/UK audiences, **target 10 posts/day** (founder order 13 Dec 2026
+23:45 IST, superseding ~4/day): ticks IST **00:30** (UK evening prime),
+02:30, 04:30, **06:30** (US evening prime), 08:30, 11:30, 14:30,
+**17:30** (UK lunch / US morning), 20:30, 22:30. IST-anchored; London/
+New York local equivalents shift ~1h across DST. Ticks ≥2h apart
+(≥60–90 min spacing rule). Breaking news and trailer launches are
+exempt above 10 and post promptly. Pool <10 = post what passes, never
+filler. Rate-limit/block = stop, no retries. Poster crons are created
+DISABLED behind a launch guard; coordinator
 enables after handle rename/archive confirmation. Site sync every
 30 min at :10/:40 IST (staggered vs Patna :05/:35, Bollywood :15/:45,
 India World :25/:55).
