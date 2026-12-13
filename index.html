@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hollywood Buzz | US &amp; UK — Film, TV, Music, Sport, Celebrity</title>
+<meta name="description" content="US and UK entertainment buzz, newest first — film, TV, music, sport and celebrity stories with sources and credit on every card.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hollywood Buzz | US &amp; UK">
+<meta property="og:title" content="Hollywood Buzz | US &amp; UK">
+<meta property="og:description" content="US &amp; UK entertainment buzz, newest first. Every story sourced, credit on every card.">
+<meta property="og:url" content="https://niteshlhsnda-droid.github.io/us-uk-buzz/">
+<meta property="og:image" content="https://niteshlhsnda-droid.github.io/us-uk-buzz/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#081230">
+<link rel="icon" href="profile-logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">★</span>
+      <div>
+        <h1>Hollywood Buzz <span>| US &amp; UK</span></h1>
+        <p class="tagline">Film · TV · Music · Sport · Celebrity — newest first</p>
+      </div>
+    </div>
+    <div class="masthead-meta">
+      <span class="updated">Updated <strong id="last-updated">…</strong></span>
+      <span class="story-count" id="story-count"></span>
+      <span class="share-row" id="site-share"></span>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <section class="how" aria-label="How to read this page">
+    <p><strong>How to read this page:</strong> each story carries a genuineness badge based on <em>how many independent outlets</em> reported it —
+      <span class="badge b-verified">Verified</span> (3+ outlets),
+      <span class="badge b-corroborated">Corroborated</span> (2 outlets),
+      <span class="badge b-single">Single source</span> (1 outlet — treat with caution).
+      Region badges show where the story is buzzing: <span class="badge b-us">🇺🇸 US</span> <span class="badge b-uk">🇬🇧 UK</span> <span class="badge b-usuk">🇺🇸🇬🇧 US+UK</span>.
+      Corroboration is <strong>not</strong> proof a story is true. Always open the source links and judge for yourself.</p>
+  </section>
+  <section class="controls" aria-label="Filters">
+    <input id="search" type="search" placeholder="Search film, TV, music, sport, celebrity…" aria-label="Search stories">
+    <div class="chip-row" id="topic-chips" role="group" aria-label="Filter by category"></div>
+    <div class="chip-row" id="region-chips" role="group" aria-label="Filter by region">
+      <button class="chip active" data-region="all">All regions</button>
+      <button class="chip" data-region="US">🇺🇸 US</button>
+      <button class="chip" data-region="UK">🇬🇧 UK</button>
+      <button class="chip" data-region="US+UK">🇺🇸🇬🇧 US+UK</button>
+    </div>
+    <div class="chip-row" id="badge-chips" role="group" aria-label="Filter by genuineness">
+      <button class="chip active" data-badge="all">All badges</button>
+      <button class="chip" data-badge="verified">✓ Verified</button>
+      <button class="chip" data-badge="corroborated">◐ Corroborated</button>
+      <button class="chip" data-badge="single">○ Single source</button>
+    </div>
+  </section>
+  <main id="lead" aria-label="Top story"></main>
+  <main id="stories" aria-live="polite" aria-label="All stories"></main>
+  <p id="empty" class="empty" hidden>No stories match your filters.</p>
+  <footer class="site-footer">
+    <p>Hollywood Buzz | US &amp; UK · auto-generated static page · <a href="https://github.com/niteshlhsnda-droid/us-uk-buzz">source on GitHub</a></p>
+    <p class="fine">News, headlines, photos and thumbnails belong to their publishers; every card links out to the original sources and credits the outlet. Corroboration counts are a heuristic, not fact-checking. Nothing on this page is invented — every card links to real, retrievable sources.</p>
+  </footer>
+</div>
+<div id="modal-root"></div>
+<script src="app.js"></script>
+</body>
+</html>
