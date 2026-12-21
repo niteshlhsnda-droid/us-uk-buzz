@@ -1,24 +1,26 @@
 {
-  "generated_at": "2026-12-21 15:24 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-21 15:54 UTC",
+  "feeds_ok": 22,
+  "feeds_failed": [
+    "Google News — US Entertainment"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
-      "ok": true,
-      "items": 58,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:53 PM IST",
-      "newest_age_hours": 2.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Entertainment",
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:56 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_ist": "21 Dec 2026, 07:47 PM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -26,17 +28,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "21 Dec 2026, 09:17 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — UK celebrity",
       "ok": true,
-      "items": 58,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:28 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -44,8 +46,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:54 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "21 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -63,7 +65,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:24 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:56 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:58 AM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:03 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "21 Dec 2026, 08:18 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 4,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 91.2,
+      "newest_age_hours": 91.7,
       "error": null
     },
     {
@@ -107,8 +109,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:48 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "21 Dec 2026, 09:12 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -116,17 +118,17 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 09:24 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
       "ok": true,
-      "items": 79,
+      "items": 80,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:10 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "21 Dec 2026, 09:01 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -134,8 +136,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 09:14 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -144,7 +146,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:05 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -153,7 +155,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:41 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -162,7 +164,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:29 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -170,8 +172,8 @@
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:27 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 09:04 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -180,25 +182,25 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 32,
+      "items": 33,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:38 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "21 Dec 2026, 09:14 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 54,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -207,21 +209,21 @@
       "items": 44,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:41 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 08:54 PM IST",
-  "story_count": 37,
-  "us_count": 19,
+  "generated_at_ist": "21 Dec 2026, 09:24 PM IST",
+  "story_count": 35,
+  "us_count": 16,
   "uk_count": 13,
-  "us_uk_count": 5,
+  "us_uk_count": 6,
   "category_counts": {
-    "music": 3,
-    "celebrity": 7,
-    "film": 9,
+    "music": 2,
+    "sport": 14,
     "tv": 5,
-    "sport": 13
+    "film": 8,
+    "celebrity": 6
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -237,11 +239,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "The New York Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA?oc=5"
-        },
         {
           "outlet": "BBC",
           "type": "news",
@@ -308,155 +305,50 @@
           "url": "https://www.billboard.com/lists/frankie-valli-four-seasons-biggest-billboard-hits/"
         },
         {
-          "outlet": "Hollywood Life",
+          "outlet": "Rolling Stone",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUdRajZyZHdBTXR2Z1BKOF9vMTFPZEdZMmhrOE1HakNvZW4tV3dZcTVBQUdxYUJXZzJfbzZDWkRQS2F0Qkg1MmFtQUlmTEczTHdmMEZ1Y0lmNTE2MVZEajRfazhzVTJMSmZhQnA4RC14TVdtQjJNa29YTGUwTy0yR0tCY1A1UQ?oc=5"
+          "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/"
         }
       ],
-      "source_count": 11,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:48 PM IST",
-      "brief": "Inside Frankie Valli’s Multimillion-Dollar California Homes After Legendary Four Seasons Singer Dies at 92. Covered by 11 outlets, including The New York Times and BBC.",
-      "image_credit": "Deadline",
+      "published_at_ist": "21 Dec 2026, 09:24 PM IST",
+      "brief": "Inside Frankie Valli’s Multimillion-Dollar California Homes After Legendary Four Seasons Singer Dies at 92. Covered by 10 outlets, including BBC and Realtor.com.",
       "image": "images/inside-frankie-valli-s-multimillion-dollar-california-homes-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Deadline"
     },
     {
-      "id": "lance-henriksen-s-cause-of-death-updates-how-did-the-aliens-",
-      "headline": "Lance Henriksen’s Cause of Death Updates: How Did the ‘Aliens’ Star Die? - Hollywood Life",
+      "id": "man-united-latest-pochettino-responds-to-disaster-of-being-b",
+      "headline": "Man United latest: Pochettino responds to ‘disaster’ of being bottom at Christmas - The Independent",
       "summary": "",
       "date": "2026-12-21",
       "region": "US+UK",
-      "category": "celebrity",
+      "category": "sport",
       "topics": [
-        "celebrity"
+        "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NBC News",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzZaMnFadlRwRGd0RkhzajZ3UzlzVzJ2ajJZbnpCdkZjWjYtWHdKdGZtRk9EVWZtZ21Jd1YxSWIxZjkyWXlVRURNdnVQamFDR0VtdFpkdFhHblJ6X0pQNkRqMjAyZGhKbGVualpWYU9ybzlIWXlCZlkySy14bVpPdEsxWVVhcndkMjhCRDdjS2N3cF9hNVZJd0U4MjgxMGJxRURhQ2JZdHYtZzZpV0N3?oc=5"
+          "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal"
         },
         {
-          "outlet": "BBC",
+          "outlet": "The Independent",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYXRCdWFhMHRLdnRsMUxTWmI2WW5xM1ZtVy1BVE5Pc2pOV09yNEpVVklKM0ZTZ3lPRGRiUmktRnlvMFNJV21Ea3plRWdJcFpJSWVrZ3V0WlZEcDIxMUE?oc=5"
-        },
-        {
-          "outlet": "Hollywood Life",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGRTUHlMUllKY1pHakFJbksza0pMNmlfOHpKLXlhMm1wa3F6NFh2TEFwVUVpWTUteE1VeEtISVR2UWUtc3dHN3VsVlZLWFg2ejRBTG1vbk02NVpDYUl3cVZ1VDJlbTl1Z2I1S3QyTXVxd2VTcXZPSmRwOTdKWkpseWV4bTlaQVRBZDBSa3hpaGNHR0tj0gGaAUFVX3lxTE5lcE54dFMtcDNoV1pDaGNQOTZtdTdKZGMzY0dNelZ4WUMwd0xqcXZpY0k5bE54QkI3alI0U1NQR3NLMnVFbkhUdzZPX2FmeGlIOVcyek4zR2N1dTBkcWJSZ0RJRnlRb1dELUkwZ2tfbXk3MGRFSmUxc0FqNllGTmtTNTZPVGVBZHR0bnhZY3lVUV9vLUsxcE5XeXc?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdDh6UmpnVkYwd1VweU9ISnlKVm9YRF8talVkQlQyNDFCODlEdm11cmdRMWN0UTNHNnppNHhhaVhBbDBqS0lfSjAyeWRiUkdJdkZWOGwxOUszUUdlZmI1Q3k4MEl2Z3VJOFhMMHpJTW5jaVFDMlZBRmpVYnRtUWsxc3RRaw?oc=5"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:41 PM IST",
-      "brief": "Lance Henriksen’s Cause of Death Updates: How Did the ‘Aliens’ Star Die? Covered by 7 outlets, including NBC News and BBC.",
-      "image_credit": "Deadline",
-      "image": "images/lance-henriksen-s-cause-of-death-updates-how-did-the-aliens-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "minions-monsters-director-on-incorporating-1920s-hollywood-a",
-      "headline": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’ - Variety",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Vc3JTMG9iODRXa2h3YTlFRXFxRlNCbGJFcEpXWUJjZHBpdTlTdFRWMXZQSW1qRFRtQnVoQTlzOE1vT2xNeG9OdEdYNnI5Ry0xQ2Z3ZW10U01mZjNOVG5BcXhaSkpxb28?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3NYcW5GZVFjSXpXUVlpdFNIOTA1QVdHVGFXZndBRUVGbTRFQnJtcnlZVEYxNDlYR1dLWjM0OFdfTmZLbEphTHVhX0hVZEJMT1FKTENzYm93bEZNMGtqS3o3eS1XZDBYcGpNZnppbFNyMElLYWpITkFGQ2ZEanNvTXBPVHAtSXAyUEE?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/news/minions-monsters-director-hollywood-1236978583/"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2dvN1JKMjN2Z0hycUpWSVRJcVk4VHB5SDBjQnk0SXd2b2xtdWVsX05ZSUtCVlR6aW90WjA4bWROWDJzMkUzcTVGQ0hiSXhpVGNhNUFTeE9hMWxMRkJscXhUbWM0Q2N2bkRaMkJ3QzNsdHdiMFZoTVIzVF9PcVYwcjlLOFdCLXlURm5qT21oek1kclY4UlAxSWxZdTktZFJuYW5QaFhubk4zbmdtWS1aOWJCcFh0Z1ZpTUE?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 08:33 PM IST",
-      "brief": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’. Covered by IMDb and Variety.",
-      "image_credit": "Variety",
-      "image": "images/minions-monsters-director-on-incorporating-1920s-hollywood-a.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "jollywood-nights-entertainment-marvel-meet-greets-and-more-n",
-      "headline": "Jollywood Nights Entertainment, Marvel Meet & Greets, and More New Year's Eve Offerings at Disney's Hollywood Studios - WDW News Today",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The DIS",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzJKVEM3bVNhd2xNRTFnTXpNSndyajI2Q3BBbWFSZEZoTWJBQnhOZzMyc18tRG5HcUI5UUtrZkEwYVUxaHlwelh1QkhROXNDZDBlQUdhZlpPS1lMa1dxTGljdGFhSVJkd0RUaklRZm54enk0UXBvOHd1UUZoSkNCQkdfWUdFcDRiTjBhR0ZiMmtCclJONTNFMnBQMXZZSVhCNEdiaTA2Q1kxa1VEcG9QR0R6ZDl0YXU4TjFFQVpOM3VLUQ?oc=5"
-        },
-        {
-          "outlet": "WDW News Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3NYTklJbEVKQ1NIUTE2RGRaSTdXUTktellfcmdRSGliOTNHaDEzTHF4b1pGdy0tQmxLZUQwNW9GbGRqRnluZV8ydGxRclZqM2F5eDlNVGsyQUNfa28tZktyeXlWam5pdW43UF9kNjdUMFpKWGhyMmNxZVNzUG40XzRfekJGaG4yeGdYTUY5dWFXVS11NWhQRS16bG05LW96VHFYUFZ0YVBEOGMtS2JlbXRabExfSGtLTDlBUkdZdng5andYcW5FR0RRNmVUd1Q3ZlJvZQ?oc=5"
-        },
-        {
-          "outlet": "BlogMickey.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd05JaGl5NG5ROW5Xbk9RZm42VEdhTnU5NjRLRnNUTDVlRXlndFhxdU5ZUV9pT1BqeW1WLWtwSkFKdlhFUzUwcWRvc3hRSFB1U1R3cUY4TjVweGF4SzlvZWw2VVlrTjJxMzdTd012Rm9VX2NwdlVKQUx3ZmppTnYzQUZyUHJmTUtwSlE?oc=5"
-        },
-        {
-          "outlet": "WDWMagic",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQmFmYVczc3lwcWVkSkNtOGM3TFNIdGdvRDdrSjROdl9XcFBKR193Wlk5aktIZWhxa1BDeWZYMlpSVGI2Q2x6dTZZbGVPS1lzSEs1LTZUSXpkenl0Q0s2V3d0OEZYeWJoOVZDZFloc0hRazRrNFZuYlkxcmh4dWNCb2NhMU13Y2NOUEk4Qk1jaHFrTUwyWW9YY2lfU2hsUnRHY0doOWhXRFFvUDhreVo2cmphdkxjaFlzb2w5ZnMzY09uQUNnS3FkUnFad2piX0tuSzhXZTBPbEJFWURFZXJuZlFR?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:30 PM IST",
-      "brief": "Jollywood Nights Entertainment, Marvel Meet & Greets, and More New Year's Eve Offerings at Disney's Hollywood Studios. Covered by 4 outlets, including The DIS and WDW News Today.",
-      "image": "images/jollywood-nights-entertainment-marvel-meet-greets-and-more-n.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "published_at_ist": "21 Dec 2026, 09:14 PM IST",
+      "brief": "Man United latest: Pochettino responds to ‘disaster’ of being bottom at Christmas. Covered by ESPN and The Independent.",
+      "image": "images/man-united-latest-pochettino-responds-to-disaster-of-being-b.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "strictly-come-dancing-fans-couldn-t-help-but-share-in-the-jo",
@@ -526,9 +418,9 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjEzN1NPTDB3U2JVOWUyNHlmaFlrUVExcWw1cXZhZWVUMThZT3Q3RVByS1BJTVRuOUV4c1NEMzZxa1VpV2swNWR6RGZaWllvcGU4M3JqRXNkN1F4ZElPRFJRb2FmQ1BFaW1vaWY1ZUc0T25CMERpVmRvb3VMak9tU3Q2M3lzc0ZrOUJyeDNDMVJPQ1lHVGfSAZsBQVVfeXFMTVJzZzlLWm1lMS1Ya2J0WWNGT1FOWGY1WWk1aWIyd280SXl2akRkMU9rT0VNZGlPUGZTMVU4Tjlsa1RLQXhCelJHSDZsS1BFaXlNRHpqdk4tNnFsNkhnb1RYNmZ5YW45bVJXTGViSVFZeTdpc0pEak56d3hKSHhVSUw3dWoweWFFdXlueTBhenJkcE1OWGRsX1ZvdjA?oc=5"
         },
         {
-          "outlet": "London Evening Standard",
+          "outlet": "RTE.ie",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWd5MmpFam9DdEh0NFRSZTNBSFRsbmh3c25xNjVxOFNBOVRFNTExQWhadi04TXJFZkt2eTR4REVxdGRrX3RaNXg2N1RHZlpyei1xR3dORk51OVA3SFpsVGlhTE8tdFA4R1d0X05tU0Z5QnM5VzRjeUFkYjk3dWNkb2ZTMk5hTXJEdnh0aTB4MkJUbF81MVVOaWVhaC1JZFRNUVlGTEJsLUlfN0ZvOTlBNEFpb01XYVRCUUVFUURreDcwRldOSFdESXhnV0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGJEOW5KMVJWZDk5QmRzSFVTNGF5b3FrSUxSNGNTNTAzOG9aSU1BYlJYbmRoUjFuWDB2am5XUG5DRlh2ZWJxenM3Ym13cTJxMEIwMzhPUFlmV2NvMk1iX1pXN0huMGVicjJEMTVKd1lGSm9sZ0tPb1lPdG5VN1YwV0xKZ3RwRC1fUjNINS0zczRpZHI4aHVwSktMNEJHNWY1TlE?oc=5"
         },
         {
           "outlet": "AOL.co.uk",
@@ -566,11 +458,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWxGUHFsOWlwWWtxR3NYQ2kybGg5RFdNZWh6aWN0S2FfNEkyQnNveV9vY3NWM3FVMzhIdlpXQ09NWnJvZ2V3SXF6eVFJSjVNQkhXZktSaXhKWXdDNTZ1VDFWdlZURnhKXzJvNXZqOHRlRnpYdUY1OURiT1Rad1JKQ3kxZ2V5OE5PZVVJYURaMG9aUDV4RmRVMURnRWo5VzhXdk9IejRiWFpwcW9RRGFZNGx1SERVdnRCLXJmRTc0bUYtWUxfbzhVVHZaVEtKQ3lTRXJGSXB2VXdpVjRCbUZsZnFublhKRU0?oc=5"
         },
         {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORE5iYlFLTVg4Uzh6cjdYMlJwb0NEQ3dGSnZpeDlWaENtVW9UOGdLX1Q2OHczLUgtSVo4UXZiT3B3YUhLVVFLRzdmVU9ubmt0MkZZaTY5bF84YkttRU1TMHhHb0ZXbGJWQ00zNkFQN0dVNWMzMVQ5YURsN3NDT3Bzd05RRE45TzdhcVdtSzZTeG9RMnROdWNtZGR4TzgzUmViR21wdHZuOA?oc=5"
-        },
-        {
           "outlet": "Manchester Evening News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1JzbzJmcGRoQWxYR04zc0tiN08tQ1RaMUN3RHZvaHdpLWoyS0FtNXNtdjZURFhNeDZWaWlSNHRRLV8zenItRF9LbS0wc2VuQlg0NFBOcmgwWEx5eU5WS1RfWEkzejdmZ1MwM0lYc0pRdEhyS0t5NXR6UnN6dEw2NE50cXlScDZxYjZYT1lR0gGTAUFVX3lxTE0xTkdyWF9haTVGdkhGSXI0amUyVEtDZ0ZRRzRQWGwtdmFjVXFtZnpxY2tzTmROeFByWUlFaVZWejNIVlc3RmJDWG5TZWhaaVZtUlZ3a0gyY3BPcjRFU0FHd3ZIeGlXZzdOTm1xYjJIYXlMWjhmYTliM0tsNnRJek5aMy1ZdjFHek8wWE1sQnkzU0VsYw?oc=5"
@@ -586,6 +473,11 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdm1NUi11bUFCSUEzSVY3OFNRSmpYc2pSLUx1MlFKWTZjRHMxX280WFVVMi1hQmNsNk9YbkVFV0NBUjZUcXJpeE9RMHpYNTNuNmI2Si1DTUc3a0JEeDkwMzF5cTh4dHFmTWluQ3ZwZTQtN1I1MTNISjl5TUpOTjc0UHdnVjd1QWg3QWlNRTJrN2p6UXZ3RzRGTjJR0gGfAUFVX3lxTE9qNW0wbHhseHE1YjZ1bnQzUnpMQmxuWTVVQzFRbUluUkE1Wll2a0t6YmJpZGtmeVVvZDhjOFo3WFhsR1JBcEw0VlVmR2lIVVl2eGJ6TGRBbEdmaW1KWURUS0x5cG9QTjh1eHdWS3JqdmFGRHAwT1ItQ2FlWXplMXlvRHZSU3NhYWd4VjhWQmRSY2Z0VEFrb3Z6WFJrQU1tcw?oc=5"
         },
         {
+          "outlet": "Edinburgh Live",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUVJZkNCVDZYZWV2am00T1lWNzNHdklxTEMwZTNUeFVER2k1WThqcHJZaFRpcGd3cEpWd242Z3VMRWpQMXRmdWRFQnVLdFFNNktLbEs5azNMS3pPUl9oQm1mQklXSkVxYkh2cmxNbjlTSzhFc0cxdkI3bklOLWlHRFBCa09qeEpKN2I3Q3JPWUcwTzZSM1E?oc=5"
+        },
+        {
           "outlet": "London Evening Standard",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNm03ZU1hcE1qRkFvY1lCbWpYZERFN1V0OExhMVVib2JCaF9kdDNOUmJIU2pZUW5QbkF0YnJDZjlNendLZmcxd25wY1pWLWV0ZDFzSXl5OHZUSXNkWWJFZUVUM1A0OGVnZzZSdzc5MzVPM2lURXZuWnZCUjZ5SlZxYm1WTnBBcUZTS3ZrRlIxcXlLd0kwUkVVU3VfcDF5aDUwTjNDakY3dTVZX1l5eFNlekI5a0hvQzVv?oc=5"
@@ -596,21 +488,21 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDA2YjkyLURNNjY0R0I2NzJqd3VTX3ZDanMwMkYzc2ZISUI5U09sbEN3R29kM1g2MW14RHZEcWJJeF9jZ3lkSGdNQjFnMHRHdkxITkZpUDVuZkJKNXZLRFBENHMzNkF2MnFGNi0ydkwyZ3FTdTFnWTRiTTZGb2c1SFRJQXZaWTB4SW91a1BEUzV2MEHSAZgBQVVfeXFMT19hQk85U1ZsOUJVcUlpSnNFak1JcTNrV0NfOFFEdDV6UWktRlZwVWJLS0lkSU16ZENmcF84UG9wak83SjV6bjkwdkZUYkxneUZ5MzJiTXl0dVBTV1c4VGdqbmdUQ00yYm5tTkdpNGlQYmFnVTZ6dkVLWGFSZldVaElIcGE0WU5aQ2RiWHFTNXk2ckxoRl9EOWM?oc=5"
         }
       ],
-      "source_count": 15,
+      "source_count": 17,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:30 PM IST",
-      "brief": "Strictly Come Dancing fans couldn't help but share in the joy of Tabby Stoecker and Mark Karmilita as they were crowned the 2026 series winners 🏆\n\n#strictly. Covered by 15 outlets, including HuffPost UK and The Independent.",
+      "published_at_ist": "21 Dec 2026, 09:14 PM IST",
+      "brief": "Strictly Come Dancing fans couldn't help but share in the joy of Tabby Stoecker and Mark Karmilita as they were crowned the 2026 series winners 🏆\n\n#strictly. Covered by 17 outlets, including HuffPost UK and The Independent.",
       "image": "images/strictly-come-dancing-fans-couldn-t-help-but-share-in-the-jo.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "security-drag-ex-arsenal-and-tottenham-star-out-of-world-dar",
-      "headline": "Security drag ex-Arsenal and Tottenham star out of World Darts Championship - Daily Express",
+      "id": "nfl-star-loses-two-front-teeth-in-packers-victory-that-s-all",
+      "headline": "NFL star loses two front teeth in Packers victory - \"That's all he wants for Christmas\"",
       "summary": "",
       "date": "2026-12-21",
-      "region": "UK",
+      "region": "US+UK",
       "category": "sport",
       "topics": [
         "sport"
@@ -618,34 +510,29 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUZmY1VzWF8zbTZsVTNpWGxJY2RVdHVNT09nbng5QVJoSDZtWFhlRy1XNGVIX0ZyaDg0VktOdURfSk11Y0tSazVjeUg4bjd6U2h4alpTOFl2bk01cnUyREFINXA0cXkzOGJwTmlZdU0yME9pU2paZHFjNnl4LVdjU3lhQmZ2UQ?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "outlet": "Sky Sports",
           "type": "news",
-          "url": "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-rob-cross-archie-self-luke-humphries-and-nathan-aspinall-all-in-second-round-action-at-alexandra-palace"
+          "url": "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins"
         },
         {
-          "outlet": "Daily Express",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTFaYmhPbmYtZmtqTVB1T3pGcERVaGtLLVM3NHY2d3QxTXZkcVlaWmpaYWdEbmVndXlxSHZGS3pYY2tXTWU2TkNiNng2c2w4dzFXZnp2RWRubHJjeGhnMy1mVWhCdGFvZzhFdVU4dEdiN0pHaGhmNmtSZ0FnbTFMQWd2dHdxUHVKRkpYSDQ3ZEdDNmZyVkp3YdIBngFBVV95cUxORlZvUE1kVjFWS1dWMGtFSF9xc0hJaVk2a09yYjViVkx6NVZIS3pqeEQzY243aUdTS0FaUEJlUkdWa2dLdE9yNXB5eVQzU1RpVXZvR1BTdExVN25QNW11V3RoeWhHSHB5ejR6OWdMTU9OeExmWUxLU3hrRkJKNnBsMFdMR2FkTF9tMnVZcVhPWjVRYkhCM3pBQVQ2LWZhQQ?oc=5"
+          "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW8wSGRVRnFXY0dMYVh4SFRWZ2hhanNQYVIzMl9pUUFRRVF6RExNNEM5UV9fSG4xaUk1TTNiSk5tN200OWFlcEM4ZVlCRmV3ejlsY3lYTEM5eXZlam95TVllTXRzV0M2RFpTejVfLWZWZzlpSzhROU1JclgyYzVCR1BNYlVscVl4N3IySk43dVhvRU1ZZE0yd0xpQjI?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:27 PM IST",
-      "brief": "Security drag ex-Arsenal and Tottenham star out of World Darts Championship. Covered by 4 outlets, including NBA.com and BBC Sport.",
-      "image_credit": "BBC Sport",
-      "image": "images/security-drag-ex-arsenal-and-tottenham-star-out-of-world-dar.jpg",
-      "image_kind": "photo"
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 09:12 PM IST",
+      "brief": "NFL star loses two front teeth in Packers victory - \"That's all he wants for Christmas\". Covered by Sky Sports and ESPN.",
+      "image": "images/nfl-star-loses-two-front-teeth-in-packers-victory-that-s-all.jpg",
+      "image_kind": "photo",
+      "image_credit": "Sky Sports"
     },
     {
       "id": "blame-it-on-rome-teaser-the-times-of-india",
@@ -722,6 +609,11 @@
         {
           "outlet": "IGN India",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUY0xwX0ZLdlAxMW9kYlpCMHBzcXI5ZWdhV3dWTWlXTHVCSGI3QWw0cUVYUkZKTERnZm5xbWxaX0dEM3VKWG1kamRkWkRHY0g4TGRSbHpUbVZKbmotaTJRUE1rTEtkQnlHTVBWVDV0X0NaZExnOE5hZTNOMA?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OemkyZEROOGFMVDhBdERoa2lKVkpTeXZROFE1SFlnb3JoT3dIdldvVHBnQjVsb08zRlY2UnFUMzUtSjExaDhsdlVHZ3N1R1VGN1lKci1mWDAzLUNZMHBET3NVWDBYYXBjVjNXamJiaXhDQ3I0R2lKbg?oc=5"
         },
         {
@@ -758,11 +650,117 @@
       "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:10 PM IST",
+      "published_at_ist": "21 Dec 2026, 09:01 PM IST",
       "brief": "Blame It On Rome Teaser​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 8 outlets, including IMDb and Oh No They Didn't!.",
       "image": "images/blame-it-on-rome-teaser-the-times-of-india.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
+    },
+    {
+      "id": "minions-monsters-director-on-incorporating-1920s-hollywood-a",
+      "headline": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’ - Variety",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Vc3JTMG9iODRXa2h3YTlFRXFxRlNCbGJFcEpXWUJjZHBpdTlTdFRWMXZQSW1qRFRtQnVoQTlzOE1vT2xNeG9OdEdYNnI5Ry0xQ2Z3ZW10U01mZjNOVG5BcXhaSkpxb28?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3NYcW5GZVFjSXpXUVlpdFNIOTA1QVdHVGFXZndBRUVGbTRFQnJtcnlZVEYxNDlYR1dLWjM0OFdfTmZLbEphTHVhX0hVZEJMT1FKTENzYm93bEZNMGtqS3o3eS1XZDBYcGpNZnppbFNyMElLYWpITkFGQ2ZEanNvTXBPVHAtSXAyUEE?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/minions-monsters-director-hollywood-1236978583/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 08:33 PM IST",
+      "brief": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’. Covered by IMDb and Variety.",
+      "image": "images/minions-monsters-director-on-incorporating-1920s-hollywood-a.jpg",
+      "image_kind": "photo",
+      "image_credit": "Variety"
+    },
+    {
+      "id": "jollywood-nights-entertainment-marvel-meet-greets-and-more-n",
+      "headline": "Jollywood Nights Entertainment, Marvel Meet & Greets, and More New Year's Eve Offerings at Disney's Hollywood Studios - WDW News Today",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The DIS",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzJKVEM3bVNhd2xNRTFnTXpNSndyajI2Q3BBbWFSZEZoTWJBQnhOZzMyc18tRG5HcUI5UUtrZkEwYVUxaHlwelh1QkhROXNDZDBlQUdhZlpPS1lMa1dxTGljdGFhSVJkd0RUaklRZm54enk0UXBvOHd1UUZoSkNCQkdfWUdFcDRiTjBhR0ZiMmtCclJONTNFMnBQMXZZSVhCNEdiaTA2Q1kxa1VEcG9QR0R6ZDl0YXU4TjFFQVpOM3VLUQ?oc=5"
+        },
+        {
+          "outlet": "WDW News Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3NYTklJbEVKQ1NIUTE2RGRaSTdXUTktellfcmdRSGliOTNHaDEzTHF4b1pGdy0tQmxLZUQwNW9GbGRqRnluZV8ydGxRclZqM2F5eDlNVGsyQUNfa28tZktyeXlWam5pdW43UF9kNjdUMFpKWGhyMmNxZVNzUG40XzRfekJGaG4yeGdYTUY5dWFXVS11NWhQRS16bG05LW96VHFYUFZ0YVBEOGMtS2JlbXRabExfSGtLTDlBUkdZdng5andYcW5FR0RRNmVUd1Q3ZlJvZQ?oc=5"
+        },
+        {
+          "outlet": "BlogMickey.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd05JaGl5NG5ROW5Xbk9RZm42VEdhTnU5NjRLRnNUTDVlRXlndFhxdU5ZUV9pT1BqeW1WLWtwSkFKdlhFUzUwcWRvc3hRSFB1U1R3cUY4TjVweGF4SzlvZWw2VVlrTjJxMzdTd012Rm9VX2NwdlVKQUx3ZmppTnYzQUZyUHJmTUtwSlE?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 08:30 PM IST",
+      "brief": "Jollywood Nights Entertainment, Marvel Meet & Greets, and More New Year's Eve Offerings at Disney's Hollywood Studios. Covered by 3 outlets, including The DIS and WDW News Today.",
+      "image": "images/jollywood-nights-entertainment-marvel-meet-greets-and-more-n.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "world-darts-championship-live-gawlas-leads-manby-with-cross-",
+      "headline": "World Darts Championship LIVE! Gawlas leads Manby with Cross up next",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-rob-cross-archie-self-luke-humphries-and-nathan-aspinall-all-in-second-round-action-at-alexandra-palace"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 08:27 PM IST",
+      "brief": "World Darts Championship LIVE! Gawlas leads Manby with Cross up next. Covered by BBC Sport and Sky Sports.",
+      "image_credit": "BBC Sport",
+      "image": "images/world-darts-championship-live-gawlas-leads-manby-with-cross-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "tiger-woods-tmrw-sports-closes-series-b-fundraising-round-th",
@@ -777,6 +775,11 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalF0Mjd4dExock1vZmY3VVNXV1liVWNLSjRTY1d3TlVyaFVPQ1hPbTRSZHdBSlNrbzlrb0MxbTZsYzFnYXlaQ0xuOE5IaEdQRUpUT3ZHaVJaTlFvLVFYWFdua0pJTGZfelhvdl9NMXpXbGhQckN4WjhtZjdxY3NzYnU1V2ZJMmpod0dVNmlfbklPMnZJYmZQZXJOWWJuTUhsdDhNMVBIRDNNeHdfVGxsakJEM3lHWGZKVXBNT1E0TFM?oc=5"
+        },
+        {
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/"
@@ -790,148 +793,11 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 08:06 PM IST",
-      "brief": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion. Covered by Variety and Hollywood Reporter.",
+      "published_at_ist": "21 Dec 2026, 08:07 PM IST",
+      "brief": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
       "image": "images/tiger-woods-tmrw-sports-closes-series-b-fundraising-round-th.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
-    },
-    {
-      "id": "overnight-101-freeway-closures-planned-in-hollywood-area-myn",
-      "headline": "Overnight 101 Freeway Closures Planned in Hollywood Area - MyNewsLA.com",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "MyNewsLA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDVtRjV0bGFmNHhiSGtvUmNJTjQ4RXlnbGtyWDdiVFJlZEJOdS1sUGx3SzBXZ2xHdUZlTDF6b2FCSm1qdms4dXYxZmZLUkRMMkg5a1phVC1sVGR3elhJX1RoaGpPTWlVVEt2WUp2UF95eVhIZGw2aWFLRzMtRHBoQnp2Q1pFektfM01iSnV6andnZHFzUHBmTVRn?oc=5"
-        },
-        {
-          "outlet": "Spectrum News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDFwU2ljNk9Kakg1ZEtHV0dYeTBVd0EzSzM5UDdCYnRia1p1cE85aThiZUJLRENtRU9ROVZGUmxjb29XVVJPcWR3ZGh4MzNldVhHYXVxQjEwYWZIUk9FaTFhamRWZmxnUkk4dkoyZ0c0SUxZM1dld21TZzY1a3BIVEF0a1lBOFV1anRXTnE5cVJLLWkwMWJwUWZDRVhleVMwaTJYQWhVM2NUaVVSYnc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:54 PM IST",
-      "brief": "Overnight 101 Freeway Closures Planned in Hollywood Area. Covered by MyNewsLA.com and Spectrum News.",
-      "image": "images/overnight-101-freeway-closures-planned-in-hollywood-area-myn.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o",
-      "headline": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start - NFL.com",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWhPb1EzTjJ3SEtjNklUTm8zSGpiN1Z4NnFEUUhza1BEQy1ObFpTZC1JWDctOWxOZVBjTGcyaWp1UVdBV2xaMGF0MHc5bVQ2YXBKUUExRWZESVlKNVV5RzNtLUtTQm40ZmpEa0padEhhMmZBdHdnVzZOYVdGUmZmY05SLTlKcjZqX3lIcDdlVTZ4aERuZ3NZ?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain"
-        },
-        {
-          "outlet": "PhillyVoice",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55OU1NUldEd0RTOUJUT0hVbFJMa0VBazI5cjFlRnlDQlBWdF94cEs0QnpvemxJdTRVNkYyUVZPejFkcXp2S19CUzJ1Nm5rTmlBQTZmNW5ralF0cGtmTXZDOFhjVVYyeGlCY2xrRUg2MkdiVG1TekN3?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 07:52 PM IST",
-      "brief": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start. Covered by 3 outlets, including NFL.com and ESPN.",
-      "image": "images/report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "nfl-star-loses-two-front-teeth-in-packers-victory-that-s-all",
-      "headline": "NFL star loses two front teeth in Packers victory - \"That's all he wants for Christmas\"",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW8wSGRVRnFXY0dMYVh4SFRWZ2hhanNQYVIzMl9pUUFRRVF6RExNNEM5UV9fSG4xaUk1TTNiSk5tN200OWFlcEM4ZVlCRmV3ejlsY3lYTEM5eXZlam95TVllTXRzV0M2RFpTejVfLWZWZzlpSzhROU1JclgyYzVCR1BNYlVscVl4N3IySk43dVhvRU1ZZE0yd0xpQjI?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:52 PM IST",
-      "brief": "NFL star loses two front teeth in Packers victory - \"That's all he wants for Christmas\". Covered by Sky Sports and ESPN.",
-      "image": "images/nfl-star-loses-two-front-teeth-in-packers-victory-that-s-all.jpg",
-      "image_kind": "photo",
-      "image_credit": "Sky Sports"
-    },
-    {
-      "id": "steelers-players-air-frustrations-with-game-planning-and-cul",
-      "headline": "Steelers players air frustrations with game planning and culture after tying the Ravens - Pittsburgh Post-Gazette",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
-        },
-        {
-          "outlet": "Pittsburgh Post-Gazette",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOanVLMGJhbXY1T1lpel9rYU5wSFFxckxHRUtaRnRZNTJMS3NuQVl4bzhueWpTeWwzbGZWTG5LbXlwMHFvLW53VXpyTXhkSkVXbU44U28wRDBxaUQ4eTFYLXc0QmpLRnRpWEItbmljX1lraHZPQlpHTGt1c25YR2xyZmVObXNDR0tfaWkxLUtScGthd2FwQnhTMjBxNlo4YVNNXzZxZENIOFJyandZ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:52 PM IST",
-      "brief": "Steelers players air frustrations with game planning and culture after tying the Ravens - Pittsburgh Post-Gazette. Covered by ESPN and Pittsburgh Post-Gazette.",
-      "image": "images/steelers-players-air-frustrations-with-game-planning-and-cul.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "how-robert-pattinson-conquered-hollywood-one-weird-move-at-a",
@@ -1030,6 +896,11 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXUzY01maWJfOEhmS0J4cmxkMUlGNGY1V2lGRlBLWUdaUzVmZ0ktR203Slk3MktGRVBaOGh2MDNxOU11Z0JTUm5zY1A0VzJLXzgzNU9xWmRzcEFUNGoxLWZ3NHJqWEVXdWx1c1ZMMWgzUGR6czRUa0txcmRpMk1BWTRqdXBJV2RhX3ZnQVd3?oc=5"
         },
         {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTUxZYXNOZ2JRcmRLMlZpenBBSHRCSkNMOWg3ZGtBYmZFNzN4S1hEN2J0SVFVaHNrc1lGSmxDMmJBRHZaUDNKZThXWTR2Yy1PUHlKRnQ3MVlmVmtLb1lLNDMtNnlWcTBNTVdySzNmUGdEZ3pBeTNCXzVZcWwyN01FV1JELVhGZWNLV2c?oc=5"
+        },
+        {
           "outlet": "The Irish News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVEVQSHVoX0FjNmx4T1NpWTk0TkhCWVIyOVlHUGlTM0t4OHRuR2NXc3h2YTVsb3E4NndrdHVfQzBSbmJ1Nnl5ay1TLWlMOTRVUWxBd1hOekhhbUlKM2hpVEdfVlJwanZFNDZnSjZzWFZualVvVVN5a1RyRENDQnBQREdtT1IzTnF1ZzhJWmlqUHIxUEFTQUtxRi16TWtrWEZ6VFlEOTRscy1hUXBEZ3B1SzJVaGgyLUl0VTJZMlZyWlFEb29XNFRKdjJHX3pRZ2RiX19qRERBcEpfb0U?oc=5"
@@ -1076,7 +947,8 @@
       "published_at_ist": "21 Dec 2026, 07:28 PM IST",
       "brief": "Tina Daheley announced as new BBC Breakfast host after Naga Munchetty’s exit. Covered by 9 outlets, including BBC and AOL.co.uk.",
       "image": "images/tina-daheley-announced-as-new-bbc-breakfast-host-after-naga-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "strictly-winner-tabby-appears-on-this-morning-without-mark-a",
@@ -1148,36 +1020,50 @@
       "image_credit": "Billboard"
     },
     {
-      "id": "indian-sneaker-festival-apologizes-after-rogue-drone-dings-c",
-      "headline": "Indian Sneaker Festival Apologizes After Rogue Drone Dings Chainsmokers’ Drew Taggart in the Dome During Set: ‘We are Deeply Sorry’",
+      "id": "lance-henriksen-dies-millennium-aliens-right-stuff-actor-was",
+      "headline": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
       "summary": "",
       "date": "2026-12-21",
-      "region": "US",
-      "category": "music",
+      "region": "US+UK",
+      "category": "celebrity",
       "topics": [
-        "music"
+        "celebrity"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Deadline",
+          "outlet": "BBC",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTm1RSmtCVGJLa3ZQT2E1WjRhX0gxRnMwTEJORjhCbEVEa3pDbmJoenF1UjBGNllCWU95UWMzSFJUcTk0TTJMSjV2VzVDY1VUWV9BVnI1VEtVdzBYVTRpVzl4aFFwZXB4bDJDNjdEOE0wOVljWExhS3ZOZ00xTDN2Y3RLSjhfUTk3ZHZGMHRxTVpVenNaZkdVS2pFQ1duMzA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYXRCdWFhMHRLdnRsMUxTWmI2WW5xM1ZtVy1BVE5Pc2pOV09yNEpVVklKM0ZTZ3lPRGRiUmktRnlvMFNJV21Ea3plRWdJcFpJSWVrZ3V0WlZEcDIxMUE?oc=5"
         },
         {
-          "outlet": "Billboard",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://www.billboard.com/music/music-news/chainsmokers-apology-indian-sneaker-festival-drone-taggart-1236410962/"
+          "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdDh6UmpnVkYwd1VweU9ISnlKVm9YRF8talVkQlQyNDFCODlEdm11cmdRMWN0UTNHNnppNHhhaVhBbDBqS0lfSjAyeWRiUkdJdkZWOGwxOUszUUdlZmI1Q3k4MEl2Z3VJOFhMMHpJTW5jaVFDMlZBRmpVYnRtUWsxc3RRaw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:24 PM IST",
-      "brief": "Indian Sneaker Festival Apologizes After Rogue Drone Dings Chainsmokers’ Drew Taggart in the Dome During Set: ‘We are Deeply Sorry’. Covered by Deadline and Billboard.",
-      "image": "images/indian-sneaker-festival-apologizes-after-rogue-drone-dings-c.jpg",
-      "image_kind": "photo",
-      "image_credit": "Billboard"
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 06:31 PM IST",
+      "brief": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86. Covered by 5 outlets, including BBC and Deadline.",
+      "image": "images/lance-henriksen-dies-millennium-aliens-right-stuff-actor-was.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "u-k-court-rejects-performers-union-equity-s-bid-to-label-cas",
@@ -1210,82 +1096,6 @@
       "image": "images/u-k-court-rejects-performers-union-equity-s-bid-to-label-cas.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
-    },
-    {
-      "id": "premier-league-reaction-live-man-utd-bottom-at-christmas-ars",
-      "headline": "Premier League reaction LIVE: Man Utd bottom at Christmas; Arsenal six points clear at top - BBC",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA G League Stats",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zRVNjbWlDOFBYOFk0WUJ1QVYxSm1nSVQ3NnNmMGVEN3JqdTNqMlFYYVdtWXVIUE9EZFFEOFpzYVFVVVJTcThuMU8wcHJNRGhJTnRzR1FXc2RrZUVjUGpzMzR1WWJmQQ?oc=5"
-        },
-        {
-          "outlet": "NBA G League Stats",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rYzBDdnFoVW9EbG1wLXh5MXp3c2RSMzlGajNHenBBVm1wUDdlV0JIQVlOSlNmSTJtSUxPYTh4STA2bkJuWlpRU0UtZGVsdkwtSEQ3ZGFGbmk5bnZnRlFCTENOR2E?oc=5"
-        },
-        {
-          "outlet": "NBA G League Stats",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aaFA2MmlUamZyYnc1clIzSTUzZlplN3hsRUo5Yjc1bmJ0R1lJS3pUcVk1SGp6Sm80M0cwWTFacjljQ05xQ1hZOGhTRzdVeFAxQUg3R2NKYU1iMEFDY2JXVk9kTQ?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0JxMDlMVWpocjA5eDdsNTJQLS03a3JmZml0c0N0RkpzOHNibnJLY1pOVDA3N2QwTFluRm4wSkN3eXBTMUVqakU2UQ?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkd1clN3dXo4Sm9PV0FJaTR2SWdmb1FDWklyNDFnenljUWhOWXpsd3plUENFSEExa0dQV2NOZHFEQ1NHNWo0Y2hHMkJoOG9oOEw1bnd3RG81YnhiZ2VkbnZJOWI5RnJ6amhpQ2JVZnJzNzkyTnNHaGJVbk4wSE14dmNJSjBNV2RTZnNF?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGRyeU5vVXJBc1laWWFHODZNWnY0ZTZVMXQ2LXRfX2dDNlNXeWEtTDBiSl9IcGNuY0l3SE5QWUhVZXp2YW5hT3A0b0E1cUJMWFRmZ3BJTkJidHVjc01SUzRsRFZYWmFiUUVqbGlyM2IxSnBTTUg5aDNjdWxvcGVVY2xOWEw1SGZV?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHTzg0YndZc0ZnUlBERHJOSzN1VEFUMmFpeUF6Yjh3cEQzbmxZLVZhWUlwejcwdDA2dVIyTDNZVmhtTVlzN0xwME9Ncm9kZ3VERFduUE1QMmNicGpTR2UxWWpZVzU5YUtmQkhFQ3JFNA?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50YXJ2NExFMFJYaWNKNnZQeVNSQzVDd3RZeGNlNm5DOVBJMWJYSV9TdjhXbnNHTWNWblZZTzM4OURnYWEydi05RWR0U0JOa0N6OE04YW9PYWhBSGcxbEpOTEw4UVJTNVUwNTktaGFaY1ZBMTd0eGFSanJXUlE?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2SzN3M3JhQi1iaGxqZnYwZ2pPNDJiRlJTSExmVHU2R0JKcXp0RGs3YWdsTUlmTXpZTGM3MVViVnpOTE1hUlJxYjNvaEZPVmNEcU1xSHJUU1BGTnlycjhvOXFPTnlRY1Y5aDIzZnhJTGxEVmJRUkxSRQ?oc=5"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHd3ZVpSUzdjUTV1d0hiTkJpSHpLbkd4eDdKcy1adzlabTZxUlpCR0I1RVdrTnNJd1BVV1ZubVgtTXdZTE8ydWZsRWM2ZVA5XzVpN280Qkc5WHQzVVkyVGRWb3RhNDNQRU9xZHo5ZzBvMXlvYjJMTkNKTnVtYV9zTmxZMlQ3THA4SV9wTi1HSXhxZ1RIN2tpSUliNThXRlg3QXRLdVBYOGluc055UTNVUlEyYUFmUHhKNGRz0gHAAUFVX3lxTE5CNWRkM1hRbHRCX1JJOGQ4cmQyQTlwVG05WDJmY0l4ZkxoSlAzZ1lOUkJubG5JNVNzUGZkTGJlR0xfdFh0Mmtfa0FFSHVLMmwtclN2UTI3d2lLanhZV205aXRoLXdXdkxsdEoxc1FYcUxWYlNISS1maDAwSnA4cG4zVVdfM3h2RElTa0pNREdSa29ma2NhODB6NWwxZldzdmpyTEczeHI5TTBBcmRmNFlfd2ZvTm1BQWljRHJzUnZIUA?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 05:16 PM IST",
-      "brief": "Premier League reaction LIVE: Man Utd bottom at Christmas; Arsenal six points clear at top. Covered by 5 outlets, including NBA G League Stats and Premier League.",
-      "image": "images/premier-league-reaction-live-man-utd-bottom-at-christmas-ars.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "golden-state-warriors-faherty-warriors-collection-warriors-f",
@@ -1388,7 +1198,110 @@
       "published_at_ist": "21 Dec 2026, 03:42 PM IST",
       "brief": "Alien star Sigourney Weaver reveals surprise move to become British citizen before Christmas. Covered by 5 outlets, including The Independent and Us Weekly.",
       "image": "images/alien-star-sigourney-weaver-reveals-surprise-move-to-become-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "i-felt-i-was-representing-all-girls-life-as-a-female-premier",
+      "headline": "'I felt I was representing all girls' - life as a female Premier League official",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US+UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NBA G League Stats",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zRVNjbWlDOFBYOFk0WUJ1QVYxSm1nSVQ3NnNmMGVEN3JqdTNqMlFYYVdtWXVIUE9EZFFEOFpzYVFVVVJTcThuMU8wcHJNRGhJTnRzR1FXc2RrZUVjUGpzMzR1WWJmQQ?oc=5"
+        },
+        {
+          "outlet": "NBA G League Stats",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rYzBDdnFoVW9EbG1wLXh5MXp3c2RSMzlGajNHenBBVm1wUDdlV0JIQVlOSlNmSTJtSUxPYTh4STA2bkJuWlpRU0UtZGVsdkwtSEQ3ZGFGbmk5bnZnRlFCTENOR2E?oc=5"
+        },
+        {
+          "outlet": "NBA G League Stats",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GT2VHa0VfczllN2Q5VW1sNjA4Y1BCQVYtM2VhU0RHZEtzS0hkeV9QQnRtcG5jd2xXN1JGSGplYXRtVngxZTdUMmpVeElFbkNEMG9Va0RzdTFEZ2xXR040NVJaLUd5bFVRaU0w?oc=5"
+        },
+        {
+          "outlet": "NBA G League Stats",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aaFA2MmlUamZyYnc1clIzSTUzZlplN3hsRUo5Yjc1bmJ0R1lJS3pUcVk1SGp6Sm80M0cwWTFacjljQ05xQ1hZOGhTRzdVeFAxQUg3R2NKYU1iMEFDY2JXVk9kTQ?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0JxMDlMVWpocjA5eDdsNTJQLS03a3JmZml0c0N0RkpzOHNibnJLY1pOVDA3N2QwTFluRm4wSkN3eXBTMUVqakU2UQ?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkd1clN3dXo4Sm9PV0FJaTR2SWdmb1FDWklyNDFnenljUWhOWXpsd3plUENFSEExa0dQV2NOZHFEQ1NHNWo0Y2hHMkJoOG9oOEw1bnd3RG81YnhiZ2VkbnZJOWI5RnJ6amhpQ2JVZnJzNzkyTnNHaGJVbk4wSE14dmNJSjBNV2RTZnNF?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGRyeU5vVXJBc1laWWFHODZNWnY0ZTZVMXQ2LXRfX2dDNlNXeWEtTDBiSl9IcGNuY0l3SE5QWUhVZXp2YW5hT3A0b0E1cUJMWFRmZ3BJTkJidHVjc01SUzRsRFZYWmFiUUVqbGlyM2IxSnBTTUg5aDNjdWxvcGVVY2xOWEw1SGZV?oc=5"
+        },
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50YXJ2NExFMFJYaWNKNnZQeVNSQzVDd3RZeGNlNm5DOVBJMWJYSV9TdjhXbnNHTWNWblZZTzM4OURnYWEydi05RWR0U0JOa0N6OE04YW9PYWhBSGcxbEpOTEw4UVJTNVUwNTktaGFaY1ZBMTd0eGFSanJXUlE?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2SzN3M3JhQi1iaGxqZnYwZ2pPNDJiRlJTSExmVHU2R0JKcXp0RGs3YWdsTUlmTXpZTGM3MVViVnpOTE1hUlJxYjNvaEZPVmNEcU1xSHJUU1BGTnlycjhvOXFPTnlRY1Y5aDIzZnhJTGxEVmJRUkxSRQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 03:14 PM IST",
+      "brief": "'I felt I was representing all girls' - life as a female Premier League official. Covered by 3 outlets, including NBA G League Stats and Premier League.",
+      "image": "images/i-felt-i-was-representing-all-girls-life-as-a-female-premier.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "new-zealand-secure-famous-last-gasp-test-win-over-injury-rav",
+      "headline": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia - The Guardian",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3NYZTV6aVZ0RFhVZ1VXZkp3TjhUb2t0VnF6bS1pbXNOazVReHRCc0ZUTUpMYUJqWHJ1dlNfZ21yUlVyNTI2dlpMSktfbklQOEVCc2ZWNGtsNC1GYTlucVc1a3NlbEFLY3QtY1VkTDRhY0ZLTU1QaWNrUzA5REc3RUt3R1NCdkM3ZDNqQ2pjNWV1Q0ZUQUdQeGw3WQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 03:11 PM IST",
+      "brief": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia. Covered by BBC Sport and The Guardian.",
+      "image": "images/new-zealand-secure-famous-last-gasp-test-win-over-injury-rav.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "strictly-s-cach-mercer-and-maddie-ingoldsby-fuel-romance-rum",
@@ -1460,38 +1373,6 @@
       "image_credit": "BBC Entertainment & Arts"
     },
     {
-      "id": "new-zealand-beat-australia-in-test-for-first-time-in-15-year",
-      "headline": "New Zealand beat Australia in Test for first time in 15 years after tense finish",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/cricket/news/12040/13626368/new-zealand-claim-first-first-test-win-against-australia-in-15-years-with-77-run-victory-in-adelaide-after-tense-finish"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Yc1RTNnFybE51NkFQSHRKOEZ6aWtMOG5tOUlJLS1DMlRYOXdDcG0tR2xEUnhNNGtmaHh6SzJrUUVla0x5SktFVE5DYmRLTGM1TnhXOXhTSjVxV1lybkJwei1jZTlEeEk?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 02:15 PM IST",
-      "brief": "New Zealand beat Australia in Test for first time in 15 years after tense finish. Covered by Sky Sports and BBC.",
-      "image": "images/new-zealand-beat-australia-in-test-for-first-time-in-15-year.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "challenge-of-called-foul-spurs-pelicans-official-nba",
       "headline": "Challenge of Called Foul: Spurs @ Pelicans - Official NBA",
       "summary": "",
@@ -1552,7 +1433,8 @@
       "published_at_ist": "21 Dec 2026, 12:21 PM IST",
       "brief": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30. Covered by Sky Sports and NBC Sports.",
       "image": "images/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-ra.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "slow-horses-actor-sir-jonathan-pryce-says-dementia-diagnosis",
@@ -1652,43 +1534,8 @@
       "published_at_ist": "21 Dec 2026, 10:16 AM IST",
       "brief": "Lions inactives: Who’s in, who’s out vs. Vikings. Covered by NFL.com and Pride Of Detroit.",
       "image": "images/lions-inactives-who-s-in-who-s-out-vs-vikings-pride-of-detro.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "baltimore-ravens-vs-pittsburgh-steelers-live-score-and-stats",
-      "headline": "Baltimore Ravens vs. Pittsburgh Steelers Live Score and Stats - December 20, 2026 Gametracker - CBS Sports",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VT2x0RjY5OTNnVVhuQ3lJZW1XWTVoMGh4bkhQRjQyZHdUMHVUUkItZG9WeWRab1RhM0hORXhzQldvNV9WTzJZVVh3U2R3T1pNaG1MWFJ0WGhkWnYzU3cwMzhJeXFjb1Z3T1FucA?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11c216SDNYTm1YUjJZR21OTjRQc0dfdDc5YjdKczRGSm1HYWJhYzVPWFI0dFh0VlVNV1NjZTVBUGFjb09QNGpWOHJJS1VDeEFFX1dQZDZ4aU1vSkE4SHpwWEZqTjVTVGJ4RzVRMHVfXy10TVl2Uzc4Vw?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMOFQwWkJPbFg3MzRIT3RYR3IyV0d0MGNnTExvVTBfVW0tNnMwVnc3MjBhblVJQ3p4T29mVDM2b040eE9PeGYzR3R3eXdKTlEtQzU4V2ZZM3d5Q3VDWExsaU5QdWNjNng1RzlSU2ZaS1YwTmxsMEV6bW9sM24?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 08:41 AM IST",
-      "brief": "Baltimore Ravens vs. Pittsburgh Steelers Live Score and Stats - December 20, 2026 Gametracker. Covered by NFL.com and CBS Sports.",
-      "image": "images/baltimore-ravens-vs-pittsburgh-steelers-live-score-and-stats.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "blake-ritson-talks-the-gilded-age-season-4-surprise-ending-f",
@@ -1702,11 +1549,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUHhQLUZoMEdiQm5SOVFzZUR0alB1UkE4RFMwQlJmRE9GUnVnTmR5WUh5eVhPQ0czQ2tCcXJGYjdSU1hyaXd4TWR1bkdwb0NUTXhWdlZxWThYaDJYeXFvVnYyc1M5N1NjVjRWakZuTVZCVElqakxCMV9mMl9tdi1wZFljcEZ1MXpTLWxyd1Zkcy16ZmZMN19KV1h3?oc=5"
-        },
         {
           "outlet": "Deadline",
           "type": "news",
@@ -1758,6 +1600,69 @@
       "image": "images/2027-nfl-draft-order-after-week-15-dolphins-chargers-game-in.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o",
+      "headline": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start - NFL.com",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWhPb1EzTjJ3SEtjNklUTm8zSGpiN1Z4NnFEUUhza1BEQy1ObFpTZC1JWDctOWxOZVBjTGcyaWp1UVdBV2xaMGF0MHc5bVQ2YXBKUUExRWZESVlKNVV5RzNtLUtTQm40ZmpEa0padEhhMmZBdHdnVzZOYVdGUmZmY05SLTlKcjZqX3lIcDdlVTZ4aERuZ3NZ?oc=5"
+        },
+        {
+          "outlet": "PhillyVoice",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55OU1NUldEd0RTOUJUT0hVbFJMa0VBazI5cjFlRnlDQlBWdF94cEs0QnpvemxJdTRVNkYyUVZPejFkcXp2S19CUzJ1Nm5rTmlBQTZmNW5ralF0cGtmTXZDOFhjVVYyeGlCY2xrRUg2MkdiVG1TekN3?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 05:27 AM IST",
+      "brief": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start. Covered by NFL.com and PhillyVoice.",
+      "image": "images/report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "indianapolis-colts-vs-tennessee-titans-live-score-and-stats-",
+      "headline": "Indianapolis Colts vs. Tennessee Titans Live Score and Stats - December 20, 2026 Gametracker - CBS Sports",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VT2x0RjY5OTNnVVhuQ3lJZW1XWTVoMGh4bkhQRjQyZHdUMHVUUkItZG9WeWRab1RhM0hORXhzQldvNV9WTzJZVVh3U2R3T1pNaG1MWFJ0WGhkWnYzU3cwMzhJeXFjb1Z3T1FucA?oc=5"
+        },
+        {
+          "outlet": "CBS Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11c216SDNYTm1YUjJZR21OTjRQc0dfdDc5YjdKczRGSm1HYWJhYzVPWFI0dFh0VlVNV1NjZTVBUGFjb09QNGpWOHJJS1VDeEFFX1dQZDZ4aU1vSkE4SHpwWEZqTjVTVGJ4RzVRMHVfXy10TVl2Uzc4Vw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 03:34 AM IST",
+      "brief": "Indianapolis Colts vs. Tennessee Titans Live Score and Stats - December 20, 2026 Gametracker. Covered by NFL.com and CBS Sports.",
+      "image": "images/indianapolis-colts-vs-tennessee-titans-live-score-and-stats-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "dunesday-helps-smash-us-box-office-record-with-465m-weekend-",
@@ -1866,36 +1771,35 @@
       "image_credit": ""
     },
     {
-      "id": "full-christmas-tv-schedule-for-2026-from-bbc-hits-to-only-fo",
-      "headline": "Full Christmas TV schedule for 2026 from BBC hits to Only Fools and Horses special - Daily Express",
+      "id": "moyes-bemoans-another-poor-everton-performance-after-forest-",
+      "headline": "Moyes bemoans another poor Everton performance after Forest defeat - ToffeeWeb",
       "summary": "",
       "date": "2026-12-20",
       "region": "UK",
-      "category": "celebrity",
+      "category": "sport",
       "topics": [
-        "celebrity"
+        "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "AOL.co.uk",
+          "outlet": "ToffeeWeb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0FmSENtVkhKZlZWd3RNa0xyUnVrU25sREwxc29BQ2VFOXluR2ROMEd6YmxKcnExUVRaT3B0WEtfdzRNUUhBTDN3bVZ6dHBCS3hBVS1vVm9BOWNGSDFEZWFUUmxoQ0d4XzBYT1BPOUJJeUVrRGJYMGZBSnktRXgxYW5qZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjhvQW11RWdlSkU4dExIUVNfQXkzV2JtZWNoM05TN0JxMDRLV0JCM1hhVVd1bTEwYlY2bFlWYTNqZk9Jd1doX2k0RENWRm1CQzROZldiQVF1cHJ5N214QlVyOUx2ejhWZG1sZlRLcVRPcEtibjVzQ1dmWHk5RENabk1BYWY0XzJNZzRNUUlFN0NvLWtIY2gzanVSVzBOSmRYSTM3ek9JQ1FsS2l1U1BZUw?oc=5"
         },
         {
-          "outlet": "Daily Express",
+          "outlet": "Everton FC",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGE3X0xaZWd6R01pbDlySU9nVkJHYUw2QnA1VVBMUk1iOHdGamlHOFV0cGRvOVpzeG80ckFvc3Y0LXZoQmJGSUxsSGNzMnp0eE5GdjhPX2syejBDZmxsa08zRTNlTWw1cTVncWRER3A0SFpTUjRFYURjaGI2NENtVmR0dWd6TTRWOWfSAY8BQVVfeXFMUGFlczNTWXp5dk9HYkhKSlpxMXJodXRLYmhSdVltdlFfeGl0VVFselZnb2xGY1d4WWVETXAweEFRRGFTRE1KeXhCTXlZSVJ4am4wdXBEWHZFMXhJb2QyX3RGTUlmekVmc3k0UDNqU2lxV0w0UEFSbk5mREI3UFhwbWw0TXJEM25NOXRTbmc0dzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZC0tM0FnaUVtWWlJYmh6WEJQMGlFMnFDdmtLbDBNeVFHSXV0R1JwTVNYdEJXNTN1a2E5c0tTUjdLVkxyeUNlYnlkNFFRVGppeVVJOU9ZaE9tVTJtUFNDNnp6ZE9YS215bVE4ZmZrYzEwTW82bW5MVU9IVWQ2SzM2MzFDZ3BmRFd5NUxnd2dPN2JDdw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 08:22 PM IST",
-      "brief": "Full Christmas TV schedule for 2026 from BBC hits to Only Fools and Horses special. Covered by AOL.co.uk and Daily Express.",
-      "image": "images/full-christmas-tv-schedule-for-2026-from-bbc-hits-to-only-fo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "20 Dec 2026, 11:02 PM IST",
+      "brief": "Moyes bemoans another poor Everton performance after Forest defeat. Covered by ToffeeWeb and Everton FC.",
+      "image": "images/moyes-bemoans-another-poor-everton-performance-after-forest-.jpg",
+      "image_kind": "placeholder"
     }
   ]
 }
