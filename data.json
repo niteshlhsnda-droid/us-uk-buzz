@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-21 03:54 UTC",
-  "feeds_ok": 10,
+  "generated_at": "2026-12-21 04:24 UTC",
+  "feeds_ok": 11,
   "feeds_failed": [
     "Google News — US Entertainment",
     "Google News — UK Entertainment",
     "Google News — Hollywood",
     "Google News — UK celebrity",
     "People",
-    "Rolling Stone",
     "Google News — Trailers",
     "Google News — UK TV",
     "NFL",
@@ -58,8 +57,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 09:45 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -67,8 +66,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "21 Dec 2026, 09:39 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -76,8 +75,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "21 Dec 2026, 09:34 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -86,7 +85,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
@@ -95,7 +94,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 84.8,
+      "newest_age_hours": 85.3,
       "error": null
     },
     {
@@ -113,7 +112,7 @@
       "items": 4,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 79.7,
+      "newest_age_hours": 80.2,
       "error": null
     },
     {
@@ -122,17 +121,17 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
       "feed": "Rolling Stone",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 10,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+      "newest_ist": "21 Dec 2026, 01:16 AM IST",
+      "newest_age_hours": 8.6,
+      "error": null
     },
     {
       "feed": "Google News — Trailers",
@@ -185,7 +184,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -194,16 +193,16 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 28,
+      "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 09:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "21 Dec 2026, 09:06 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -225,20 +224,56 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 09:24 AM IST",
-  "story_count": 11,
+  "generated_at_ist": "21 Dec 2026, 09:54 AM IST",
+  "story_count": 10,
   "us_count": 5,
   "uk_count": 5,
-  "us_uk_count": 1,
+  "us_uk_count": 0,
   "category_counts": {
+    "music": 2,
     "celebrity": 2,
-    "film": 3,
-    "sport": 4,
-    "tv": 1,
-    "music": 1
+    "film": 2,
+    "sport": 4
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "frankie-valli-singer-with-the-four-seasons-who-had-hits-with",
+      "headline": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "music",
+      "topics": [
+        "music"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/frankie-valli-dead-1237255472/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 09:45 AM IST",
+      "brief": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92. Covered by 3 outlets, including Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/frankie-valli-singer-with-the-four-seasons-who-had-hits-with.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "lance-henriksen-dies-millennium-aliens-right-stuff-actor-was",
       "headline": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
@@ -381,70 +416,6 @@
       "image": "images/greaves-produces-incredible-comeback-to-make-history-in-ally.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws",
-      "headline": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 03:09 AM IST",
-      "brief": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”. Covered by Variety and Deadline.",
-      "image": "images/timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
-    },
-    {
-      "id": "u-s-box-office-crossing-10b-within-next-two-days-after-recor",
-      "headline": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US+UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 02:17 AM IST",
-      "brief": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend. Covered by Deadline and BBC Entertainment & Arts.",
-      "image": "images/u-s-box-office-crossing-10b-within-next-two-days-after-recor.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
     },
     {
       "id": "olivia-rodrigo-sets-new-career-best-with-sixth-week-atop-bil",
