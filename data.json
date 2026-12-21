@@ -1,43 +1,56 @@
 {
-  "generated_at": "2026-12-21 01:54 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-21 02:24 UTC",
+  "feeds_ok": 11,
+  "feeds_failed": [
+    "Google News — US Entertainment",
+    "Google News — UK Entertainment",
+    "Google News — Hollywood",
+    "Google News — UK celebrity",
+    "People",
+    "Google News — Trailers",
+    "Google News — UK TV",
+    "NFL",
+    "NBA",
+    "Premier League",
+    "Google News — US Sport",
+    "Google News — UK Sport"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:30 AM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 04:47 AM IST",
-      "newest_age_hours": 2.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — Hollywood",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:16 AM IST",
-      "newest_age_hours": 0.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK celebrity",
-      "ok": true,
-      "items": 56,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:30 PM IST",
-      "newest_age_hours": 7.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Variety",
@@ -45,7 +58,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:48 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -53,8 +66,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:12 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_ist": "21 Dec 2026, 07:26 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -63,7 +76,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:02 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -72,7 +85,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -81,17 +94,17 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 82.8,
+      "newest_age_hours": 83.3,
       "error": null
     },
     {
       "feed": "People",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:16 AM IST",
-      "newest_age_hours": 1.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Entertainment Tonight",
@@ -99,7 +112,7 @@
       "items": 4,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 77.7,
+      "newest_age_hours": 78.2,
       "error": null
     },
     {
@@ -108,7 +121,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -117,53 +130,53 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 01:16 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
-      "ok": true,
-      "items": 76,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:21 AM IST",
-      "newest_age_hours": 2.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK TV",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 2.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "NFL",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:43 AM IST",
-      "newest_age_hours": 0.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "NBA",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:22 AM IST",
-      "newest_age_hours": 0.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Premier League",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:00 AM IST",
-      "newest_age_hours": 0.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "BBC Sport",
@@ -171,7 +184,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -180,7 +193,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -188,186 +201,46 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:13 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "21 Dec 2026, 07:29 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
-      "ok": true,
-      "items": 63,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:14 AM IST",
-      "newest_age_hours": 1.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Sport",
-      "ok": true,
-      "items": 44,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:20 AM IST",
-      "newest_age_hours": 1.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 07:24 AM IST",
-  "story_count": 38,
-  "us_count": 19,
-  "uk_count": 14,
-  "us_uk_count": 5,
+  "generated_at_ist": "21 Dec 2026, 07:54 AM IST",
+  "story_count": 13,
+  "us_count": 7,
+  "uk_count": 5,
+  "us_uk_count": 1,
   "category_counts": {
-    "sport": 13,
-    "film": 11,
-    "tv": 6,
-    "celebrity": 6,
-    "music": 2
+    "film": 5,
+    "sport": 4,
+    "tv": 2,
+    "music": 1,
+    "celebrity": 1
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "manchester-united-go-bottom-of-premier-league-table-after-de",
-      "headline": "Manchester United go bottom of Premier League table after defeat to Arsenal - Al Jazeera",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0JxMDlMVWpocjA5eDdsNTJQLS03a3JmZml0c0N0RkpzOHNibnJLY1pOVDA3N2QwTFluRm4wSkN3eXBTMUVqakU2UQ?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iVi1ZeGFYcUVjTnA1NmdRVnBSRlV5UU9YRkVOODVWUklRVEk2eklKSDE4a1BrUDhBeXdPMC1Ta3RxUFROY2xILXFoVHdzUkoxbWg1ZmlfV01CRU13YXc?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjN5WnViMlZoMjZiblhwdkE3SVpsOS1odFN6dXgtRVdpWG1EUmhIUWJBd1ROQl83dk1ucnNlZTVBa0RVQ1Y2Qnkxc1hZbHFvR2t4enJsRzZKSkpzM1F5cThoUHl0VjQyYkdpMkQxeU54QVp4UDRHdmhBVHZVU2tMeHhOaFBmdHhlaVNwM3Q1TmJSd1FkWW5SLV9sNklSYWRKNFFmZXBHYlI?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeG9zRWpiS0dXZHRrT3ZtSUFUWGFuaTRUcVdEay0xLU10dGM3SFd6T05xUGthT2ZyMFliWnp0REhwUmhhWERRT2dzeWlRUnJWeHpEekRKZDdobEVPVU03OWQxb0t4Y29xQlVjRVVRMzBZampSUzBaa0stRmtHbDZFeXQtbw?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2VESzhfa3J5VlBLbkU0elEtWXZiakhrWVh4MUF0cVowWjVDYzdnV1VTY3B4ZWVLaGVvMkZkSXR1WENUWVFWcDRyekRyN0NzbHpSZ0JxRVZoeE5DanFoUkVEa0FNMDhHRE1xQWJ0NGp4b1Y1OHpsTE54cHNhV0R3dUhyU3ladnhDRGc?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RQS1LRnFBN0pQSGJkMFpGY3NxLTVHZmRoWENqc0U2dEl6cXRNa2pTTHVDWG80RzhKd19pV2dfOC1HdnBQbjEzWFJFUTFtNEQyXy1OOXhQcUpFUFpvNUlPTzh1b1h5a04xSjFBdGVaY3c3b2pXdDVXcTktd0dnbGc?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41WkhodGU0WWRDUXhhNzhrRVB1VGNvcVY4YWF4Vm1haXlzVllSSU1ZNk9lVm90UmRWZ3djVnRpTDdRV1oxeEVHblV2UTlTc0Z6N2RkbnFEWlJlV2xwYXloWnJuOE56VVplMVJrOWJ2Y01PeFIxY2M5emc5d3FXUlk?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSm9YQW51ZlY5cmJUYXJ4RVBSNFpqZkFvMFYyZ1hDSW44QXE1UVE2d3NFdEZmeFVUbEUtZXRybUJ4ODl3U1Z3WHV1ZDdZdTVabUlsUk41cmppNWM?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHd3ZVpSUzdjUTV1d0hiTkJpSHpLbkd4eDdKcy1adzlabTZxUlpCR0I1RVdrTnNJd1BVV1ZubVgtTXdZTE8ydWZsRWM2ZVA5XzVpN280Qkc5WHQzVVkyVGRWb3RhNDNQRU9xZHo5ZzBvMXlvYjJMTkNKTnVtYV9zTmxZMlQ3THA4SV9wTi1HSXhxZ1RIN2tpSUliNThXRlg3QXRLdVBYOGluc055UTNVUlEyYUFmUHhKNGRz0gHAAUFVX3lxTE5CNWRkM1hRbHRCX1JJOGQ4cmQyQTlwVG05WDJmY0l4ZkxoSlAzZ1lOUkJubG5JNVNzUGZkTGJlR0xfdFh0Mmtfa0FFSHVLMmwtclN2UTI3d2lLanhZV205aXRoLXdXdkxsdEoxc1FYcUxWYlNISS1maDAwSnA4cG4zVVdfM3h2RElTa0pNREdSa29ma2NhODB6NWwxZldzdmpyTEczeHI5TTBBcmRmNFlfd2ZvTm1BQWljRHJzUnZIUA?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 07:01 AM IST",
-      "brief": "Manchester United go bottom of Premier League table after defeat to Arsenal. Covered by 3 outlets, including Premier League and ESPN.",
-      "image": "images/manchester-united-go-bottom-of-premier-league-table-after-de.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o",
-      "headline": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start - NFL.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWhPb1EzTjJ3SEtjNklUTm8zSGpiN1Z4NnFEUUhza1BEQy1ObFpTZC1JWDctOWxOZVBjTGcyaWp1UVdBV2xaMGF0MHc5bVQ2YXBKUUExRWZESVlKNVV5RzNtLUtTQm40ZmpEa0padEhhMmZBdHdnVzZOYVdGUmZmY05SLTlKcjZqX3lIcDdlVTZ4aERuZ3NZ?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:01 AM IST",
-      "brief": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start. Covered by NFL.com and ESPN.",
-      "image": "images/report-eagles-joe-milton-high-ankle-sprain-likely-out-rest-o.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "jaylen-warren-sees-game-plan-and-culture-as-issues-facing-th",
-      "headline": "Jaylen Warren sees \"game plan\" and \"culture\" as issues facing the Steelers - NBC Sports",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
-        },
-        {
-          "outlet": "NBC Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0tZV2Zac28zN3JWOXVRMm5RNzY4VDg0ZWpqZnJIYWFtM1U4MVBHVHJsT1dLREdFbE02ak05eXh5QkhEeXFNV0d6Nzg0NWEwbjJYQkJ4SG1NWUVVdzJMaVp5Y2xISkZKd215dE5ycTRfcFhyY3Z1NzdaLVdWNDVsbHZkQVBHT1hjZlhNeG9OZFRMNWczaDM4UWt4Tkg0QUVkUXNSOXB0Y1VHaXY3R19FaTBQUkdOSTBxRGxxZEhLMlBWVzVSR1FGTEJydDQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:01 AM IST",
-      "brief": "Jaylen Warren sees \"game plan\" and \"culture\" as issues facing the Steelers. Covered by ESPN and NBC Sports.",
-      "image": "images/jaylen-warren-sees-game-plan-and-culture-as-issues-facing-th.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "young-sheldon-workers-are-driving-ubers-and-losing-their-ins",
-      "headline": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’ - Variety",
+      "id": "kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf",
+      "headline": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
       "summary": "",
       "date": "2026-12-21",
       "region": "US",
@@ -378,15 +251,36 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Entertainment Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW8yTVJQdWJpZXRUTWR2Skw2dmg2OF83YmpKbHhGODB2cU8xMkNIUzN1eUFldmdzNVppREQ5dzVGTVA4NzZITkdvM1hBck1EdFR1cFhSZW5RakxxSHhHalJSUVN3c2JqbGdDMTJKOGhMdTlmd2ZrODY1RVB6MVdYbXg3MWE5M051M2IxQ2VDY0ZaamFXcmFTcA?oc=5"
-        },
-        {
           "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWxybzNNa2xZbGt1YnViR2VRQi1EczZOOTNuTWlpOUdPV09JREFseVJGS2hXOXNrUHc1SHpGSkdrV1BNbFJ1UjB2Ujh0VTFFeFd4NVNybzdrTmI4YkZTNkdyYzBad0lxNHliWTFfVGNxRk1nc2FDQmxwREpyenBnTmkxV0IwaGFNNzRxWVdDYnA1QlpHTVNSeHVXSEhDM1JNQm4tUVRVQQ?oc=5"
+          "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/"
         },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 07:26 AM IST",
+      "brief": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen. Covered by Variety and Deadline.",
+      "image": "images/kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "young-sheldon-workers-are-driving-ubers-and-losing-their-ins",
+      "headline": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
           "outlet": "Variety",
           "type": "news",
@@ -396,332 +290,20 @@
           "outlet": "Deadline",
           "type": "news",
           "url": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/"
-        },
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGI0V0k5bU91VHBya2RJOHZFX1JaXzgwRE1abHdNM2gtYlNheGl4RERYSVVhUUZFRFVUYkJRR0V4eGJpeFBmQzBNTm1uUlQzWWE0YTgzR3lXbG9aZmpLTHlqVTBZT0dYUXRMcVVrdW8tX0x6WGpnRlZRWl9JLXVxZUFKRGY2a0Vf?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 06:59 AM IST",
-      "brief": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’. Covered by 4 outlets, including Entertainment Weekly and Variety.",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 05:49 AM IST",
+      "brief": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’. Covered by Variety and Deadline.",
       "image": "images/young-sheldon-workers-are-driving-ubers-and-losing-their-ins.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
     },
     {
-      "id": "new-york-giants-running-back-cam-skattebo-seals-giants-win-w",
-      "headline": "New York Giants running back Cam Skattebo seals Giants win with 41-yard run before going down short of end zone - NFL.com",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zUUZia3VDRnNTb2U5bWJrTjU2Qk13SjUzT1BES1ZqbzItdDdHeVJsY2I5aUNQZ0dHRERaZFRMWi1FTkFFNmRrbFd1NTZHNWJRWGNTSU9lYnJkTFBFOWI2VVFUOGRqNXJwY1BEamJuTFpTZw?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UN0RodktUY0pCSXUxbGQ0QlF4Y3NNZUhhaXROZ0pTZVA5b1ZGMnBEYVJJTktjdVNlLVRLeXdLMUtva1UzbnJKVU9GZEJnSXNMY3NVZ0w4X0JKUW00RDdyR2JOcm10ZnFLVW5keEZpNDY?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Y2dxSl9FRW8ySHlrXzFrdjBCRDdNNVozbVR5aF9qc2dvaVJaZUdqdkY5SzFPTE83bDV4OTZrU3B0V1hkXzdqOWFHYVJBS0FDS3daay1xRUE4V1p5dTUtQTY2T2paVmtXcTFndlVmOGVsVUc3bGJ3?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11MDNNNmE0RWRXZWFUcllpOWxBVVEzcDZ4V043STZIcWJBYVJqNk1ueDhRcU1GWkFRY2gxSUpoMGF2NmViMzZxU2Vvc2hnM2tEdDlrclNWcDE2YVhLUGdLR0JYOW4zNFpJeUFfMWVuYjYxeEhELU1BbQ?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11c216SDNYTm1YUjJZR21OTjRQc0dfdDc5YjdKczRGSm1HYWJhYzVPWFI0dFh0VlVNV1NjZTVBUGFjb09QNGpWOHJJS1VDeEFFX1dQZDZ4aU1vSkE4SHpwWEZqTjVTVGJ4RzVRMHVfXy10TVl2Uzc4Vw?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BYlZ6RWpFODJzenVRT1dmMmZKb0dXbm5HV0FFRHRqQ0JvT0lJbzNFQ2Zxa0sxSTVSQlllR3hUWWRMSTQ2TDJVdUhvckVnbXhQUTFBVU80SFJKcmMxUXpna3FnRjE0Y0ZlSjlna2F3?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYU5BM1F5R29ia2luZW1lVVl0Q3VocU05cUxmYXVOb0wzdHFmWlV3blhGVWljREZuXzhDaU1WaUU1bmZlMDlhQVVsVU1tUHktQjcyUkc0N2NKdXBPYU1EUEdBUWU3ZG1ZWF9KTzFoRTFnZXhiNDVta0owV1JZd0JJSFY3R1Y2cFJ3dC1oUjk3TQ?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkE3RWh0RWs3NUFtLW4zYnhoTXkwUnYwSGR3ZjJSeDhTZFoyc2U4RUg3al9aSVBaYUpsczZFS0RXUTRkcjZyQzdpZTBubFVsX1BpUWF4cC1jc0ZIMmVodThXalJSak9pV1EtOGxTcnU2SlFnMFNLSW44bExScVJibk5tTWk5ZmZZdk5EcF82NjlHT3dPckpuSg?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVW11aWs2dW5BN252alUzeExCdUtieXNLZ1FycXFqbGdkMUd5Ujhmc3NZYm5yeGRTdHkwT1JBT1J2LU9vUWJka0xBU3VhaTdXSnAtUVdSYk5FTHRmb3d0QkNyWm1LMkpIU29MeFQxOG8yUFlZVUtKT3poanRwVFZoWGczZVRHc2hWUXdfY3Bva2x5S2c?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3hLb3dFbm5EcXYxSzBzOFR0Nkp2MHhCU3gxMWt3MFJwUzFWZGNPd2FtR2ZOODRnYkoxSFZvWDNrTmZxV2IwNlhVX2hPb0RpR2Jkd05MZXVGRFNEcjBubXJ3MlQ3aFdqWkYybjVzZFNXNnFhRVg4VmpBRmVsRlRxbEtHLUVfdXpFc3g1dklzZEdCQQ?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVdidHhvV1kyWXlxcWhGRnFDMTVjX19fMmxESWhMVm1vS1JydlhPeXZDOGptWVUwekRhTFAySW45cEpOdDZJU29hOFRZMW5hQVdqSUVRbVdkMWRkY3ZkQkppNjNMVWp4OXEtWWF4NTBqaVhIa3A4S29hUWZSSUtXOEFZLVN0bjg?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWFGRXloWjV6elpOWUJxX3daU3NOWVBVb0QzR25GNGwzYTZHM2pvckVZaGF1ZEhVSVZHRmg2eDV0VUVvZU1wd2V6R19vNDlsVzJ6Mm5IWFZRdXkzWDVkSnNaeGtydURTam5PdTZZOUZKLWZKS0dpdkJxV0ZvLWZEUEhOdW5hS01IOHhIc2NHUXNqMDRNdjNDTmZMVQ?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlhsNzc4Sl92Y0JISGdWZFdnQ0Z4YUVqaE5naWZrWndEZ2Mwb3JIOTFxOXlEcUk3VXdPUWZGV25ka2UyNS1kMHd1dU1MVFdVSkxpME02YjZlSmxCR1VLN0ZVREFFRE5sRmc5S3NfWlBBaDJuY0t4NUJXY2JTY0dZa1V1U25aaXUzRHVWRFd0VjZRVzU5aDhSaw?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU25nRzV4YTlsakw5OFRKZGZ3WlVCZUZXbEFzXzFFRnBSa2NualFLV3hoRHc3NDFGU3B2MzQzdTJyaVY0SFhzczhnczMzMVZ2YW8wVzBoYW1Mdk1hT3R5UXFYM1dIZ1V4eGJ0N0d4QmpYMkxjYUV2RzRhS2dNV0JKXzRORm0zMTNxNTdlaW80QlYzS2RmOUZrNVlLOG9raGNXa1d5VmZSMzYyeVJlb2ow?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NaEZ3MURaY3lZM29zRHIwQXRJZkpKZ0k2NnNmTWRvNktPTGN0MTlEalZpSVI4U2RibnBMalVqcmhfRXdSU3RRdC1YbjZXajhQekcxMzFjNThCZEpIaDRMZFZwOF9Zc2ZpUUE3Z01tWnZBUDVqWG1mMQ?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyVDZpUnlNTGZJWTZudHJwck9vYldBMzhiTXNRY01lcW5MNTlvb24zNWVpNF9FMG44Q1NOTVQ4SThzOXpEcmpjWUFBd1BJWGhjbk5mcVpPemREdUxkeW5BWXZhZjVIdGhpbmE1NXlBMTNkRlVRNFdJZg?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVNNWllteDlxRGxUdnc3MjhBMlE5ZE02Xy1Vd283cEp0MTZqLXVmQTlnQl9aLWdpTDl4cVJaMVpOY2FVRUJySGhGOHRkYWhaNmN0Z2lpMXhDNEhsMkRheVQ0bVhjSUdXRkEycF80NHRHYzhSU3h1U2RCVVVmRFFzUk9hajRaZUJEbFVQbTQwRl9jbWxwcWxJ?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1dEeWpJQ2dOc3BmXzJyRENEbHpTQ0N4SUtabWxQa0lSNDdZcW1oZ3NzMXNBZlAzQl9qR0RsS1k1REdQREFEckZHWEpMSktwZER2ejVQTkNzcVpoV3N3RkFFSjJCbi1mcktXdXlZVENsVG1kaEVTWlNkZ2l1VU1sWUp1NmN2LTlxYUxrSjBkV1dHR2RwVVdGRGtNckE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:43 AM IST",
-      "brief": "New York Giants running back Cam Skattebo seals Giants win with 41-yard run before going down short of end zone. Covered by NFL.com and CBS Sports.",
-      "image": "images/new-york-giants-running-back-cam-skattebo-seals-giants-win-w.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "world-darts-championship-live-results-littler-wins-wears-jam",
-      "headline": "World Darts Championship LIVE RESULTS: Littler WINS & wears JAMIE O'HARA MASK - The Sun",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUZmY1VzWF8zbTZsVTNpWGxJY2RVdHVNT09nbng5QVJoSDZtWFhlRy1XNGVIX0ZyaDg0VktOdURfSk11Y0tSazVjeUg4bjd6U2h4alpTOFl2bk01cnUyREFINXA0cXkzOGJwTmlZdU0yME9pU2paZHFjNnl4LVdjU3lhQmZ2UQ?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2RBOUxZNzVEZ1JsS203ODEzUTQ1U3lGampTWXRsb0pyZ1QyU2J0R0V5WnV6bVhkRktDYmRxVmZyRXpGS3liT3llc05jTnE0TUJ6ZHlYQzdNTWFJUUNtU2ZYRkVRdEtTWG9CZHlJeE9HYTZPSGJBTnN3OEk4b0JvYlZUZTk1WTR0V19lY3d1c3gyOUlGbW1ISkZ0bGtfVmJq?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 06:43 AM IST",
-      "brief": "World Darts Championship LIVE RESULTS: Littler WINS & wears JAMIE O'HARA MASK. Covered by 3 outlets, including NBA.com and BBC Sport.",
-      "image": "images/world-darts-championship-live-results-littler-wins-wears-jam.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
-    },
-    {
-      "id": "u-s-box-office-crossing-10b-within-next-two-days-after-recor",
-      "headline": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5"
-        },
-        {
-          "outlet": "WTVB",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Q3dBb0hRMmVTYzlsWjJTQ0JCTkZSSEpWSm9hX1EySGlYRnFYSEFDeWppd3RpUGFvVVB4NzI0OWVWZWZpRlB3MVlaanZhV0cyM25ZY0ZPOTRoZnRjOFZ2emlkd3hfSmJHRjhJN05JTm5CY0V3VEZWWkgwMzF3cFk?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFh4dFpMRmxIZm1jdE8yM0ZVcElLbG9feDRyWGF3OVJ2M2FZMVktM3pCRFFFdkFSTzFDbTdnNjFmOWdyemg4Z2JEQ1VxTFFJaS1nVHNuZzc0ajlDbTQzcm1SaF82Z3N5TEo0eFoxZTJVeVc3ZGdON2pxVS1pZ211aGt1VHZCRmRS?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBncU1Lc2NFQS1vNFUzMVNmb28xbmxmTHBBQ3ZzX0daQXZpQ015aG5wa0gzQ2xBbmw2Q2xkR3BNVmNYeG9tMTBZVzN3Yms2XzdnV1llLWpnQ0RmcFk?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 06:30 AM IST",
-      "brief": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend. Covered by 6 outlets, including Reuters and WTVB.",
-      "image": "images/u-s-box-office-crossing-10b-within-next-two-days-after-recor.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
-    },
-    {
-      "id": "women-s-super-league-man-city-thrash-everton-to-keep-pressur",
-      "headline": "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton - Sky Sports",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc25vU0VWN1pYMTFrTlpqNFZjQ0ZIcS1ZdUJPRlJoWDFZWW90ci0xZEN5OWxhc3hsTVNlNHFlSnZIeS1ZZVloUFVmalI5UElUQ0lJbGE3YXhzck9DQVoyMFJLYUswZDJzcnBkOHNuZVE3TFMwbWw2Y1lMWTVRcXNTTVQ4bTcyUXBjSVhuTS1Oald4clZzb2tVckc0Sm1NQQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:20 AM IST",
-      "brief": "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton. Covered by BBC Sport and Sky Sports.",
-      "image": "images/women-s-super-league-man-city-thrash-everton-to-keep-pressur.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "england-deliver-statement-win-after-atkinson-and-robinson-en",
-      "headline": "England deliver statement win after Atkinson and Robinson end South Africa resistance - The Guardian",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTjB4NWdsTHRzTkwzOE9IVEx5ajB4bzlxRVRNaVpLaFRXVUFBY2tMVlJKeTE0OVNxRGlKV25pZkVheWpMMlhYU2pXUEVMcmJUQ2ljZ05zbnV0ZUxFLWc5NjFGTFVDckU?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0NLMWlZMkw0dVJod3V4cURaRlc1bzlHZWNCc3BzVnJkLWFTWWxRaEdKemZMT083ZHNqaUpORzVHUlJnREZCbWpFSm5yam1WSzUzMGdPWTJwSnBLc0xuTnUyWHoyeUNsSVJ5ZGpmbDhxZ2ZDQTVNQmhCUjRWODE3SktUN0pkVThIOTYtX245anVxYnpZc0JielBjZHZkQ3pqX0RmckNzME1Tc3BWQ1dnd3ZB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:13 AM IST",
-      "brief": "England deliver statement win after Atkinson and Robinson end South Africa resistance. Covered by 3 outlets, including BBC Sport and BBC.",
-      "image_credit": "BBC Sport",
-      "image": "images/england-deliver-statement-win-after-atkinson-and-robinson-en.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "from-a-cold-curl-to-the-flat-iron-chaser-a-celebrity-hairsty",
-      "headline": "From a “cold curl” to the Flat Iron Chaser, a celebrity hairstylist shares her tips for the holidays - WBAL News Radio",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WBAL News Radio",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORi0ta1FzYzB2Mm9JUGZqbEotcmhDeEg3Q2V6SEtGcVo1X0JiYmFDcS1NdWhtNnh1YkNjQzNXTVdaVlVKV1NCQ2ppaWxhNDZWRHdiaktZajg2OWJMemRPRjk5cWRNTy1BcTZKZHIwUGtlMDVleGZhSUJYVUMybzg2cVlNdHAtVndjOEo2TEwtQ2ZFYmMtdlJtTG5xNGljNEQ2VjRPbnNJUm5lSnVQS05BLUVraHlPdk51T0E?oc=5"
-        },
-        {
-          "outlet": "WBAL-TV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2ZTMGZLWktmOTVaV0Y5dDB3dDY5WDlOVXJGOS1OV2Uxbm5HczNDUU9tWUY5RmgxN052MUNFU2lNQ0JBR1RfOEFHQzFQend4Um4xTHAza3NSeVJOOVVoTXVSZGlxdnJ0YlpTVUhFSXk5XzNSTEI3QmxENFdfMUZjZTdrWlY0N3BCNDJHNFRjSUx0bHNYR0Rj?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 05:48 AM IST",
-      "brief": "From a “cold curl” to the Flat Iron Chaser, a celebrity hairstylist shares her tips for the holidays. Covered by WBAL News Radio and WBAL-TV.",
-      "image": "images/from-a-cold-curl-to-the-flat-iron-chaser-a-celebrity-hairsty.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "chainsaw-man-assassins-arc-unveils-official-trailer-anime-se",
-      "headline": "'Chainsaw Man: Assassins Arc' unveils official trailer, anime set for Summer 2027 - Business Upturn",
+      "id": "real-housewives-of-beverly-hills-star-bozoma-saint-john-hosp",
+      "headline": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
       "summary": "",
       "date": "2026-12-20",
       "region": "US",
@@ -729,135 +311,68 @@
       "topics": [
         "film"
       ],
-      "is_trailer_launch": true,
+      "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "SMH.com.au",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDMwMWFHdDRoN3JRU2pvNlhKNm5oajdyekNWUjh3UkwxdWtNNTBXWU1jZngtbUhsNGhxTWZVTE5faGtpd3lFVTJTWXlubFo2eHFXMlhVc3cydEhZeTVSTkZwVmhzYTZuQnVuZnhEM3RXYU5FallucjBPZ2ZTYmNqdW9OMEhDRWgzWTF5d0RJZUY?oc=5"
+          "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "Hollywood Reporter",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QQ1VSZUJSUVkwTmNrWXNFa2QzTnhuUEtNaUVSTG1ZR21LMjRMMktnY19hWjdsYmZicEUtT1BkcHFoMzhGLW1ub2FuT0Y1Ni01RFE?oc=5"
+          "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/"
         },
         {
-          "outlet": "Irish Independent",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWk4xRWxoTVB5WHdLcVRNSE9NQ09YNmFGbWk3eTNmNEpZT1d3XzVNX01NNHNxNkVGSW5IaVprclB5eXJvM0xOcU9kYV96cmJNdVJuRDF5NVdGeXYtV2FEMHVJRDAydDZpQ0ptM0JGQV85MlVxaHRFY3Rlam5KZGxEUHhEbWxPY0JwRHdaQmc0UQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rOEpZYUx4d2szYW5VdkNyNEZBX2Q4bVRhN29zWGppN2JZeWdERXRoTmJGYzNmYTVmZE1CQmRrNkcyLTRYQlRUWlZkQ2FFMHhkeXNUNWF2dmJnQQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTHhrVFdQRzhsa1hCdFlFUFRTZmpLWVZKZnNzeGNKNHFsZTVFOHJHSDhtUjNGaUlDaEVJMHAwVjE1UDk3WWE5ZDBwMzl3ZUtJSnNuOGNmSXRwdw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DYWZhZHpNdE1DSW05MVhUZGxMQmdOcDh0RzB2c0VSMTB6M2c2RUlldDlOb1ZxQVF2ckgxYmdpUDB1N3hiZTRaMlRWeG53ZW8wSzFnZmxNMWY?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KWGpjOE1zNzRQOU5WZlpxdXJ0U1VzbXFzNmJMSkY0QmpBMmxGRG1QSC1XREoxdFlVY3k4a0ExYlRIVVF2amIyU2ZuaFBGYllaV2M2czNKaTFLMTF2Q2NEUGd2cDhiRThLZERkcURMTjZjX1NWUU9BZjZnUQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5udDB1Ykd2LWdDQWJwTlFSYklBdkE3ZWxCZHFVYldSVmJIRkNfWTkyZTg0dE5sbktPc1hvaTY1Rl9DUHJhZnNyZkFfcEl6TmRmLUVKNTdoanE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rV2c4MDJDNWhyYVljb1pqcW4xYnZEUGZNSXRURG9CdzU5cDhyN2JnbXlHd0xTWGJwMkh0OWx5UWloelB2djhsZ1RzLTJsMUVI?oc=5"
-        },
-        {
-          "outlet": "Business Upturn",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTQtZWEtUDlEakJxTjl6Z1NUUWdMeXItZVI1VnRfcWlvZzU2SV9GS3lwVHBpVkVGNVNaU2d1aktva3lWS1llQkh5QmV5RENZZEs4XzQwVTRXdGxsc2JqYTRuTmlWSHpWbzhIQ01IbFhrVGx0ZU04Zm05UlFnaVMzTlpDQm1BdXAxRkx4c19fejVwUTRKZWlxaUZjNHo4VGZwWHdQZnBZUGswa0x3aVdfMGVKamlqaDM0a0JwVGJodGFjelk?oc=5"
-        },
-        {
-          "outlet": "Buttondown",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2E2bkN6TmgtdEU0ODVnSGpXS2IyeXJFWC1iV1dqVWZyekxrOFFqMjZrTGlZcWdDZ0VMM2hralVEY3NzRjFVVFNxNWw1QmU2RUZuUFpGQmhuVk55NklDWGhldzRVYTF6X2hLNC1faWxYTzM3a2t4amxyNVlYTVJuVnFtNEJTUFNWTGE2dS1KWWxRbkVnZktGeA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MUUxSRHNOV3UzR2NYSlViVU90N2pEdDI1eWE1OVp5dWo0LXB3TjItN2NnaVlBQ0tYQzJEdE83cGVUbGhEOFJyekp6WXhCSmJzRlI2MlhXZG0?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVU1JHR0F3V2drZm1LTUpGcDZpbFJTRDk2NXN4YW1HazhVSi14OXdlc1FseWphYTkzSmtZajRzcUt0ZE85ZGk3NktKeThlQl9zYWNOS2s1WQ?oc=5"
-        },
-        {
-          "outlet": "Animation Scoop",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzI1ZVlORXdLR243TmxZUHJIbXprdGdOYkNWZ2szTm9NdzYya0dGT2ZZVEtCdmozTjRYVTJURlJuWU5jRXZEdm9abk9BVG5SXy0wb3Qxc3MzSEFMWC1hRU1XdWthWFVQUl9mYTJyMy1qSC0xVW1OOVNmVldVOS10b3hxQlN0ZmJxYnRyUElB?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CakU4R0ozT1pJNmlyOU5IczVuTVUyYkpUcU85TUhKR0N1MnFMQThTdkJCZTl3d1NGS2V6Sk9QUHl3UzExWmIxVDhYYkhkTzFXakc3MEhjeHpKU1JGQWphSFd3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMb3ZUbjNzZVpwUm01b3paODlLY0RxWFgxQWtOTWxUYVZsSzBJWnFvWVFTQWt4bnFPaTczd0tybTd1S0tzQXNHbTNMS2RiWXlfTk0wNkJTTE9vZw?oc=5"
-        },
-        {
-          "outlet": "FX",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJUbklJZHBtbFZvdTByS3BIWEpYbElzeUtZTTMxNHJ3SW1QYmpBcm9zYUprRnJLaEtkT25hNkNST29CRkxZcDlvQkJfRGVIUHBuckpyLXZ6b2pmXzVLQjFkNmhmel9OTWxvaG1CdXJaSVBfc1BLRU9scjNmWm5sMWRLOHd3azgxRkxJaktvcDNLZw?oc=5"
-        },
-        {
-          "outlet": "IFTN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3k2dGxyODRkcU51Z19fZUtTTGlHckUycTNObzZZa240MzNvbFBid3hCVS05NDlORGs3NWNjLWJwN0tWZnlwU3kwUEJTcmdyLWxLMmU2aV91RXFETjVndkxucUcySHlYdERmWTZZbVVnRXhKblNCaEItdDhqZ1lIU25BbUZLN0FaRmRHQWl0SmZtM0U?oc=5"
-        },
-        {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zdVZBLU4yTllnbXVtS0tQbU5sY1RVU3NTazFqYjhlTGlzcGZlN3JZeHJqY2ZwLW1lLWJv?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2c0JaNzZkQlZuejRkM29HcmJGaHdVX25ETjlKTTlVVDBNejdqSk1OWFcyR0N6Q2hJY2dhbDl5UU5maEc2blZ6UzVVVnI3MW1EXzhxbVA4TERGT2JhaC1WVnJkMHRfc0pmbGlDdi1DVklxcWhVWE5mQXdQNA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0d0VfSTlDUEgxbk9LeUd6RnJPQ2RQVkFRNk0xTzlnVldXWjNTYmg0cG44dmtaRHNpSDRiS2ZIc3gwWHRmcVZFdmV6NUhMcUR6U3FYdklxZkdwZw?oc=5"
-        },
-        {
-          "outlet": "Animation Scoop",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLThEcTVPRy1xcG9kMDJkc2M0OW4yUWZOVFRHLXlYOEh2VWxoUzVmcEZLSDNyaTRsLXR5U2tDVzNTbThLXzhtUWR1VUVNRGZ6OVVLdURZTkhuT1htNEQ4YXNmYXJMdUJUcGsxbXhEbHFSbzYxV2dVUllnZTM2d29TQWNZckI0VUdYdHJUQTFFNS1hOFFHcmVnYXljTldESjhnUElWMGNR?oc=5"
-        },
-        {
-          "outlet": "Hollywood Outbreak",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkM1NWdab0JMYnhZOUlId1ItQTdXTkNveE5meGVtQWZDQlhicHBQdnlWNGpwQjR0TGk5SFd0Mzl1dnN2YTY5U2ZIeUg3MDR3UEdOZTJUTkxMdVotRlY2MFV5ZGluRlQ3bkhRcTJjX3ZHdUhsdi0xNUVmSXRVdjlPcXdabnZORmU5NkUxZkxZZTJuMlFYYWNQQ1dBVjc?oc=5"
+          "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/"
         }
       ],
-      "source_count": 10,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 05:21 AM IST",
-      "brief": "'Chainsaw Man: Assassins Arc' unveils official trailer, anime set for Summer 2027. Covered by 10 outlets, including SMH.com.au and IMDb.",
-      "image": "images/chainsaw-man-assassins-arc-unveils-official-trailer-anime-se.jpg",
+      "published_at_ist": "21 Dec 2026, 04:32 AM IST",
+      "brief": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’. Covered by 3 outlets, including Variety and Hollywood Reporter.",
+      "image_credit": "Variety",
+      "image": "images/real-housewives-of-beverly-hills-star-bozoma-saint-john-hosp.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "world-darts-championship-beau-greaves-delivers-epic-comeback",
-      "headline": "World Darts Championship: Beau Greaves delivers epic comeback win as Luke Littler breezes through at Alexandra Palace - Sky Sports",
+      "id": "avengers-doomsday-box-office-all-the-records-smashed-in-open",
+      "headline": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 03:30 AM IST",
+      "brief": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/avengers-doomsday-box-office-all-the-records-smashed-in-open.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "greaves-produces-incredible-comeback-to-make-history-in-ally",
+      "headline": "Greaves produces incredible comeback to make history in Ally Pally classic",
       "summary": "",
       "date": "2026-12-20",
       "region": "UK",
@@ -881,439 +396,15 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT2Q5cDRoYmVqU282bWVySGNOdWpqQ0tVNGFhMHE3NGlsR3BRWnlfQ1lrMVRVa1FwbERscEhVbDU2QUFqOEl5X2lvRk9XbDdpZzhOR0xoRjZ1NDV5TFpxMjBVTzJiTGtZc1JsNlNqQjBkMDJsbC03dlZ0Z3hNdUY5M3V2TjN0UnB4WDB2NGJ4RFdJRjB2TkZJVkRXR0YwdlgzdkhXLWtTcC1lSko4M0JtalNfNmlkOTVEQV8wbmFGNVRKa1VEb3Vya2M0TTdSNDhPZlJMVV91akFVY1djaVRlWGFOWnM0UGhZaDF5SktMVzExY0NN?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 04:49 AM IST",
-      "brief": "World Darts Championship: Beau Greaves delivers epic comeback win as Luke Littler breezes through at Alexandra Palace. Covered by BBC Sport and Sky Sports.",
-      "image": "images/world-darts-championship-beau-greaves-delivers-epic-comeback.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
-    },
-    {
-      "id": "10-things-to-know-about-wuthering-waves-embers-of-the-everbr",
-      "headline": "10 Things To Know About Wuthering Waves: Embers of the Everbright - IGN India",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZV9BNjFuMHM1ZVRjT1FDY2FGdTR3aWstbWtrTHVPVlBrS1AwbmhQTjVtOURiR25oTThnaFd5NC1zYUxQSGJjZWQ3R0wwaHlVVXhkdlRZTkp1R0QxVC13WnBrWUdfMDdCLTB0MHZoekE3V2dTeWZHdDVib0tfRjlpMTR2SFNBa2xnOHZ1TVhkeURRY3FrbksxUzBLOFlZanNwc21fbTVhTWtsUQ?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OTFlqbkZoUTRzMVYyLU1LMW50ajRUcXc3RmhqZTdPTEJDUldqSkVHUlBFWFNlcHVDbEZxd3c4QUlvZTBqd1lpaDdSeU91MzUyWVM1MjVKRzVvMy1DdjlaZm41Z0VXdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 04:33 AM IST",
-      "brief": "10 Things To Know About Wuthering Waves: Embers of the Everbright. Covered by IGN India and NBA.com.",
-      "image": "images/10-things-to-know-about-wuthering-waves-embers-of-the-everbr.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "rhobh-star-bozoma-saint-john-reveals-she-suffered-devastatin",
-      "headline": "‘RHOBH’ Star Bozoma Saint John Reveals She Suffered ‘Devastating’ Injuries After Falling 3 Stories onto Concrete During Honeymoon - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBC News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0o0dEREVnZkUnpoSnJteDQtenFCdkk5UW5YakRMUmxPUXdfY1d5TXFtS0pCM05GRFZNNFJiZmE2bmlUYTFseHpJZm9XdzlJbm9Oby1DNHdCcVZxWGtfN1Ewazd1YTJpcWZfNXBRZGVNZVVYR0RLdk1EcW5pcWFUNTN3bkVzdl9XaUxEM1ZQYXI?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmhqcUVWUlR1Rk5HR0JjcTdFNXpuNW5YSmhnc3Y0ZW1Dc2xCMGhTZXRnNmhnZHZwM0JPU0ZkTEFPOU1HdTNWVVVqV05xRGE0U1k0ME4tT1k4SG5pdUpDS2FxbVhlYmpzOTZ4Q3VzSnVwS0JvYU5QNlJLdmhaVnVUZE81NW9UclBJT3JXbVN1bGhJMHIyMVlYbHBHS2pkS3dhbGVtT25zcUJ6RWVVZmNZUHVISEQyMzR0UXQw?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 04:32 AM IST",
-      "brief": "‘RHOBH’ Star Bozoma Saint John Reveals She Suffered ‘Devastating’ Injuries After Falling 3 Stories onto Concrete During Honeymoon. Covered by 6 outlets, including NBC News and Variety.",
-      "image": "images/rhobh-star-bozoma-saint-john-reveals-she-suffered-devastatin.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
-    },
-    {
-      "id": "strictly-come-dancing-fans-spot-unannounced-all-stars-contes",
-      "headline": "Strictly Come Dancing fans spot unannounced All Stars contestant in 2026 Christmas Special - The Mirror",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Mirror",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORkVYbmJOOUhSMVAwQ3ExXzNyeGpERHNSY1hud205OEQ0TFgxZGFqdmVoZGwyaWJMczFnQkZudWxISEZrRHVGVFMwemNEWm9BUEd5cUZqdjAzVl9ZbW1nUG1Sbm93OVFxLUVGQzlkaWdhVzhKVVF1TW03M3FJM0VleDJn0gGHAUFVX3lxTE1nMXNVZ2ZwWXF3UjQtWHdMVk1sY2QzMkVmZXdsTU43Y0dYU1RJY0h0T3FYVDg5S0FhZ20tNGtGVXVDZU1RbjFVdi1YbHI2RExyUnY4cVVad2lHRVdtS3BPTnpNOHJ4bmtId1EtOFl3Rm9mTlJDTGZ4Y2VFbkNicnRUQTlVcUxvOA?oc=5"
-        },
-        {
-          "outlet": "Entertainment Focus",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDdiMVl5R2lMc1hUbWdpYlVNX3ZITlMyY2pMX0g0M2c2ZHFpV0k5WlgzWW0zd29wYnNkb2VpNEdyTTd5MjdSYU5hMm9EdVRKSzVBSURpd2YxbF9BLTNxWnlDRWF6UElaYnV1S09UQzZWdjVybjJyOW1KS0pFVE85TTVyVFcxbmlVSHhRNG0yWW9DMEFrSFRmRGJwMUU4dzRYb3A3aTdHN1Y2cVdpWHVHSVBLZmdVNWN4cXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 04:19 AM IST",
-      "brief": "Strictly Come Dancing fans spot unannounced All Stars contestant in 2026 Christmas Special. Covered by The Mirror and Entertainment Focus.",
-      "image": "images/strictly-come-dancing-fans-spot-unannounced-all-stars-contes.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "jenny-mccarthy-says-she-almost-died-after-wellness-supplemen",
-      "headline": "Jenny McCarthy says she 'almost died' after wellness supplement caused severe reaction - Fox News",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGlkSjEyTDM2WW1YOE5OOFZWSEI2TGJWTHVLLUdlZkNMQzNycm5KSUtNbFBMeVYteEl1R3Y1SFJocnZ1WlNGemtGZk51OXJGM0FwWTBIQjRjYzQzckxUdVl4QjVrcW81M3VsMUplRk1fbmF6M0NPYUM1eFdlNzBvdWlybjNKc25kbDZ3YjI2OWczSF80MmFYM0ZWR0ZadTVaWVB5ajZnN1BTc3PSAbABQVVfeXFMUDlZdHJEakd3VE5wUFJKT1U4akh4OWI0VkhKSHdmTWtRbjA0Mlp5d3pDam5kVGpiLXgxbVk4blJZOENIeFFmRDI4UDk0ZENWRlp6ZV9QMTBJSV9ESERkRlh1LW52UDJUWnNMSDRyenVwcTFwNGczX1l0cTFfbkJHdHJULXJaRVJWQVlBNjJhT2NHQjc2dHZYZ1NkeTdmMmxVV2lsY2pNY3ZUZ2FFNVo0b2o?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmJpVS1SUTFLX0lVU21lZkdld0QtLUVNLXB6eTBvNFR2eERpVUxRbWdoVmYtZGw2d3laNUpnc0c2dHFRSHQ0S2lZczJhMWlIMGxmZnBfN1M1d0hCSkdDT21rTl9oWTc5a3lCT2thak9meGRKdkgxQjRTYl9rdmw0MWRkalplVDJjLXRKNjU5RFYzb2lYVVF3UTJNSFQ1azNqN25DWTRNZng?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 03:48 AM IST",
-      "brief": "Jenny McCarthy says she 'almost died' after wellness supplement caused severe reaction. Covered by Fox News and People.com.",
-      "image": "images/jenny-mccarthy-says-she-almost-died-after-wellness-supplemen.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "strictly-come-dancing-fans-couldn-t-help-but-share-in-the-jo",
-      "headline": "Strictly Come Dancing fans couldn't help but share in the joy of Tabby Stoecker and Mark Karmilita as they were crowned the 2026 series winners 🏆\n\n#strictly - Facebook",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmU1VEhHV3dIM0pkUEpiaXBLYklFeXJweWs2Wm11bnlHSm56ektsR2hYY0U2TjZJV3ZvNzFPYkRqSG1sdDhxcFp2MkFtbkk0RkQ4b1pvQlR1SmNETEc4MGgycTRmOElJbDhEc0dZOWNRNUxpS1h3SlJQS2cwTGxISDFQY2JSd1JuMENFRk9OSnhKZDRTYkhKY2NQMG4tTU51UWY3Um1ZRzRQMzZpSkxoVGVQVjBwQmtPT0NV?oc=5"
-        },
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOajdvMVd2d1BCc1BVOUxucDZFVl9XRklKZG1XUW9sNFFPQjRGYmhxNVg5SkNuT21RRUt3RXI5OFVlQVlfaXNTaDZScGdLRzVyXzB1c2NrZ25zVUJZX0J5LXNmemJQVmZYMkpTM3BBNkgyVmhtWDBiZG5sRmUzMkJMbkpKOXFXSGJ2OG9GSllmYWUteFRWOFZpWk02QTJRRHV5OTRzbThHZzlkNWZxZERCLTZlYVRHZkRMMnFlMWx1bURObzVVc3ZIdlBn?oc=5"
-        },
-        {
-          "outlet": "Stroud News and Journal",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3JEUXR3Y19kZ0Z3X0FtYVZlWWE4c2ZENjJRR3Jja2ZCNWdocGNkdGVQc2xEX1FaOHY4TVdfQjFyWnNXS210a2RXbjVSMU81YVZEdHFDcEdrcmF1cnVMMGVaSDRMei1Hc3d0Q21UZ2x5ZVRrZVRMcGFRMktweDBqWGwxZHhpUDBCMUowNUpTcHVRcG9uMkdlb2lCRjdla2lrMlBUTFdZS29tVGZJUnV4YWZla1lGdFh0VUdneDRZWkk?oc=5"
-        },
-        {
-          "outlet": "Daily Voice Of Asia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVFJd0dCR3E0M21HUXRPYTFjbmFMZDBfd2JENHk2d3BZM19SUjU3bzB1eGY2VkpXVGl6Wl9ubkFuVmxpT1VEdVJfdWMwWE9fSV9CMWxKNUZlSlFacHBpUU0tRlFDNkhnLWZFbk5TcC1IbGVXV3hxeVNyZWtEMzFkaWZnam5RSWYwdHlEWTRCUQ?oc=5"
-        },
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklhUXNvdDZHbm0yUnlzWThCM3VtTG5WQUFHVDk4Tk9BTzZrWENVY3l3cmIzRE9URUxTQ3laUHhsRVJIcERkeGt6VzAxY3BNUDhwclUxdmZDeVJFbUlScVpMeTZIQy11d21qSUxHYk1URnlOYUlTY1ZPT2NQWmd2LVdUU1BUdV9JU0xfM25mYnpuRUJvN2ZhTThHcEJJWEJQV29LRHJ3RF91UUUyOFJSMEFn?oc=5"
-        },
-        {
-          "outlet": "Radio Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGNlX0h3MDBPdzBMNTVlVmk4c3hwVkE4b0VtTVZ1dnpya1lHbTdkdUF4WVZiYy1iaFA2T2ZMNjRORVFiWWZEYmt3dGFwZ0VtTVJDamJoM1Z1eW5Dc1BhUlUwZWxRTmgzeGJST1NTYjZiTGRxWXZUd3B4Rm5mYTRYZ2gwUmdKQWlvVV9NenBRSjRtYmFlWTMySG1TYV9kamc?oc=5"
-        },
-        {
-          "outlet": "Liverpool Echo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkJDRzJ4S3JrYjlzR2g1allHaUxERUNTR1pFU1QyeElWNWxMTXVYc1A1RjBwRDg2QkhKS0tlNGQxYk1WYmp5YkZkNFA1S2wtMHVudHZDaG5Ed21aaFVOUlFLN0I3dUx3SFFmMDh2ZE5VS3hIbTFleHRQYlhqSU9CZXJuTUpvOXR4YUpTRXFHMNIBlAFBVV95cUxOZVdUMEl2SDgxX0tnRndOR0pHV0FIVWVMZkVxcGIwMDJybHhtaG5DUHhSU3ZvT0czUHJjS0ltVVJ2TDN1bGVvelV5QjZGeFNxSzhMSmgxRnBjZnNIZmdvVThGWkR2ZWVYNHdVZmxpeUQzOThDTm5QNjRlM3RwZ1gxc2FzZW1DQW9rOXQtemw1TFJhb1Ri?oc=5"
-        },
-        {
-          "outlet": "Liverpool Echo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGpNdlZ6b1FESEFaSy1mZDdTV1lRR0dKdmstZDdOczIwYi1BTEhIOUFPSkU5WWY0LTVUU19VLV9WR29kN2xJZnNDbDd0YVgzczAxQ0h4c2dLb0JSTE56Vm5xRDhFYi1NbGpTcGU1RXo2bU9ZdEVJVVpHRXVkVzRiNzNZemNfMGpDQ3fSAY8BQVVfeXFMTWQ4VmNFM0h4ejZQMFowcS05VjVRRUlGaDNUVTk0clM3QzBCS0oxeUtSQ0o3NzBNLTdVZU8xWEFiZGhnWm1LaXkxYk9aUUVkTHRHRVZmamotQmtWQ2VnTk1tbzdWTEF2ZmM4RVF0Q1pzdVNPRGtJVEdQb21CV2RyWC1PTFEweVBDNDRyU0lqclk?oc=5"
-        },
-        {
-          "outlet": "Liverpool Echo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRkhyay1sbk04Z0xaMTJCOTdGNGV0QjNSZFZ1NjRoQ1hDOVItRm1qcEk4UVd1UVJwRHZZVU9CUWdmRkswTFl4SmgzTGRlanZoY2J6ZFZCaDJ2UEtpTGJacnpDTS1pbTF5TW5ZQjVxQ1dqc21acS1XTmdEWENLMVluN3pIYjFGaldwNG9fSdIBkgFBVV95cUxNRml0T1pSNXVWZmJRRWxQMDhMaGt5bjRobVZhN05PTTRDNExpejRrTGdYa3ZRV3hlY2pUWVY4QnNWNWU2LXlZczBCakRhYU55aTFwZ3YySk9vNzhvT0JIeDNrMFVadjYtMnU3eVgtcGsyb2wtQkRsa29OZkVEVXZNejNDRGw1aGpvaHc4U0NGSExRdw?oc=5"
-        },
-        {
-          "outlet": "Liverpool Echo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmswNV9SUHhJM1JLbGFXdW90TERmM0RIZXROMGV5NC1tQ2F3SGJPQUgxam1WR1F3cU13V1E0d215MW9Mazc4YzM1eVI3Z2g3WlBVajBSRnVFd3F5eEpzT0d0SncxNkluSnVTdE5oOWF6aUJCVUdNcVVmdU41YldVeWwxcWVZSlVuVno2SNIBkgFBVV95cUxQTk42cjdzS292WDh1anUwTGNFbzNPTWgwM0EzWXVqcGVxRFAzdVNRUWRWZkR6SjFpaXFYXzJjM1dVbC0xWkIyZUVxZEdSNG9Tck80bXNNR01EUmNjUE5YS0lxLWdWSURCdU5rQnFPRFI1MmxfQmppeWVUOURyV1k2UlR4YWVwNUR5VmVyZF9VWk5CUQ?oc=5"
-        },
-        {
-          "outlet": "Your Local Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmpNWXVCOG9TWW5CNEw4eVNMLUoxRWZ6VkV1d0J1XzlzQXBwUHd1QkdlcUZmU2g1VG1iNXdEMzhUdWVXeFhQY2VnZG1MbTUwclYzTHFVb2Rnb01lcVRhbkVJRWpjWFdic1JmbWUzaDRIQkF2Vm51X04tblV4WnhLX0k3eTVFaVIxNVhGejlzVXpERGVSNmJlSHdmU1Zhb1BhM2x0NjQ0c1E3UWMzdVE?oc=5"
-        },
-        {
-          "outlet": "Wrexham and Flintshire News, Sport, Events | The Leader",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19Mak5SREtJZWF6aFJrWV8zMnhtRS1TNGFZQU5Wa0FBdEJadTJmNEFvbTlHaVZIRU5QOFY3ZjhhLVRSb2R0UnNzTksyRkE0dFhrLUx4QUNPeE5IbHBSQnFIVHc2bklFb09WTFZjZmFrb3I0dmdQcEJPdXdocERWRjhKLUhfcTZWOFZFSjNZVVVoNjMtd2pXa3FXOHg1VTQ?oc=5"
-        },
-        {
-          "outlet": "Liverpool Echo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlRJQVFaMHhSVzBJZk1kV0t0d05RV25SdlUtUndCRmw0RDZrVGgtOGdrRG0tb2V2TkJkako1VnNyX3A5N0pfLWJGMmhRcFhrQVBoYVpXdmZNcS1DLTA1RTNGb0l3WVg4NUxXSHBsOV9MUUhkZzJJSnJmU2JOTlBSQWlacDgtX3MzUjFB0gGQAUFVX3lxTE1JdVVOWFBIcEZDeEtCaUxEUUYwaTZ1TXpOMkZ4LW5HeVQ2OFJwS0dIQ1dISGZ4cEt1cnhDR1BxM1JmdnQ0UzVMcEVfQ0tLdEd1TnhLSHlQLVdpeWdxSDloamU0VHMzNDRhZ1l3Z0RhbF9TMnc2LXYzdU85Qk4wT3k5QjF5eFZ6NTBCbmpnMjdiLQ?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Facebook",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdFUzdHNrdlhjcWE4eTVXRFVMdzhDWUVRQkZkdjkyOXhfc3MwQS1MN3hOMVJLUk9TcGg1V2xmQjJZUlo4WGlyOUhyTlpRNlVQOE9CcUNITWlRNDlMSy15UGZOVVE0bFcxazJjX3NES0U3Ui1iNHU0WFZDalM3OVdpOWwxYjFSaVFfek9OVEhPYXk1cndNTkM4MExCdmE5ci1sOEJVaTZkR3NHNnpRWF85Y1RlNkFuQ3JwVld3QndnLThuQzFwdnN4aEVNaG9Udlh1aEg3R0hTNVVwVVIxdURhNjc3Q1NkLXc?oc=5"
-        },
-        {
-          "outlet": "Wales Online",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVhUbVl4QWhqWW9CUG9sYzE0TzZQZEowdXhJNVR3M0pGU21jTUJkcFNzNDRWWnQ0ZFFWdUlQSWpzS25yQWI5U0NwWVJ1eWhYMHZJWlpEcFRyb2owODJBX2tVYk1VbGFXVzZ1UEd6X284OXFPakZEcTdJLU5EVm1PcmxmZ3I1N1NuM1NpRGZvWnFBcTjSAZgBQVVfeXFMTVpuUHJmS001anZyRXJ4QWNBRjFmMEhLRzgwd1luTl9abWpDNVVZWC0yZnMzR2xJWGxwOVlCZnBDbzZ0MGgtYjVjU0J4Z0taMS16LUp0Z0ppaFlHTmgyaGtqcFJSbENKTmtYdk52ZE1iQWpWYlVUUkNTS0prOFp3N1V4bnhHcXpkYmxvR3B5RXFNLWtYZGwtWF8?oc=5"
-        },
-        {
-          "outlet": "Teesside Live",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0E5dVZNQUQxOVhiT0VHeUpMcnJQNWdOYng1NGNVNTZpZEFocGRjWlA4ZjFnMUNlZnN6aTEyRXJwQ1pxTTZpZUZZeHFINnY2OUR3REROekNheS0zX3JHWmJKVHpKZDBhek9jY3Q1S1dMeFRsbnVhMzRiUktLbjl6NmloTWJDZVo5c0FUNw?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiT243VXljZUJnWGVobUJFblQwTEdhQmdYMnJaR2R2YzFSZFB2djRtWW9yNWFkTTFaZGtYWjRkcFh1ZUdjaVRwX0g1TEstWGJ3ZGFSOUM4Y2FtTWtzOEwxcjZ0UU84cVp3ckZ0eHFPemZNYjV6VWdycg?oc=5"
-        },
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORE5iYlFLTVg4Uzh6cjdYMlJwb0NEQ3dGSnZpeDlWaENtVW9UOGdLX1Q2OHczLUgtSVo4UXZiT3B3YUhLVVFLRzdmVU9ubmt0MkZZaTY5bF84YkttRU1TMHhHb0ZXbGJWQ00zNkFQN0dVNWMzMVQ5YURsN3NDT3Bzd05RRE45TzdhcVdtSzZTeG9RMnROdWNtZGR4TzgzUmViR21wdHZuOA?oc=5"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnpPSUFYUG9YT2hENVloOFB4YnEzZ0ZXblc5VjJWMTZlSE5WVHR6Mmx5b0hzaTg0VmRHMmNzVHpiOXpLeDRmcW84cjduUjRFTzlvQngzTkgzT2IzVmRNUmJwSDB2RG90YlZLcXM4UXBZZkRiVzduVkktdWFSanRTcw?oc=5"
-        },
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWd5MmpFam9DdEh0NFRSZTNBSFRsbmh3c25xNjVxOFNBOVRFNTExQWhadi04TXJFZkt2eTR4REVxdGRrX3RaNXg2N1RHZlpyei1xR3dORk51OVA3SFpsVGlhTE8tdFA4R1d0X05tU0Z5QnM5VzRjeUFkYjk3dWNkb2ZTMk5hTXJEdnh0aTB4MkJUbF81MVVOaWVhaC1JZFRNUVlGTEJsLUlfN0ZvOTlBNEFpb01XYVRCUUVFUURreDcwRldOSFdESXhnV0U?oc=5"
-        },
-        {
-          "outlet": "Oxford Mail",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDNtdjJSalV6eG01M1FXQXNNclZaTEY2V2pwclJBQ04xOXNnbnFIN09WQks5eVRCRGNWUUtWRHdMQWw1S3FTc21sc0gwWl9UV0xDMWdpMVpSb2t2bW4zNnBhWk1kOFV2SEg5QWVWakk5X0thR1owRVkwLUwxN19EcldyZGw5TEplVDg2NGk4dTRndDhEN1F6Vld4dmxzdw?oc=5"
-        },
-        {
-          "outlet": "Daily Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjZWV0lpNEhxZVl4T2toX0RqVktPbHZqWkRPMGNtaWJMZXE1SWJyTGFnMWhrQ0xUcHYtNFBzRHREZXpHWWcyYklHS1lqX1I5U1hBU3dnblB2dUpKd3lFX1NwSko3aEpreENyMm1wZFhlMDRmZ3hGMktESVd0Q2RqbVUtRWZpM2NRZkZIeEtwZ2tCX0lOX2ItOdIBngFBVV95cUxNWS1XMGtUQ2s3ZlZXTGdPRmZnUFd0QTRYS2V2ajJEbXRzZDJ1RkhjT1pHZDkyb1E4RlpTUnhsNUlsR003LTBHaDg4Skl2SmtrRm1VUno2VkNUQTJlTHo1anVnRzY0eFJRVjg1VEJmQ0NkdjZmeEZybng1UnpBVU5ublBaM1dDWUlWUV9OTk9uaHE3cS1QYnZUTnJvVnVaQQ?oc=5"
-        },
-        {
-          "outlet": "News & Star",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzY4eEYyMGVlTmlEeW0wWHVMVHZ0Y2N1cnhVQTBWcnpoTFhBTU1IMlE2WVlHT1JaMVBRZkpiQTh5eUlrUFM5NnFhdXNMUGhrRE12TVktQmQ3dWcwVW5VaHo4SlVpQXgwa0tqZXRydlJkbWw1dmlnbmo0Q1hiYW9jMWlzQzJpZjhVSW9HanUtMGpudVpLdnpQRlhzU3JCZjNKOFVOelpfYlZkdDNKeDU1NFZ3dFJwb3c?oc=5"
-        },
-        {
-          "outlet": "HamHigh",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHN0ekJjd1IxSGVCUjgzRlB2b1pnY05ndVA0WmVYaFItMXc3LTM3RXktV0loa0c4MTNJUU1zMHVpek1UbEhia1pzZzRyX1Nmd2pRSXlQU0VJOUE2RUhsSDM1bDVsWkpfZlgtWTQ2MVNERm1rb1dwTHUyQ3M4UmNrdXB2SDV6ekJDRlNfZEJkYXZPcHBXUlB3aWRJcTVzVFBHSmpfYVUyQUlBT1JlNS1iX1N3?oc=5"
-        },
-        {
-          "outlet": "The Wiltshire Gazette and Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZxTFR6Zzl2cHFtY25QcmU5YkhGV25ZVW1WTzJkY2ROb0MwUVhxX05RUmZVbW9OZ3FLQXAyTUtTSldvU2xKNzVhMkNNa2FVcUQwcUhXdXprV2lhdmh5ZVpZUERoU3A5WUowS1hxMzVXVXpYNnpOMnoxSG90LVFZRXROWkVOUTQ2bWVlQWRZTW50WDBZSWdUN3FKc1FEZENfQ216TlVVaV9LTEc2UlVxTEV0M0lJdDZZVE9aX0l3?oc=5"
-        },
-        {
-          "outlet": "RTE.ie",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGJEOW5KMVJWZDk5QmRzSFVTNGF5b3FrSUxSNGNTNTAzOG9aSU1BYlJYbmRoUjFuWDB2am5XUG5DRlh2ZWJxenM3Ym13cTJxMEIwMzhPUFlmV2NvMk1iX1pXN0huMGVicjJEMTVKd1lGSm9sZ0tPb1lPdG5VN1YwV0xKZ3RwRC1fUjNINS0zczRpZHI4aHVwSktMNEJHNWY1TlE?oc=5"
-        },
-        {
-          "outlet": "The Mirror",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUFiYTkxanJsekduN0h6MDgtSW9kVlU5aXZLN1AwUzQ4Y0JQSHIyeTBHeFE2V2xrNk9NSUthMjV6ZFB5SmpraWN5R1dLeVNJVWJjWjVkYm1Palh6VDNjejB1dlktY29YdjBtaUJRTDg4ZGpOWHJkTGVZVS1MVS0zalF6cG1YalZJWkHSAY8BQVVfeXFMT2J3dl82czFzX1NIMFo0RDgxQzZkeUR0OVJhWFA3UC1yNC03ejRnbzFHdGdlQ1NvMUJtelQzbWpScGNBVV9VTklBVXdSdHpkeXhJY3piUmFpWjJ6WlpEWEo3S05uM0xhMnZZeUNVUTk4U0t0dzJ1UjY0RmZXQWJYemExcjVxdXROLWlqQWRJZkk?oc=5"
-        },
-        {
-          "outlet": "Wrexham and Flintshire News, Sport, Events | The Leader",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFNKdWhNY0dvWlpEcWxIZnVWeGpPX0tTZTF4dnktLVVHdTlUQVlyM1MxNzhNV0NaSzBjVWgzLWZXY3dOelhwY3ZsUzhGMUc5M0I0aVMtYlBSZkxuY3EyWVNfMWRxZzd4amFsZW1OazlYSDBNR3loVjhXSmsxRDBMRkd0TEZoQUU0X1k0RzF5TEQ3UWxZOE00?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHFKbHFwMWFsZGVhQW5XbC1uNG5FZHdRaTJ2QmFleDE4VkUtaGJGTTM0d3c2SkpuNVFoc3U4TExnN1NtaEYtZHhFVlZ2aDkxeDFUZEZZOTRURnM4ZHNLd2EtRGYwR0RtSGliNXIteVQzTmtZS0xhbW5TQ1JTazBmT3lMX1JCUzAzN1E?oc=5"
-        },
-        {
-          "outlet": "Nine.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcG5lUTFnUDd5bTB3OWwtbzVNbE9feUVzRGloUlNZalBoUzRDakQxeTFaY2V0bUxsNmgyRGctaU12bG9OVFNCTldrNk5vNmlHVG55a0hoY05RZkJHbHRSMFVIU0thZjJQdnZpdTVfVWh5UlVLd0paZ05uRmZNTnBCUmJqUmNkRmtpaXdjcm15UFZTbGJnZFdldjdNQUpiS01uZlloRTVNbnR0bTRLdy04dDFTNXVPQXltcjBCRHV5V29razBfMW84UDNla0hMVjNWRUE?oc=5"
-        },
-        {
-          "outlet": "PinkNews",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzLThPVG9zSzNaNWtKcmxHLWdZNzB6WFl2cF9yZkQ5UU5lR295Y1VqOTJnMkNKcTRtVXQtbUx3MlczWl93TG9QQnFSVm1zcFNyLTMtdlBpNjhjUGl5NXlhNmlLZm93elJETGJiRmRwV1V3LWhPdVE?oc=5"
-        },
-        {
-          "outlet": "Daily Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVBhcDZPOFI5R1BFek95Q1M1ZjZLLWh4NFNIcFd6djdod2FaS2lPbS1oSTBKRDd0enZndFJDcmpwUlN2QVR5UVBEQ1JfcXlaX2RRYWpzUmJWaHhkNGNVZ3pDQUJwcjIyXzY1ZU1OWFRuSU9semhQc1ZNQk5FZnFLQlRGY0FXQdIBiwFBVV95cUxOZTZwenRCRWpXTDBrQUpMQlU1YmtBRlVoTU5MSkV0N0NZeVJKcWlPeGd3azZBekJzRHFtcVdmU0Z0MzI5Rkh5QThhMThtTHE3cy1BZnpJWVMtVDViQzlvYmRFaUxlQjloenBSWEJBeTBsMXktb0g5X3JKNm5UTWgtVXU1TDdZSUhzaTFZ?oc=5"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5SZHduMHVjcEhzenFRZ2dkUWx6emswQWIwTkFVXzhNcklxTFZQRFVFOUpob2lEUmNXLWRxMmpOYXlsdHpidXhPT2FQM1Bscm56OGU1Q0ZicnZIemJGODBhdl9vS2JLelhpY1BqX2dVaHY0bjQ1cW9GUU1zUTRRUlFBZ0c2bUtGa09KdkNnVDhJeXNtQzM2V1NTdw?oc=5"
-        },
-        {
-          "outlet": "The Mirror",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1AzTGtGZElpR3k5amN0UVhVVWhweXc5N1lKVVJ5Z1d2Smo0NF80TndxYUZmLXA2V1pEZEtvY0I2b1JGWDc2VmJUbnRPaTVEZThlLXBuQXc5cGYxejE3TDFwekVrQ0Z5Skx0aWptZnZnRVY5SVAweW5yQXZzd1ZBZzNoX1VKUTZ6dWNaZ1lpRERWbnRJNldnSmNEMDJncEhM0gGmAUFVX3lxTFBCbWhHQjlIMEF6N2JTbnhWUF8tOUt2b29HaVd6cXE5QkpMbGpiNURkclBSUmNTVGJTUjJVMG9KYkdTeklHZ1BjMzhzQXNiOTF0UFFaUk9OTmJVdk5Pcm9zUmdFeWQ1RkpJSWhnS25ETXdnMmJGUjl0RlA4U2JlY1NwQUlMb1ZuRmR6WnBCdFBjNENTeVpHLVg5WTdjUFV1a3paeEl0NUE?oc=5"
-        }
-      ],
-      "source_count": 24,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 03:36 AM IST",
-      "brief": "Strictly Come Dancing fans couldn't help but share in the joy of Tabby Stoecker and Mark Karmilita as they were crowned the 2026 series winners 🏆\n\n#strictly. Covered by 24 outlets, including The Independent and Stroud News and Journal.",
-      "image": "images/strictly-come-dancing-fans-couldn-t-help-but-share-in-the-jo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "slow-horses-actor-sir-jonathan-pryce-says-dementia-diagnosis",
-      "headline": "Slow horses actor Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet - BBC",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMDlMeEtQMEN5dmduZXQxRFVQbjN4eEZ0ZEg1WWJaa3BYNDlzWGhQYXk5alZQVW5DS19jb21JczFQU3pPbjkydGY3b3NpQVA5NlBmWFFCcmR0Wm8?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 03:33 AM IST",
-      "brief": "Slow horses actor Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet. Covered by BBC and BBC Entertainment & Arts.",
-      "image_credit": "BBC Entertainment & Arts",
-      "image": "images/slow-horses-actor-sir-jonathan-pryce-says-dementia-diagnosis.jpg",
+      "published_at_ist": "21 Dec 2026, 03:20 AM IST",
+      "brief": "Greaves produces incredible comeback to make history in Ally Pally classic. Covered by BBC Sport and Sky Sports.",
+      "image": "images/greaves-produces-incredible-comeback-to-make-history-in-ally.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "avengers-doomsday-beats-out-dune-part-three-to-rule-box-offi",
-      "headline": "‘Avengers: Doomsday’ Beats Out ‘Dune: Part Three’ to Rule Box Office in Record-Breaking Opening Weekend - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZsYW5WTGVudW0tQjI2U3h0RDlqOFlYbXN3UXJTN2JNSTdFeTU1c25Ca0JHc3ZmTTlsTDN1aG93dVRxTGF2TDJDdHRLYTFZSUdGeUJSSkhwN09YcVR4d2g0ckgzVkRvZ2N1c0ZUeXhtMmZWOERiNmMzczh6SnFGSFl2T3VZNV9XV3JFZmpyb2otQjR5U1c3a0xRX2lEdGxr?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 03:30 AM IST",
-      "brief": "‘Avengers: Doomsday’ Beats Out ‘Dune: Part Three’ to Rule Box Office in Record-Breaking Opening Weekend. Covered by 3 outlets, including Deadline and Variety.",
-      "image": "images/avengers-doomsday-beats-out-dune-part-three-to-rule-box-offi.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
     },
     {
       "id": "timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws",
@@ -1327,11 +418,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDhua3dSczdQWWNFYVk5bzQyVkVla2ZFOVQxcEFYV3VvRTY1djFUNUV4T2RabkVPS2xicFY2bXRKX2pyNUNUR04zOTBFc2pXUVJBbTgtT25lRzA2aFBwT3VYUXJ3Z3Myem9pQVJydjMtWHZCWldrcGM5U1FFUzFjUWl6VXB6QVhqTnNtTXNRb3BXSVNhclJNT3Z0TUJURzdIYkJFcQ?oc=5"
-        },
         {
           "outlet": "Variety",
           "type": "news",
@@ -1353,43 +439,11 @@
       "image_credit": "Variety"
     },
     {
-      "id": "west-hollywood-tourist-attack-suspect-still-at-large-wehoonl",
-      "headline": "West Hollywood Tourist Attack Suspect Still at Large | WEHOonline - WEHOonline.com",
+      "id": "u-s-box-office-crossing-10b-within-next-two-days-after-recor",
+      "headline": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US",
-      "category": "music",
-      "topics": [
-        "music"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WEHOonline.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sSjRTbjBKdzZuakxhU1A0OUEyaFc3WnJjMEsxY2I5WkpiUV9fbHhNN3pGYTBZS1JXUmtzSWJNTVByTVlaNTZJV1NVNWx5V0ZkU2dacEVzUFI3cG1TcEZwZlJsUGNBUHJVYzgwRHFxZ3hYWEZ5T2pj?oc=5"
-        },
-        {
-          "outlet": "MyNewsLA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3l6U05HRTNmOWpNa0g4eXRhQUo0aWRNTlhheHNmU2VWcEFraXYwcUdCdEpfdkMyS1FCRWtidjJNcklQNm1hZWl0QlBpT19aM0d2WE13dVJaT3VnOEtkeXRNMXA4MDl2UlJPNElMQW1oMW5kX1FiQmZlbV9ndUlXbDN3S2dHakVSWUk2T05lX2dDcnpyMUJKdURkOA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 02:48 AM IST",
-      "brief": "West Hollywood Tourist Attack Suspect Still at Large. Covered by WEHOonline.com and MyNewsLA.com.",
-      "image": "images/west-hollywood-tourist-attack-suspect-still-at-large-wehoonl.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "marshals-star-brecken-merrill-says-he-s-no-longer-acting-as-",
-      "headline": "‘Marshals’ Star Brecken Merrill Says He’s No Longer ‘Acting’ as Tate Dutton After Playing Him Since Age 9 (Exclusive) - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
+      "region": "US+UK",
       "category": "film",
       "topics": [
         "film"
@@ -1397,28 +451,28 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Hollywood Reporter",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/"
+          "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
         },
         {
-          "outlet": "People.com",
+          "outlet": "BBC Entertainment & Arts",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS2ZueG0yZUYxSEloYk1oM1ZWR0FxVEppUkJHSFhJTENLT2x0OWp0QV9scWllbXU1OXNMOWZMN3Jnc2xkbWtIbDJ3aW9hVzlzZ3lyb010d3VEamV5VlVYNndENTFBaFR6TmE1bVB0bUM5Z28wU1hqbGFVTFNLM2pRbDhDNkptVXphcElnRmJ3cEcwVVZLNHotS1liUzRsU0dIWXZZeEhyc3ZXaTlfM1p1TnFFX0ZRZkJ2YXJ3eVNjYk12VVU?oc=5"
+          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 02:26 AM IST",
-      "brief": "‘Marshals’ Star Brecken Merrill Says He’s No Longer ‘Acting’ as Tate Dutton After Playing Him Since Age 9 (Exclusive). Covered by Hollywood Reporter and People.com.",
-      "image": "images/marshals-star-brecken-merrill-says-he-s-no-longer-acting-as-.jpg",
+      "published_at_ist": "21 Dec 2026, 02:17 AM IST",
+      "brief": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend. Covered by Deadline and BBC Entertainment & Arts.",
+      "image": "images/u-s-box-office-crossing-10b-within-next-two-days-after-recor.jpg",
       "image_kind": "photo",
-      "image_credit": "Hollywood Reporter"
+      "image_credit": "Deadline"
     },
     {
       "id": "olivia-rodrigo-sets-new-career-best-with-sixth-week-atop-bil",
-      "headline": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’ - Billboard",
+      "headline": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
       "summary": "",
       "date": "2026-12-20",
       "region": "US",
@@ -1428,11 +482,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFJqMUF2eVZ6cGlhbHhHYy1QSFdCY3dQcFc4Z0xaMmlOMXRlMkxxS3JZMjVmUlhBcGFjMXpWWG15bmVoM1YxUTZiLXYwRmxvVTY3STJLSXdBZk5PQWZKWk9NT0xPaFhqRUtFUVFKUXhvV2ZNLTZFWHFNYk9VQm1Oek1YcHJJaGtMd3o3YjhMTzhWZVR3cm9Mb2Zqa3JMdXp3eDE4dEItcnYyLXJkTWl4LTM2Yw?oc=5"
-        },
         {
           "outlet": "Variety",
           "type": "news",
@@ -1448,47 +497,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 02:06 AM IST",
-      "brief": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’. Covered by Billboard and Variety.",
+      "brief": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’. Covered by Variety and Billboard.",
       "image": "images/olivia-rodrigo-sets-new-career-best-with-sixth-week-atop-bil.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
-    },
-    {
-      "id": "denis-villeneuve-says-he-doesn-t-judge-filmmakers-using-ai-b",
-      "headline": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films - The Hollywood Reporter",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU09oNERPNmRhOE1oUEx0MWwySXNqRlI3VWRGLU9sdVBlVk5Fb1lrMDdXUkFXejMyYTRTNHBhV0oyNUNlS3g3OWRUYThrTkdTSnNtcW9tdmtNVDBFNDNvc3lYWk1saWJjVDF3U1NxRUhTZHZ3aHFaMm9HWWRPQVU4cjRVRF9NSmVDVklTZXRpcm00dzU1OFFxNWNTOFFKZm5nb3VBLWFDeDFoNjVheFY3WU02NFhIbU1q?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 01:49 AM IST",
-      "brief": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films. Covered by 3 outlets, including The Hollywood Reporter and Deadline.",
-      "image": "images/denis-villeneuve-says-he-doesn-t-judge-filmmakers-using-ai-b.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
     },
     {
       "id": "arsenal-edge-five-goal-contest-to-leave-man-utd-bottom-at-ch",
@@ -1555,8 +567,8 @@
       "image_credit": "BBC Sport"
     },
     {
-      "id": "live-commentary-brighton-vs-ipswich-20-12-2026-sky-sports",
-      "headline": "Live Commentary - Brighton vs Ipswich | 20.12.2026 - Sky Sports",
+      "id": "brighton-dismantle-ipswich-to-bring-o-neil-s-reign-to-an-end",
+      "headline": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
       "summary": "",
       "date": "2026-12-20",
       "region": "UK",
@@ -1575,25 +587,19 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2lhdHB2dGN3SzdaUmRKdzk2SU5mNzlDd1Z3TlA5amYyTmwwYUdhWGlnYklmSU1JdHFSZUZZbWphSDhZNDFCcndsdVBfQ0J3NVFuUklGYUtqbEZvaG1RY2NJZEQxcnVGSWs1ZEV0dS1WWmJoUHZMVUtIM0ZxNzBHVTYxeEZEM1dyZ3lld19NYkY?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 01:32 AM IST",
-      "brief": "Live Commentary. Covered by BBC Sport and Sky Sports.",
-      "image": "images/live-commentary-brighton-vs-ipswich-20-12-2026-sky-sports.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
+      "brief": "Brighton dismantle Ipswich to bring O'Neil's reign to an end. Covered by BBC Sport and Sky Sports.",
+      "image": "images/brighton-dismantle-ipswich-to-bring-o-neil-s-reign-to-an-end.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "colman-domingo-reacts-to-kenan-thompson-s-snl-impression-of-",
-      "headline": "Colman Domingo Reacts to Kenan Thompson’s ‘SNL’ Impression of Him: “I Am Laughing” - The Hollywood Reporter",
+      "id": "colman-domingo-praises-kenan-thompson-s-snl-impression-of-hi",
+      "headline": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression Of Him: “Beyond Honored & Tickled”",
       "summary": "",
       "date": "2026-12-20",
       "region": "US",
@@ -1603,11 +609,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOERqRVJHaGEydGRJR3ZUaU1zV0xMbWU4U2JuSjByZ0hyajFLQUwzSW96WGVJS3VFd0Jaalk0SldDd0paN0pfd0tOUG05WEQ3Smo3Ukw0TjZtNEpTczI3cGs1UjlhUHl5NEFQV3RuZ2x4QmJYT2piOUJsWURIQjBtVVczNkNNZ1MtTG9ILUZtSUJENWJsWEZOdGlvUkZkLUVUYl9seXFMR0ZSWjBU?oc=5"
-        },
         {
           "outlet": "Deadline",
           "type": "news",
@@ -1622,344 +623,10 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 01:18 AM IST",
-      "brief": "Colman Domingo Reacts to Kenan Thompson’s ‘SNL’ Impression of Him: “I Am Laughing”. Covered by 3 outlets, including The Hollywood Reporter and Deadline.",
-      "image": "images/colman-domingo-reacts-to-kenan-thompson-s-snl-impression-of-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "mysaa-trailer-rashmika-mandanna-plays-a-fierce-tribal-woman-",
-      "headline": "Mysaa Trailer: Rashmika Mandanna plays a fierce tribal woman searching for her missing father - Lokmat Times",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": true,
-      "sources": [
-        {
-          "outlet": "Zoom TV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa3BTOG5ESVpQOXJmYlFUTzcwbGc3TzlUZTNORDdqd1gxdlRZYWJ3NTRqVGJOX1dKOFdBdkI2YlAySXI1TDZURmNPcFZBbTBYajJhWS01U2xxRHoweWhRMHNhcHJyZjVLNzdVYzBPZVdmbmZfeWNLT3YyRTZmQjlBNUFmN0J2TXpBR1M5REZiVnNKQzBSc3gtQmJTTjE2djZmYjlxWmtXVlB4amM?oc=5"
-        },
-        {
-          "outlet": "Lokmat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamw3N0o4LVZqNE50dmdCQTNNeXhTX3d5UFVQWkx5S2ZTWm00N09hZUVQQ3h3MHBvZnNWR2FvWkxKYzJWTkxON25hazlWR0xIeHNwc3BnUEFiekppUG8xMHBiQXBOaDFjOWtrNndIVTBZNE1pV1FSdFV0U3RDV2V4NFlYaXNPclRranJZVU1vZDhXRUpEbUU5SndrOXc0QVpBOVVkOF9Hd3NwWjVpMkVhb3RTQUYtYTdqM3cxQW1BRi05OXhvUE9IRF9n0gHPAUFVX3lxTE85MnVydjlSRGRhQkxqUE9kMXRnSWdjazgtQmlzYWlHOXJROGIxNXJWczl1Y2RMYkhId2pQQzVzMWp1UXc4djdvUFVBOU10WjY0VTI1N0xMTng5NGFWNGgyanVScFkxYmtNYzh0QkJqS25JZVZnaW1VdFNkYm9sUDlUekszM3IyN1Fwc3FrMFR0Nm4zMmFoZHQ3U3p2RHJzOTlyeG1EQVFmT1FyR0RnSUxFZXpJdVBsNWFxZ0xQWTNOTEEyZ3FvUlRyQ2Z3dGxhOA?oc=5"
-        },
-        {
-          "outlet": "Lokmat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUZSWTI2UjZJdldaaHZCbGlNTDQxMWZXeml4R1VHRGY2Znc2NVZlYThMWTFMallXSXQ5MUNTY0QyXzBhakNsbUhmUHRPVGU5RTNub1ZwdTNYdHh0V3ZhdFlldHpaUjkxaHpKQlBXRUFFY2tNbXJfYklUM2h4NGpZcXdsUUx0eUtaUnphRWQyM05mWFo3azhKQmRiQkNXSEZCbk92U2x0TjZlOF9fNVdfLUxER1pkbVlQdnNvb0pSNF81N1h5dUFxM0RxXzdVM3hxNmNaTXFTTW5EbUc30gHiAUFVX3lxTE9FTmxhdWZudVdWVUN4SUFqeDZPS3JrYjBLaWpReHAtOG9SSloybEpuRFU4U3BNTEVtN3Z3Yk9vcnp0eUFTQ0E3Ty1HVmtSLWhRTUg5bnB4VnlpX3BTbVZzY1R4ZGgwYU1qNGZZS0kxdC1HQzQzcXlIRDdFbXBtc0h0b2h4cFZCelR1Qkp6RmlqUlMzMVNtcmNRSG5YcllfMHBjZWVmMlV2RHJxQWhnbnA2WGVkNWJzend1Vzd1TE04aUNFWmR4bUVpWEFYeXNqOVdwY09HM1hfMzN3S2ZxV1dhYUE?oc=5"
-        },
-        {
-          "outlet": "stupidDOPE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPODBNR2JrcEhGRnN0NXRHUVRXbnNqMklTbDZlOVBGQlRRem1OdVZzeUd3NFl4bjRRRUhTV1lhS2dadzdfcjYxMlpFVmQ2U2hoRERwbzdCZ0ZCYllyRktYV19Ld3JsNzAyYUVnMzFuckZ0RVRDTmlaSWMtTmlzYmhvdFNfa0pCUVhQT2ZtS3RxMkJKSndOWXFWYkdGTW5xRE1xUmg3TkNhZFlkQ1FzUklwSXdfNkVjaTBKN3dBTEZEM3ZYeUU?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 12:48 AM IST",
-      "brief": "Mysaa Trailer: Rashmika Mandanna plays a fierce tribal woman searching for her missing father. Covered by 3 outlets, including Zoom TV and Lokmat Times.",
-      "image": "images/mysaa-trailer-rashmika-mandanna-plays-a-fierce-tribal-woman-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "strictly-s-delta-goodrem-returns-to-tv-with-star-studded-sho",
-      "headline": "Strictly's Delta Goodrem returns to TV with star-studded show after BBC loss - Daily Express",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Daily Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYU9FTW4yVUpsaDhxRFcxZHRjbnRsNlh4Qlc2NEVYUDlCYnBQYzIxVGNKU193R2xCNWUzUHVBQTEwX3RWZU5vZDhVbTNpVEdyVVJNaVhKclA2ODZUXzJ5eS1tS05QM2FvU19vTDBrYnE4YlZJT1dHbEhrTDJJd2tlQWQ0M2tkTFo1UVdDN2NfUW9ZX2V0S1F0b3p30gGfAUFVX3lxTE1HcWRBeHJ2amd1T1VsV0ZzeDhUX0sxWmY0X2VsZUpwTEFKTEhyRFRDSElESFdHTDdGRDNRSXliWDFDS3gzWm1ueFBZc2h4TWpIY1NVVHNVQ29aVlNTS2RDM3A1eWJtV292Nk9panBFZXZjUHE1dGk0bW52UHIwc1p3Y0F0WlB0NVg0VmVNYS0waHdCRmZ0d3RYRzNKWi05WQ?oc=5"
-        },
-        {
-          "outlet": "Wales Online",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjJLaHVWQWZtam03c2M3LTZFSzF3c2IwcGkyRHpuWGF1VzhLNzktNXduYkdkMU51Mjk4c3dtTTFVOFJWNXFUdlJRRHZtNWIzYThzdkZLc050VHlGS093WUZhcTI0LVZ0RUxJSTFmTjB0V2ZCTlZxbHA3UHJnRllCblBWaVZFVGdM0gGOAUFVX3lxTE5QYkpwTzFxc0tXLXdMSzV1XzI0Z1VJVGVYMzh5eWNfSVhsZ2UwMURCN1h0ZUV0UU4wV3A5eTBJT1FPUDM4dEhUMkxKYi1NUXhlM1I3RGE4T2d3THpHdWRNNlRWZTNyNXl3cEppNWV2NEZXSmtkME0zRFRzbTFyTE83VW4tYUEwdnJpTkhUdVE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 11:58 PM IST",
-      "brief": "Strictly's Delta Goodrem returns to TV with star-studded show after BBC loss. Covered by Daily Express and Wales Online.",
-      "image": "images/strictly-s-delta-goodrem-returns-to-tv-with-star-studded-sho.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "antti-niemi-record-breaking-ice-hockey-goalie-and-stanley-cu",
-      "headline": "Antti Niemi, Record-Breaking Ice Hockey Goalie and Stanley Cup Champion, Dies at 43 - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFU0cVN0UjRDbzh4WjgzcnI2WWotNXN6UWIwTlpBN2tXTHdBZ2EwOExXUUV1cVB2aDRYalFHTjg5NVU5MXVyRmhyY0lvaFJib3pmc19PQUtBZ08tQl8tcXMyTnNMTVRPdkc0cTk2T1J1Q0NhVHBWSXNGRzBMZ0FoVzUwa1dSX2g1X091Yko5OEVhQ3Vf?oc=5"
-        },
-        {
-          "outlet": "NHL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ORzJJSFpwRnJpMUdtSWRhYjUxanJ6aHljaDNyMnJNaGdxSm41LVFmbzREQW4tNGEzdU5jMGRmRS1hVnRTTTNuS05hME5XWnVweU9WMzhURGJ6VW1mcEZXeVA3bWdBakFXUVFMLXpsS2FnTXdLNnhKaQ?oc=5"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkFyRDZ1OXJyU2lHOXMwMkhfalh2N1V4Y29jNVg3blh1VmI5c0s3TXdjQmtkQ3pMclFZRHY4c2pTZmZxT3p0bU1ONUVHSGVhbHh6dFkyTkl4Z1ZZM3dYdVd5d3N0dVFHWW1ydU9EVGE1MHQwcHNkZzhhUG5OYjd0bUJEdEhoRS0yU0xPN01GQW5walctRmRKMTQ5Qnk?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 11:11 PM IST",
-      "brief": "Antti Niemi, Record-Breaking Ice Hockey Goalie and Stanley Cup Champion, Dies at 43. Covered by 3 outlets, including People.com and NHL.com.",
-      "image": "images/antti-niemi-record-breaking-ice-hockey-goalie-and-stanley-cu.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "kate-middleton-and-prince-william-s-christmas-card-with-thei",
-      "headline": "Kate Middleton and Prince William’s Christmas Card with Their 3 Kids Features a New Detail for the First Time Ever - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjNEY3RXRURhb1VXNmRPV2xPTGVUYy1QSDJDZkxjUklHSjhhZ1NZRzUxVDJHb2JrZXZUWHdrX3pwQUhZTmZiN3JTdjN3QS1PMEZiYmM1VHVQblNXN3lWQWVJd1hKWnpYdzNTUDJkYlVGWF9EaWZEMXZoZGw1SEtQXzFKa2NqWGFvWlE?oc=5"
-        },
-        {
-          "outlet": "Town & Country Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXBtdGNDVjB4VmdqZVg5RXFiOUZ2SjNkdDRNb2tvQ0lmY2FLdURDbnhYUTNDQm9OdG90M0NDMDgtQnVrMzdURXdQWWxDUDJ2MVozWmF1aEVuUkZPSzlPdkx6RTlORFNPUjNRYzdSekdma2ZudUQ0a1dfX2lvMGstWTh2MzRiVTNJcFB2VGRCUTE0R2lfY0s1b3JpTDltWmNPX1dJOVlmSGlFQVdwU0h4YmRB?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVl1NkZIU3ZtajZFZEMydU5QRV9ycVhBV0F4dnp0UTc2Rm1zczd3Zm1sTlRiUjJqdURFbkxZUGF4eTB6MW5ISWxTNDZaLXlELTV4a3ppWWNUOGlaX3Rud1pvMjZsNGFXd0lsY01jWVhXcEkwYWVGUUZMSUd2VWlqVTFxejZYbHhlOFRkeW1SbzVtWFpVNzFQbkhRZ0ViMXJfNHZuOFBZUGZMeVYwSHc1N3pvOHd2UQ?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmtYS2RpVy1XcEdSNnNhNEFZUTRQai0zek5CNFN6MTVJWE9lNlBLbzJTckNQdVhTNERnZTBQcGV5N1ZwOG1pQU9nMjFWcTZGMFlJb0tiV2RsZTczc2hSTzY4aFVxTGw3MmgwYjUtc3NmRFJSYUw5V0xMVHVHV2xlQkg2QlBNUldTSUJGeWwwWlppSnhvS291MGFTWXJhQXozUXBmbEVnbXpZUQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 08:57 PM IST",
-      "brief": "Kate Middleton and Prince William’s Christmas Card with Their 3 Kids Features a New Detail for the First Time Ever. Covered by 3 outlets, including InStyle and Town & Country Magazine.",
-      "image": "images/kate-middleton-and-prince-william-s-christmas-card-with-thei.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "timoth-e-chalamet-drops-f-bomb-live-while-warning-about-the-",
-      "headline": "Timothée Chalamet Drops F-Bomb Live While Warning About the Dangers of AI on ‘SNL’ - People.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVjY2xRek94V0pOQ2xPT3dpYm1nMERqeS1FdHpUemJjcGhYaFl1WThmQTAxQ1BVOUJKWndPSWRfSWQ5djBPTWNlcVdkcjN2ZVhCUlFDNzRLNjM2aVhJZVNReGo0c1h0NXlSMkVybTBrbXVETXE2Z0NENVNGb2VYNENsZ2Z6alhITmFYMy1yN1R4dw?oc=5"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 08:21 PM IST",
-      "brief": "Timothée Chalamet Drops F-Bomb Live While Warning About the Dangers of AI on ‘SNL’. Covered by People.com and Rolling Stone.",
-      "image": "images/timoth-e-chalamet-drops-f-bomb-live-while-warning-about-the-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "sigourney-weaver-reveals-british-citizenship-on-lauren-laver",
-      "headline": "Sigourney Weaver Reveals British Citizenship on Lauren Laverne's Final Show - cwibc.co.id",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "cwibc.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ab1JQWm1mRFF5aWdocUptWkFmdWlTMW5YNGNIMjBFMVZUUFRMcnI2VktrTGdaY3F4TWtUTXVsQlRTaUFSemlvQzBSa0I4Vlp2RlFzMFRLaGd5NWpGSmpwd056VzhYRWVOcmdhMXBvZw?oc=5"
-        },
-        {
-          "outlet": "cwibc.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzN2ctSExyOXZXUkp2ZVFEUU5SRm1uckFZUU1kWktHZnlrR3RQX0dWdDJSelpRdmUzUGRBcUxtM3RwcjdtZDBOcEN1OUVCWEdVV1JVd0dpQm9mZE54dzRoZ3NuSWMydlByS1VtXw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzhkdHZON01EdTJFNUhCYUZZY0dxckJ3Y01CUWFNVHZFMlBNbGprdEFqQm1CS2V0UVZRYnBfblA4M3ZGTGJsZkVXNE5hU0JLM2lXZjUtbUNralY5SjVIZFcxM05LX0xIWmpOZkQ2ZTJscEdQbkhWd21BbFZ4STdtMEhkRFR0UE9yT1UzeHRCeENqWVlHRVVfTUFwTFc3UlI5ZXoyYTBCRzJKc2pJZGlIZWdHcDVSN1czSGJyX2tVVQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 08:00 PM IST",
-      "brief": "Sigourney Weaver Reveals British Citizenship on Lauren Laverne's Final Show - cwibc.co.id. Covered by cwibc.co.id and Yahoo.",
-      "image": "images/sigourney-weaver-reveals-british-citizenship-on-lauren-laver.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "china-cancels-premiere-early-screenings-of-dune-part-three-o",
-      "headline": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US+UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTHJsaEdJdW5ZOXZMN3BqRVpFQmJQVFFwM3pjejJwSW5oQ3hXZzA4bTFWdUhQRUVMRlVpTmZoYmdJcUdna3BWcjJzWFBmVGNvalBaX2RoVU5DTk0?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 05:09 PM IST",
-      "brief": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link. Covered by 3 outlets, including Reuters and BBC.",
-      "image": "images/china-cancels-premiere-early-screenings-of-dune-part-three-o.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "joanna-page-says-festive-film-and-tv-roles-means-i-am-christ",
-      "headline": "Joanna Page says festive film and TV roles means 'I am Christmas' - BBC",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52eFRwWTlzckI5Smdwc3M5bDdTSG1wYU9ZVzNCcTJvb3g0cjFUVkpwd3R1dFRWc3NuRW1FRUdEUTAwcVhBcVNLeU54T1FVRjRCUVYzOU5ZMlMzSmc?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 02:22 PM IST",
-      "brief": "Joanna Page says festive film and TV roles means 'I am Christmas'. Covered by BBC and BBC Entertainment & Arts.",
-      "image": "images/joanna-page-says-festive-film-and-tv-roles-means-i-am-christ.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "naga-munchetty-s-bbc-breakfast-farewell-presenter-pays-tribu",
-      "headline": "Naga Munchetty's BBC Breakfast Farewell: Presenter Pays Tribute to Charlie Stayt After 17 Years - International Business Times UK",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWt6Z0VQY1NQNTAtNnRzcDVLOHZKX1VJZURWb1JSWmJra2FYZ082ZkJBV1V6a0lhdWd0ZXJMOHhQM1cteDV5cTFtd2RtRUh1SmFKZHNGLTZwZHk4SEpBVWdLcWstdGVNOXlPTEQyZVJVM3lVNU1Va2tIN3lRZmpNd3hhSmdCbW9GMXR6THVCR3c5VUFMZzBZXzdKRUZZSDQ2QVF4c09VMXpNX2FTcndzTA?oc=5"
-        },
-        {
-          "outlet": "International Business Times UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVERHUTFXYW9lQUREdk15WEl3anJNOE9zdjdpZTdYV2xtbHprbG5wQ1FVVVVUdFRRbEJhSTZWMVI1Slk4TV9lZnpjREh6djFsMDc4Nmg0Zzk3YTZNZVFnVVJvVVRSOUtldXhvV3pkdjJUa1JyVFNKSEZoR3owRHhGYWpFUDlJUQ?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yaExaRUwxaTY5VXNoazlGMWlmTEVnc1VnSHdjVzFkdjhhRzdLb2R6djF2ejdzeGRtNDFycGZKWmxFazRRZ1VGdXlVaERSV2NDd2NIdl9vY2N3bGM?oc=5"
-        },
-        {
-          "outlet": "TVGuide.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHJvVTZkeVJiRzNvSVdYTVY0TlRYZ2dTUnBPRkluNWJqRjVHWUk5RUhQZnBOTjd4M3RVMzFkNFhrS0ZUUWR0dXNpNllHa1o0a3BBUkhabkxZbWhVaEo5ZTZRN29SV0l4ODNYMW9UTFVMZGkweDNZem85WkE3cTJxbjRmUHFqTkp4c2JNLU1CTQ?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 01:21 PM IST",
-      "brief": "Naga Munchetty's BBC Breakfast Farewell: Presenter Pays Tribute to Charlie Stayt After 17 Years. Covered by 4 outlets, including London Evening Standard and International Business Times UK.",
-      "image": "images/naga-munchetty-s-bbc-breakfast-farewell-presenter-pays-tribu.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "published_at_ist": "21 Dec 2026, 01:17 AM IST",
+      "brief": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression Of Him: “Beyond Honored & Tickled”. Covered by Deadline and Hollywood Reporter.",
+      "image": "images/colman-domingo-praises-kenan-thompson-s-snl-impression-of-hi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "live-aid-promoter-harvey-goldsmith-dies-aged-80",
