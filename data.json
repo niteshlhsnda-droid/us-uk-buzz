@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-21 03:24 UTC",
-  "feeds_ok": 11,
+  "generated_at": "2026-12-21 03:54 UTC",
+  "feeds_ok": 10,
   "feeds_failed": [
     "Google News — US Entertainment",
     "Google News — UK Entertainment",
     "Google News — Hollywood",
     "Google News — UK celebrity",
     "People",
+    "Rolling Stone",
     "Google News — Trailers",
     "Google News — UK TV",
     "NFL",
@@ -57,8 +58,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "21 Dec 2026, 09:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -66,8 +67,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "21 Dec 2026, 09:04 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -76,7 +77,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -85,7 +86,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -94,7 +95,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 84.3,
+      "newest_age_hours": 84.8,
       "error": null
     },
     {
@@ -112,7 +113,7 @@
       "items": 4,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 79.2,
+      "newest_age_hours": 79.7,
       "error": null
     },
     {
@@ -121,17 +122,17 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Rolling Stone",
-      "ok": true,
-      "items": 10,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 01:16 AM IST",
-      "newest_age_hours": 7.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
       "feed": "Google News — Trailers",
@@ -184,7 +185,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -193,7 +194,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -201,8 +202,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:48 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "21 Dec 2026, 09:14 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -224,7 +225,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 08:54 AM IST",
+  "generated_at_ist": "21 Dec 2026, 09:24 AM IST",
   "story_count": 11,
   "us_count": 5,
   "uk_count": 5,
@@ -271,9 +272,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 08:47 AM IST",
       "brief": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86. Covered by 3 outlets, including Variety and Deadline.",
-      "image_credit": "Variety",
       "image": "images/lance-henriksen-dies-millennium-aliens-right-stuff-actor-was.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Variety"
     },
     {
       "id": "real-housewives-of-beverly-hills-star-bozoma-saint-john-hosp",
