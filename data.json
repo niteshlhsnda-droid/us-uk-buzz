@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-26 23:54 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-27 00:24 UTC",
+  "feeds_ok": 18,
+  "feeds_failed": [
+    "People",
+    "Google News — Trailers",
+    "NBA",
+    "Google News — US Sport",
+    "Google News — UK Sport"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
@@ -9,7 +15,7 @@
       "items": 70,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -17,8 +23,8 @@
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 12:30 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_ist": "27 Dec 2026, 03:20 AM IST",
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -26,17 +32,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "27 Dec 2026, 05:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — UK celebrity",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:57 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -45,7 +51,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 03:58 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -53,8 +59,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "27 Dec 2026, 05:43 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -62,8 +68,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:28 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "27 Dec 2026, 05:49 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +78,7 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -81,17 +87,17 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 94.2,
+      "newest_age_hours": 94.7,
       "error": null
     },
     {
       "feed": "People",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:03 AM IST",
-      "newest_age_hours": 1.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Entertainment Tonight",
@@ -99,7 +105,7 @@
       "items": 2,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 219.7,
+      "newest_age_hours": 220.2,
       "error": null
     },
     {
@@ -107,8 +113,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 03:19 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "27 Dec 2026, 05:48 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -117,17 +123,17 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
-      "ok": true,
-      "items": 57,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:59 AM IST",
-      "newest_age_hours": 0.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK TV",
@@ -135,7 +141,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -144,25 +150,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:54 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "NBA",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:47 AM IST",
-      "newest_age_hours": 0.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Premier League",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:24 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 05:50 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -170,7 +176,7 @@
       "ok": true,
       "items": 76,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:11 AM IST",
+      "newest_ist": "27 Dec 2026, 05:40 AM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -180,7 +186,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 03:54 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -189,42 +195,160 @@
       "items": 37,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
-      "ok": true,
-      "items": 63,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 1.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Sport",
-      "ok": true,
-      "items": 47,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:59 AM IST",
-      "newest_age_hours": 0.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 05:24 AM IST",
-  "story_count": 34,
-  "us_count": 13,
-  "uk_count": 17,
-  "us_uk_count": 4,
+  "generated_at_ist": "27 Dec 2026, 05:54 AM IST",
+  "story_count": 23,
+  "us_count": 9,
+  "uk_count": 11,
+  "us_uk_count": 3,
   "category_counts": {
-    "sport": 15,
-    "film": 7,
-    "celebrity": 9,
-    "music": 1,
-    "tv": 2
+    "tv": 2,
+    "film": 6,
+    "sport": 10,
+    "celebrity": 4,
+    "music": 1
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "harry-potter-review-hbo-s-sumptuous-detail-rich-series-adapt",
+      "headline": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US+UK",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaeUZWLWVySkZJNWhVZ1V3SDZ1eFpTdlpEVUw2UFJ1LWUxYjNIU3d5b2Qza2VwUHpBOTVXSGx1UkpPSDB4NTN0YzV3M3NFY2MzWXFmQlBJNjRPMzg?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSzFSNzFQdmkzUXVfUmhCWlNRVlhZeUhjbzJXZnltaldva19aX01ERExEVXFqVjE2WmdOTFNSSmpqNTFhZXNtcEVCUVA2M044T2dsSzJRQmJBTDB4RFE?oc=5"
+        },
+        {
+          "outlet": "gadget.qoo10.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUd4SjItbHZJcFZnNV9aWE5MQ0hsQmVnY2dhQnV0YzBvdVcwOFdXUHpCY0VQTUs1anJmR00xYnNGOXFYMDZYZGdfSzZUMFp0NFJyS0lZb0ppYllvVHdUN1UtNHpaWXUwVXBlVVc0UHBvSUpRZkhCR2dOeGtHOGtpbk5IUndyeHlselhJcVdJLUl4ZUdoVzBtZnZBTkprZVkzYTBmNE9oZ0Q?oc=5"
+        },
+        {
+          "outlet": "BeritaJejaring.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iZVZaLWRiOFlIRGdPSlpVcEo4TXVfWXM1NlVMVm8yRWZ1VlFvT1kySTduVF93Y3lUcmRkdDFlNWhVUlZ4clNrdmJUdjdoT2JXVDh0NnJYcy11QVRLTTVGc0haeVVQQ1dyTnFoQ2JB?oc=5"
+        },
+        {
+          "outlet": "cwibc.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wWHBxNS1CT212dElYSVlIOXZCaUhFVlNxNDdwLWNnS081dmpxb2xERVlOQ2xnS2VRdDU2Q0RaY25FenJiZ2h2dVl1MXJ2bVl3d3RUdlc2SnAwVVdEVGY2TmNn?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEltSU9Wcms3cHBFcWtPVm9ubUY2a3RoNFdZal9rZTI0cWNJZjdfUktGUGRSeExadnNiX0lvdTFYSlJ0VWtfUFBxa2N4aFpxbmVyOG15eWVtNkkzcFpJV0JBM2pfbkM2ZG5TVVRZZEJaazlQNGQxTF9BMUpTQURtOHZQYjc4eHZXSGZKcHgxUXdWeGVJMFE?oc=5"
+        },
+        {
+          "outlet": "Inquisitr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yY1dhQlhWZ3dhUDN0MXRCcEZjaHNBSjAyNW5XaU41d191S3d4UTBObm5yaWJyS1JDT1RtTEdQVXVkaDdLRjJwT3NvT25fMEZ6Ynl5aW5ScW5jeGRLUlFMeXlfLXI4UlNjbU5SaEdtRlphdw?oc=5"
+        }
+      ],
+      "source_count": 9,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 05:49 AM IST",
+      "brief": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for. Covered by 9 outlets, including BBC and gadget.qoo10.co.id.",
+      "image_credit": "Deadline",
+      "image": "images/harry-potter-review-hbo-s-sumptuous-detail-rich-series-adapt.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "emma-watson-celebrates-major-career-milestone-after-taking-a",
+      "headline": "Emma Watson celebrates major career milestone after taking a step back from Hollywood - Nine.com.au",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3Z4bC1TZmNqdXZ6ZmlCcHAxSTYxYlJDelJNckZ4VFlNM0NmVEtfNk1PTV85eWJwaS14eUFYZkgxa3FNeGNGMWV0OHNHNVdlYjVpVkgwU2hTZWNQTGNFQzh4VE5hOUN5bTR1U2xVcnJxa3Y3ZDFqc1ZvV3MzRkVMR1kzZUttRV84dGw5Z3hjb3o4ZGxqdmtBQlM2dTg?oc=5"
+        },
+        {
+          "outlet": "Nine.com.au",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNTUmhpeWhpV2RJRGtWejFIal9uNGs0QkM5X0g4cEZ5Yi1mU1ZfY191MlQtanNTSnRDUVpGNWtzUmNoUlBUN3dVQU84ZzVsX2d0YXFuTUt3RFZ1MGlyam83OWwwMVVMZUlpdVdFWXVsbXd3YjJTLTNlcjJac0xHNE5zYlZESk1qT1lVNEZqTFZQNVRrck5UQkNKS3hmRFZNSTZUcmlSeHFmc3V5T1JDTWppTTB0M1lwTjRKdWJuR0dENy1jaTRMNndYMlNhQUtUNVE?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3BNUF8tNjJWQVkxVVlYcUtlWnBGYS1FUDlDWW5fSm1FUVRJWi1hSzU3YXQwYTQyN0VRZkY3VFBLc3h2UEVxbHduN3Bza3ZsNk5ZRDFOVTdHSDY4eWdqeThIUVVGdTRFTmZTMnhJaDJYd1NBR1BKT0FaMXo4RGl0YmhYQ1hsaURDVzc4Tg?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 05:28 AM IST",
+      "brief": "Emma Watson celebrates major career milestone after taking a step back from Hollywood. Covered by 3 outlets, including The Independent and Nine.com.au.",
+      "image": "images/emma-watson-celebrates-major-career-milestone-after-taking-a.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "you-have-to-think-to-change-something-maresca-on-donnarumma-",
       "headline": "'You have to think to change something' - Maresca on Donnarumma error",
@@ -263,273 +387,8 @@
       "image_credit": "BBC Sport"
     },
     {
-      "id": "fatherland-trailer-the-times-of-india",
-      "headline": "Fatherland Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ - The Times of India",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": true,
-      "sources": [
-        {
-          "outlet": "Digital Spy",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlhDTmUta1lrSTlHdEs3QUI1a1Q4Q2dsUWl0Z21qeXEwbG9SWDhJdU1XT1p4aW5GT2tacXFCUXlQOFdqOHo0RkZLVHhzMnRPNkwxRFBldU5yQUl0eWlEakIycXMyYk8wR2t2MFVkT3JaLWZ0NEczWHJRaXhBd2JMSWI5Y3U?oc=5"
-        },
-        {
-          "outlet": "Swindon Advertiser",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDFTTWFDSVg4SUUwcHBWTl9fREg4ZGNrN1hRa3QteHU5YmJCckt0MU0xclVzRnRrTEI4ZWppWHBLeGRVWlBaWWtHdTlJb2prb1VNS0ZycDBiZDJpeFdtQU94V2I0MnFJbGpTWkVGZURjSXRMLXU3T0NhbFdaU0RnMzZ5T3BxOXAtd1ZjejBIaTRIdms0TGJtdDlRcFNEeHlFLVRhTnh0OU9oLVhXNDZxTjk3UXhMbzg?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDU1QWlqbEg1SmJkeDdPSnNualBaVkZicjdYSENDaGk1cHY0Q0gwQXZGZlNlbnBndjNIMFZxWW1UQW1mZzBBaFZqOGxnelVZLWQ2bFZ6ZHRoLW1BTUZxLUtabGF3NFNxRDBidDlpT3FDLUszOUItUTlSRnRsNnpkUzVmaW1HVXc?oc=5"
-        },
-        {
-          "outlet": "Dark Horizons",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wamx5ZEZKUmtSSVZWSjIyU1pqd0MxNU02OFFuZW5wOVdfU0s2TTdLd3JGcUVvUE90ZVh0V3M3cGlUeVg2VkJ3QUNDU1JLeXdvSlJ0eERfUEpQWUpMVHVHNFJwc2VpSjRJQkJpOGtULW1KX3RXNnc?oc=5"
-        },
-        {
-          "outlet": "keithlovesmovies.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZTcwQ29hcmJDTTBsU1hvWG8zTWxaMzdtdUNTWU15cHJtaFUzRDMxa0ViM0VDMFhsQnNsOGo0Xzg2MTkyaElOZnpyZ1N1M18zSzBrZDkxV2pha3dTZ0NTNzZNaXNDcHgyR0lma081djk0S2p4bmZtUGJIb1Y?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLWlWbXhVRWxPVFF5Wm9FcElqNk1qTWNwejlFNUV5Y3ZyQ2NXX25UWHNiNHZMbGFpdXM4aGZhckYxN2RPT21HSE01QlpSTTkwRk5oVkpKWEo1Y09XVTRxSUdSNGFfdHRpUXJEb2s2QjY5MFR2RG1pdDdB?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGUUdZU01abURqLXJKWDdkOHpGWkpMRm5kVjlJVElvX083QXFqMGpNcmlSN0JJZ2JTaVJQMU85M2dKUThySGwtc2dvY2w1eDhQSGpIYk9naDZfUQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBna3hsTWliMC1uYTQtMzR0SWNZUVV1MjBhWEhWU2JPdHJFNGxOV1N6WFZRWlNIaFpXVnBVWEZBbVpxMGNyc3NfNXZwUDlIVkJqQkJjbFIwMGpzVHNDbFRUdlBmQUxCX1RFclhoUzR3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FdTdhOUEycjJBa3pQZmFXSWRCajVTVWdOdTlMR2VsNlYtUGg3d2pRMS1YRkpEbGVMUnRzS3hMUVI0cXZkbm00eGRuYVdCeE9xdUFqSTZYbnNpSmdrSmdvb2FBcmI4WndQRk5VYnl3OUV4eF9iVVlkU054SQ?oc=5"
-        },
-        {
-          "outlet": "Vital Thrills",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNVBpTGoxdjEtR0xpTjU2N3pEQlJWMi1FZVRDVF9yUWloNzUyTjcxRkV2dUx3MTFuaWxjTHFTUVpId2MxMUpMcVMzVnN2NC1NangwRUxfVVJWbElzeFZUWWw3Z3FaaEthcUw4MEJRVU9XanNjY1U5QUV3?oc=5"
-        },
-        {
-          "outlet": "The DIS",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDFlZlc0THptZmhucVJqRlZsbk9fd19FQWN5aGYxMVFwb0ZseDIwS3c5enZ6TGw5QVl2djN6end5MHNyNE9obnV1eU94NkdHYkM5NFpqZ1c5NFg0RVk5V2J6dndCa1c2b0tEX3NDV2hRQVZkV05ZN3V3TndrMGwzZFBOYWo4RUtZVFVIQVNxenpaQmZ0NWFkVXFET2RpcXpzeERjVm4tVQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDWERpOEpnQlN2dzFHVzBweDBuV0JQb1ltWi1sNjAzYVFya1dDWDByZ3ZDSkJKMWo3WUdwclhRR2Z5OU84Ri1WQ2Q5cE1nYlZZcVdQMFdPTjMyaEpjSkdNYmIzaHR1ZmRYb0lzTlZHdlZ3TzhKYlVIelFibw?oc=5"
-        },
-        {
-          "outlet": "Official NBA",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55cWxJbDRFNEdQZW1MWWs1M2h1QXFKZU1QdHBySnpQMVJDdE15OFZQOVhEejhtcFlWVW5YclFGSFFPQWpSQ1pyQ1VRWDFhUGI0bWltUmVIUmV0ZDRlZHlHTzV5V2ZZZjlWQkhjSzd3?oc=5"
-        },
-        {
-          "outlet": "Hollywood Life",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUkdZQzRJdVBzNlp1clhEOVVkdEVCSUJYVU5hQ2tKS1piWnZNNGFYX0NrcU5jWXAxa0ptU1FHZDNJMWdBTDZVRF8yZW5Vem9zUHlkZ0FDMFdScDdad2Y0ZlRVWFpGTG9NaENTUm9Ta0Q5Z0diaGJsYTlTS0xsQWRSdGR1dWJaVUZJR0HSAY8BQVVfeXFMUFhHLUxnbzltckF6dkdIVmkwRDMzZHA1UXRuQTBuYWJEaDJNMkw0YlNTWXB2bEh5VjkyUXIyQzVzVWNpMjUyUThrblUza3lqZjM2WWVwOWVmWVF1dTZURUNCZWlFUkhJSC1ETTYzLUFRY1I0SC1NWlUwMWk4RUxtTkZrQnNoeGl5WlBDVVB5QU0?oc=5"
-        },
-        {
-          "outlet": "RTE.ie",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmdxQm5MLU1vd3NRTlF5THRWYUdpSTlwd3pSMXlXekhOX2JPR0xpQVROQXludG1xZzV0eEh3QzJQWENwV2RGQ1pwVUloNkE3REE3aEU1WHJLWFJYdkdkclFZY1o0RzhOUVRQcFljZHBaV25UMm9waHN5R2xHWEhrVjZaXzBKeHZmQWU4Z2xLRmRwMFBqVEpmUXFDdDNxcmVPVk5kSjlTaUNldw?oc=5"
-        },
-        {
-          "outlet": "Wilts and Gloucestershire Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGx2Mmw1V2s5QndZLVNFRklIZ3JOUjl6QkNHcjFleURia3YxREYzTTQ1bU9RbjFaTkVnbDJoMkM4REJmajJ5ZzNxODNBeVhhZTJwX0gyWmxtSGpoZjB6QkdIM2VHbVl0WUpiMWpBTG5uUzRWaDZKOXNtekx1UEV6Q05nWmdNNHo2UnVoX2E5QUw0V1VOQ2RJQ0hEcjNtc3hzS0pyY0QxclFLVkhJWGlQTm1XY3pkVXM?oc=5"
-        },
-        {
-          "outlet": "Surrey Comet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXAyRUhPR1NwMGk2MDlSWWN1Yk1xMG9nUEQ4WWZ2aUw2VEJQX0ZDMGVycTlyZDlmS1RZRF84Ty1pbFRwZVdwOFhJclZ6ZnBqOTFwSG1YSkxELURDUXE5THR4M2E3NnVSeVFoVWZ4NzhVN0x5Q3FLNE5nYXVRY08tV19pYjVpa0htZmwzaHdWeWlTZmFuaEszU3R2NTl2LU56bTdEVHl2YU5HcXF1a3pUcXlXN1B6NmxMaEo4enBuWQ?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByWG5OWl8xMW5zaENqTE1jTEZUTExtTV8zRWVBVjZiR1RneVBTWGNSMl9YclpGbG9DQm5zUUJoY0NHdjQwX0JZa2dwT243MlNJWlJVaHlpUWN2OE5oa3Q0MjY4TUZvdFpXRkE?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd1FnT25VMFZ2U1NWb2RWc2ZXRlF1eFVGbU5uVlo5QThzdElKdWdIelU0U2JxMVVuOHRoUzJ5YlJEYnFwbEx6T0RGZmZjV1pGYUNVM1FGRDRNNzgwRVBlZ3VhcnhfOHB6RUtCcXJDVGVQUC1leEZnUlZWUWVwdFkwVWwxTGVpLUE?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUF1bFBGTzhWdU5XeWlFdmdmQzhmamJSUXIyR3A4bTlGang0N3d2VUJzX1NWMkd2YUNmemhwVldNanlLQlIwbUV2NmJzU2NaTVRnMmxWa0w3a3hWMFZOSEQ3OURFMlVsMVZRUUU0Tm40dm01OUlBVk41Vmtpb2VDWGlnQmR6R1B3NUplMTNGRzdPaWtkdllWR3N4NDBwTThDYjlTT2FmbDJtd05rR2tN?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUDRyOU1mRVFXdnhlSE5EN29jSXd3V1Vqd05LMXZlSWJGVlM5YmhfOTd4QXlrdW11TWVmSEVGd3ZhTUpmNWlCTFdWS3dQR21pZl9LZ2d2VnN4djVNdDRTWkU1SXJwZFYtbUNCR2YxVk9EQUM3NExfZTVLaTRFU1lCb0lHMkVEMGlzeXdWZk9UclNlX2RyMXJZanVma2swdC15UldqeVNFX2ZWMlRDNjVfMFlEZERLM1JjdmpOM21fNkZURzBvYW1ZdjVLYV9NajVBTlVBTVM5NF9yTXplVmFFQi1OXzUxdVdJNFdFU2NxVVpfeWVIUC1DOFJBOXgtR2lNS1JacVpocC12S291dnI4Z3BOSDd4WGEwUE9SSUd2VHNGZ3NwU3fSAasCQVVfeXFMTk5zS2hYcVVGcjh0VE1welFUWXRSRmpQSWE0b01ocFJ6TmpLeWc1VXA0VDVOV01rXzRRTW9Tekpac0k4ODNaZmJlVVFfaXh4THozbW1JOUplanVyQlpobTlOSk5JSWxSbFdGVGE4WmRDSDcxQUlLMkR6R0h2dDVjdXpkS2pPNjNRZVhhbHMxUEZabzNIcmZfaWRnc0NPTWh2NklkdjJRSUdpQmJ4X2NoTk8xQmJsaVVrUkhOVzV2eUlXd1oydWFUZWR0d3JHeEVyS21iZHFSZGVuMUJ0anRjTzE2RUd0YW5vUV9rblpGWTZTeFg4bFZ5VUJCV29NVUtkUzAyQ3E0Q1hhSHpZYU1UQUJDYVZZd2FqMlVmeE9jVTBWVkRBY0c5MHFna2M?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCV0pHcXdBRkJ2X2xqZHRON1VZSlpyV3ROMVFmbTN5NXV5bS1LVFVlUjk3VTNzSTVXemthX2Y4anU1MkNXbl9JTlVhS2lodW1mVVVrMVBYc0FrcDUxLXJSMjl1QjhxcFZG?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EWlBibnpnU2tlS2JsbXFkRFlweGZObkJhSEtFaDVUNTE1WEtyWndZVmtvRUxXVWdtcDFabllYYmdVZlhiWXNLZFNoY1FqNUh6clBHdGdGUE0wUQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VQjFXUWxZVGVNNnQtcWhNVXNMSi1UZnlXV2VRTFBEdldjUFlHcHBiVWZfOURObzNDTlJ2YXZ3bndDVVRENE5PanN3UmJlRzZZSnRfNlZvdjZXM3FtbGVQWmlHcXlfWjY0cGpKQVY1THE3ellMdWloSktfNA?oc=5"
-        },
-        {
-          "outlet": "Mashable",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mOGJEN245XzNuN1hacmtBMUtwT1lUa0JYb3pJbnEycWxmZzA4aFN4M1FPZkVKVW1nMC1GbWJvTWpPaXZLbGRTMlJWdWxsb2RKMkpjWnZsRW9rV01EV1hBaHZmMTJfMFlHcVhwWklR?oc=5"
-        },
-        {
-          "outlet": "Animation Scoop",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzI1ZVlORXdLR243TmxZUHJIbXprdGdOYkNWZ2szTm9NdzYya0dGT2ZZVEtCdmozTjRYVTJURlJuWU5jRXZEdm9abk9BVG5SXy0wb3Qxc3MzSEFMWC1hRU1XdWthWFVQUl9mYTJyMy1qSC0xVW1OOVNmVldVOS10b3hxQlN0ZmJxYnRyUElB?oc=5"
-        },
-        {
-          "outlet": "Inven Global",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcUhPdWh6OEJZSkdEUndSQUxKZ05UbUtpZ0hzeFBEZzlPMVV1aGFzZHBTZTI5enV6UzVVRXFrQnl0ei03WjBuR19EUzBUSDl3cUtLdDJwNjZIOHFmNUZmZWpmVDRWTkxyRFBPUEtqNXB5NXBJVU9lTWZxdnBXc0xMalBPY2RscTNGeWZ5OW5XYmFZRjlKWWNPRVpwb2ZRRXc5RVJGczktTHQyRTFhOUU2VkhNOEM3RkNSS3BEYUZlRnJvNVdPaWJHdG9zdUw0UQ?oc=5"
-        },
-        {
-          "outlet": "Bleeding Cool News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2VvNGJTaDRweXNVRWZzQWJISHpqem1xM3dTVjNGNnZ1elE4eUppZ3BzT0J2ZlJ4RUVRSFE5djdmVWlFZUg0WnBYb1k2enhQekR6bjVQLUppVXc0LUZMeDJjTEhrZ2lqLW1CeE1jLXZ2VlRDRTBFcHNEc2xScFpUNmdXRWotV0IyRzBUNklHeXdndEd6eHRYag?oc=5"
-        },
-        {
-          "outlet": "Animation Scoop",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLThEcTVPRy1xcG9kMDJkc2M0OW4yUWZOVFRHLXlYOEh2VWxoUzVmcEZLSDNyaTRsLXR5U2tDVzNTbThLXzhtUWR1VUVNRGZ6OVVLdURZTkhuT1htNEQ4YXNmYXJMdUJUcGsxbXhEbHFSbzYxV2dVUllnZTM2d29TQWNZckI0VUdYdHJUQTFFNS1hOFFHcmVnYXljTldESjhnUElWMGNR?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjloZ25KTnE1R0R2Z1RESmxQa2VIWTZDcDhPSGhnOHpOSGYzLWVkUVhlR0M2RzhiZ1J6UXdlWkladjNPOHJoXzk2Q0RHbk1jNzRrM1J2eUhkV2xacFJZMTVmS0ZIMksza1owaGwydmV1NzZfeUdGMURucTVKTXBjMUJ2dmpyRnZHUU9FX0FyWWZGY0YzazVyS0xNZ3BfM3ZrMFFUU1poNS1LNGo1cHd2eTl1elpIZw?oc=5"
-        }
-      ],
-      "source_count": 20,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 04:59 AM IST",
-      "brief": "Fatherland Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 20 outlets, including Digital Spy and Swindon Advertiser.",
-      "image": "images/fatherland-trailer-the-times-of-india.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "wolves-2-0-man-utd-pereira-excited-for-the-future-after-big-",
-      "headline": "Wolves 2-0 Man Utd: Pereira excited for the future after big win - Premier League",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2xIWHFnWDc4NGRBN19qTTJpQzhIWi0yNV9qZC1UY3pHZVBMX3FfUmpGVXFIQnEyRG1NQnM0NlFJakMwMksyOGJJYXVWZ1RhbkdfMWZnaGw5TmRuS1Z6SGxqMXVjTEhBU1VDcFVabXpjVC1QRUIxWDBQMjgxOExRcmxhMUNFQm1PTHZFSFVaYzY?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSm9YQW51ZlY5cmJUYXJ4RVBSNFpqZkFvMFYyZ1hDSW44QXE1UVE2d3NFdEZmeFVUbEUtZXRybUJ4ODl3U1Z3WHV1ZDdZdTVabUlsUk41cmppNWM?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUxpeUIzTm1xUGRZNU1fek1xMWVwdTN3LXFUcnZQcTJReUd5T1ZBYkJia2NIalZpbGMxbUpoc0l6ZGxuRm8zSnhWZWJ3RE9DNWpaOU15OE1BeXVQNEF0am5qV2xpZkUtMjIzRXBxN21YTVVObDNhaFFlSkhRc3dtc1RMdXNyTUF6aWxYYUFoMlc?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UWhCQ0k5eDdVYjFqbFdzbmtiazJxX1NXQWZJUGtjaWowUEV5aC04Y1VZdjVFd0FvN3MtUWxUZWJUanRySzVDM2FKb3luN0RYR291VUNvOS1jelFHcFc0VXM2RVdUSXhXQTZyOA?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcFliRUcwYV9lUDJkaTNEaVFuUDVLY2lwYnRoaDdEb3lIT3R0bGlvYl8taVlUUzI2QXRXNURlNkhkZjMxQUNoUXYzYkZpRlZya1pTVTZydE5CcEJLTzZTc3JISEFwdHJZczdCUVlTTzJKLTh2V2Vwc1NJVVY0SEdfRGM3RU9mYTY0cDVQT2Y5ZEUtVHRHaHQw?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 04:45 AM IST",
-      "brief": "Wolves 2-0 Man Utd: Pereira excited for the future after big win. Covered by Premier League and BBC Sport.",
-      "image": "images/wolves-2-0-man-utd-pereira-excited-for-the-future-after-big-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "georgia-safety-rasean-dinkins-arrested-for-speeding-on-chris",
-      "headline": "Georgia safety Rasean Dinkins arrested for speeding on Christmas - Yahoo Sports",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges"
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVGpUU2x3cUd1N0ktWldJMHg0eUxJNHMzYnZxU0Ixd0V3LVRhbUloT0ZqeGIzZ0RWZ2cyNmNmOXpwbTNQUUNXdmRzTzFUX2lGeGNIa2NlMEhENW1OamdQLUlRZG0wOTJsaV9GU2cyZWtYcWFmdEUwMnFNeHhhUWVoTVdJU0s4MWlIQ2lVeGdIa1F0ZElxYkN5NjhwTHliQlRyVHhObVBfUkYtcTlScGRnOFB3VmFYSllhcFFDSHZlV1JSX2JwNHEyVmlkVlFoYU4xa2UwMmRrMnEyT0U?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 04:44 AM IST",
-      "brief": "Georgia safety Rasean Dinkins arrested for speeding on Christmas. Covered by ESPN and Yahoo Sports.",
-      "image": "images/georgia-safety-rasean-dinkins-arrested-for-speeding-on-chris.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-",
-      "headline": "Gianluigi Donnarumma: Man City goalkeeper could be taken out of team for a break after Newcastle error, says Enzo Maresca - Sky Sports",
+      "id": "doku-brilliance-helps-man-city-overcome-donnarumma-error-to-",
+      "headline": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
       "summary": "",
       "date": "2026-12-26",
       "region": "UK",
@@ -553,25 +412,15 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JaHlOWmNsRWZ6R2FvcTRJb3dMRlhlTzY3eXFHUklGbzhza0VkNnlpYy1yUy1HT3Z1d0YwZm1IN2E3T1hDZEY5RGJmYjQ3VXR3d01PVllEY19FYTlyZkZ6Ny1MbWpwUQ?oc=5"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYXNId2p0REp1bWJ6S2RmNzZQNDBOXzJNampuWDRRNUlERHdFdkROMDREQ0s4WW14Nlc2N29CQmhuMWhLYTRkX3l3V2ZwVUkySkpSb2hCT01CYXNTa0FsQTJ2YVpsdU5aU2pxUno1Nmc2U0x2R3kxVWdTdlprckswVXc4OEVMRlVRYk1UY3pDc0liLTUydFYxQlBPNHZic1R1cEpnYnlZbHQ0WWMyN1JDWUxRcWVEeTUwWGxBcmYzaGdENmU3cndsejRnMHpRYWpiTnBaLVUzNTZpVGh1VWs0WlZHbDF3R3M4X3JZOXZENGpJMUpNY0FKZWlHZ0U?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 04:34 AM IST",
-      "brief": "Gianluigi Donnarumma: Man City goalkeeper could be taken out of team for a break after Newcastle error, says Enzo Maresca. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "published_at_ist": "27 Dec 2026, 04:07 AM IST",
+      "brief": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle. Covered by BBC Sport and Sky Sports.",
       "image_credit": "BBC Sport",
-      "image": "images/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-.jpg",
+      "image": "images/doku-brilliance-helps-man-city-overcome-donnarumma-error-to-.jpg",
       "image_kind": "photo"
     },
     {
@@ -595,89 +444,20 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82MzZmeWd2SFYxMzhGYVVkNnhBLTZKbHVJVzQyYnQ0dzB1NUY0cnpXQ3ZLdXd5QS1GbkV0Q28ySVBsMjRIcFppMWJyNXhwOVBBaTdXdG1kNW1SS2IxdEtQeDdGMEQwWmZR?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 04:07 AM IST",
-      "brief": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "brief": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser. Covered by BBC Sport and Sky Sports.",
       "image": "images/liverpool-latest-carragher-fumes-at-ridiculous-hull-equalise.jpg",
       "image_kind": "photo",
       "image_credit": "BBC Sport"
     },
     {
-      "id": "everton-fans-pile-misery-on-moyes-as-sadiki-ensures-sunderla",
-      "headline": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win - The Guardian",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXZZUXF3RDZwY2dvbEdlazlSUlBacU5fSDRqUm5ydTBjOGpQOFY0TzUyX3E4dW9Oemo5OXhrT2dQcnM0cGhTTG9fU0R1YW5NRmFoNzBEZC1yRmIwaTZyblNRRWpVTFhDb3F0NmZlLTJUSGRScGZpcHdUX2VYbk9ZempQM2RHRnlqYnBVMm5TV3FObFh2VFVTOEtZdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 04:07 AM IST",
-      "brief": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win. Covered by BBC Sport and The Guardian.",
-      "image": "images/everton-fans-pile-misery-on-moyes-as-sadiki-ensures-sunderla.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
-    },
-    {
-      "id": "star-trek-icon-william-shatner-says-he-was-broke-and-living-",
-      "headline": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation - Fox News",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWQwanJGRktVcFJZSW8taXpTNjFVMDRpVnhMb0tRNzdqLTBiNmxJN3RfRzg0QkFmUlNndkpHUkRNYzB5RFJvUk9wS2hwb0d1V3psM2luNHVCYzB5TC1XWUo4Sk1md2owMkxhb0FfenI3ZS1IUG1mUXVsd01HaTFJTXlndGVRc2N4MHNvLWFoRGUxa3VyU2MyTmRqM2NiX1A0ekl30gGoAUFVX3lxTFByT1VkeHN0SXRQZlpMR0xLTlZqRWVRZlU3MmQzSzhjemhORnh3a3hySTJZZjNUdXUwMUl1c1RMX3NZN1RzeGZRZlJTb2FWNDExRVNkenpHSENJOWt6M0xKSUxIUDFaYS1oUW1sbHlMcXFUc3R2UVF3Q01MMVZJLU1JT0xYODJUX1VDdFd5YVAzdmFRWU5ua1J5bWZwdkR3UUdGTTIycl9Tcg?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHl1cUFFd29IUUtFdDFvUjVvSS1CWFZBbjVJRDR6eHFWZGJrZFBiUVhxeEtpNnFEWWxFNFM2QlZnbWd2QmZhWkxSRVpwaXNhZWhPYTdZZTZ3dmpkcHhDVno3WUQxUEVxUGxJTnNuR1Fhb2VnOE41MzBNYzR0MTZWclNJNU94TG1hQ0lST2xVUi11M25nN2VzcDFUb3FRMWxVUXVDZ29Pb0hTNEhPSTE0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 03:12 AM IST",
-      "brief": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation. Covered by Fox News and People.com.",
-      "image": "images/star-trek-icon-william-shatner-says-he-was-broke-and-living-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "francesca-eastwood-and-siblings-pay-tribute-to-clint-eastwoo",
-      "headline": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” - The Hollywood Reporter",
+      "id": "francesca-eastwood-mourns-father-clint-eastwood-after-hollyw",
+      "headline": "Francesca Eastwood Mourns Father Clint Eastwood After Hollywood Legend’s Death at 96: ‘The Best Dad in the World’ - IMDb",
       "summary": "",
       "date": "2026-12-26",
       "region": "US+UK",
@@ -688,29 +468,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Hollywood Reporter",
+          "outlet": "The Business Standard",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDZsNVl0WnlPUlNkQ3NkWkszMHFwTDRVT0lUMHBBWWVINmt1SlNuZnFsUHBXeDY1N3VKWW10TVdvc0l1RkI5TXZ4VTcxN1ZXTkNQZmxxYnlWdnhHbFhiZjlHal9sV2ctMVo1OUU5QnR2ZDI0REFTeG5kci0tNWdPdC02LUQ1OHlKeHpIbGpRWW8yU3JnRXhhYlREbjFYakRXMTBsS3VwMWRzNElBYXIzclQyS3FvNm00Yk5tZVpn?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOWFvQ3RWbXBBVFlPdjFZcXlabHVvZ0VzM1Q3NGY3aGNaSUdiYkljTTByeHdqa2hLY0RmT09MN2FUZEFoek9tVk1FT1lFS0N2U0djUE1XVFFubHBSZ21vWUxXXzdLWUU?oc=5"
-        },
-        {
-          "outlet": "News24",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPemUtWWlKaDdrNDlTS3NHTzhraDctRmk5M2QxUEpreUxPWWRhelVuaDliSGFGSHhfZFh6UnpobFJySGhJRWlxMUxYbXN6NjhxOS15SGUtbEVfTGZHbkw0RS1pN1NreTRleWRzLUFkang4d2M4S0Q2VDdsQW12OG4tQTVMc3A0OEM5X1JLQm5Fd244RUNmdXRTUmZxZ0k2TDJ5S2JaczFhU2pQdTBMS21DcXBLbHA3QkVHYWlCWXZySmVhdGNfMzBZNFJWczY1VXdiM3N0NHNTRkMxS3Z0ZFZBMS1BcXBmc3hhQlV6Tmh2Z2NhalVUdm9td3F6Q3lDRnpNbmdYMjdxVzhjX095ZzdUc2pYWmo0SmPSAZwCQVVfeXFMUDVmcHI3Um1OOFgyWnNYNlNJVUx3QzRNQXdwMDBZYmhOZ0JNS01OSGZDN0F6SlpxUkdKdHFWWC16emFYbEVMNlhZalUwZFJ2YzZWQTEweXJNcWVYSWk5UjVfZTJnNy1iSXpwSmNLanR2VmZqakJUREV6dXFRZkxBOUFYNTk3YmNjMnJrSGpVRWtldkRWUU1BR19pQUZZdGZxNG9zeDZ2ckNGNTZxVEk4cklNVDk3MjhFR19Zdi1xSm1BSkxiRmhRbXhBT3BMRGsyMUhoQ3JYb0ZOSTJXRkRpbXBDUjNnX1YwRDBnRGhMQ1paXzlsajdibWlWWVEyblR3MG5TcEw0ZmZ0NXg2LTdtQk5RR2s3Tm50a1FLcEo?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1pLZnlZSUc4UHZQMWxCSXEtdVVlV1NseUl6MHItVWROenFQMi1id0hrYlc4TlRQM1lUZkFBRk9hLXR0SmV3VlpWX1dNTldHckl5WDJNUlNKa09WcFYyeXdTbm5lcUdkbzA5Q21qOGNqaWlJR2F3TGgzRlZqaW9QOGhSNEFuamhTZENR?oc=5"
         },
         {
           "outlet": "BBC Entertainment & Arts",
@@ -723,19 +483,29 @@
           "url": "https://news.sky.com/story/hollywood-stars-and-trump-pay-tribute-to-clint-eastwood-after-his-death-13626938"
         },
         {
-          "outlet": "The Business Standard",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1pLZnlZSUc4UHZQMWxCSXEtdVVlV1NseUl6MHItVWROenFQMi1id0hrYlc4TlRQM1lUZkFBRk9hLXR0SmV3VlpWX1dNTldHckl5WDJNUlNKa09WcFYyeXdTbm5lcUdkbzA5Q21qOGNqaWlJR2F3TGgzRlZqaW9QOGhSNEFuamhTZENR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOWFvQ3RWbXBBVFlPdjFZcXlabHVvZ0VzM1Q3NGY3aGNaSUdiYkljTTByeHdqa2hLY0RmT09MN2FUZEFoek9tVk1FT1lFS0N2U0djUE1XVFFubHBSZ21vWUxXXzdLWUU?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 02:46 AM IST",
-      "brief": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”. Covered by 8 outlets, including The Hollywood Reporter and IMDb.",
-      "image": "images/francesca-eastwood-and-siblings-pay-tribute-to-clint-eastwoo.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
+      "brief": "Francesca Eastwood Mourns Father Clint Eastwood After Hollywood Legend’s Death at 96: ‘The Best Dad in the World’. Covered by 6 outlets, including The Business Standard and BBC Entertainment & Arts.",
+      "image_credit": "BBC Entertainment & Arts",
+      "image": "images/francesca-eastwood-mourns-father-clint-eastwood-after-hollyw.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "scott-bakula-reveals-unusual-reason-he-was-fired-from-design",
@@ -771,7 +541,7 @@
     },
     {
       "id": "j-k-rowling-praises-paapa-essiedu-for-perfectly-embodying-se",
-      "headline": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’ - Variety",
+      "headline": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
       "summary": "",
       "date": "2026-12-26",
       "region": "US",
@@ -782,14 +552,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Variety",
+          "outlet": "The Hollywood Reporter",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1hXdVRzUFJHQjVYQVJrZDZkRGJITGZWM1Eyc2FKR0JCZWttNFBlTVJSYXhHbExtX2dQdGhWbUN1UHVITGY1SjJmbExLWl9kNkUxZlZqZlc0cUVHVWZOR1FIcFEwRlI0S3BpbnE5X19YcXZSWWJHbzNwU2pub0JrV3VTVjJHSFlJeTlRZUlvdjFZSXNXd2Vnc2p1OHoyZw?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5"
         },
         {
           "outlet": "Hollywood Reporter",
@@ -797,16 +562,16 @@
           "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/"
         },
         {
-          "outlet": "The Hollywood Reporter",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5"
+          "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 02:29 AM IST",
-      "brief": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’. Covered by 3 outlets, including Variety and Hollywood Reporter.",
+      "brief": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’. Covered by 3 outlets, including The Hollywood Reporter and Hollywood Reporter.",
       "image": "images/j-k-rowling-praises-paapa-essiedu-for-perfectly-embodying-se.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
@@ -824,6 +589,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "The Mirror",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OOTFLRDQ1b1JqRnIySFk5SW50SmwydWQ0cjlNWG5ORTN3VWl6SzRsa1VXVzhmVXhlNHRFUG90c1liU2pBRzk5aWlXaE1yT1dmT3VXS2VWTEttR3M0dGh6MDFMT3NHYlBxTHF4ZTh2dV9HTFVkUUQ4THphNNIBgAFBVV95cUxNN1VSYVFVbEVUV20xWEpQT2c0eGVZenZiQlhxZ3oyTWdMV3hlMHhPZEt5VTM2S0w3NzJzYUozdXhESkVSemUyQWFVX3N2a3k1RUx6Vl9xb2FyNDZDZnJtem5NVV9VQXNNclZVSm84ZUFmZTJRTTh4LTZySWdnUm1fTQ?oc=5"
+        },
+        {
+          "outlet": "Demokratis.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tWG5DdUVteVp2dDNCZzBib2NFdkduckdVdHVXQ0xFdnRZUGZxVnUyWUlVNkJkVGk4ZkJzNFVhZ0ZvdDJaR2tCZ2dTOGV5ek9xN2h3blpHU1BoUzNnZFV3NnV5X01FaWYx?oc=5"
+        },
+        {
+          "outlet": "The Independent",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhNTDd3aWo5SFFfRDY0TERnWHFsYmIzNjg4aGZ3YUFqVTFxZHZnNVRYUGlCNWsxeUxicl9IR2xqWDZLMVIzT2xTV0FRbzAtV2t4b0c4ZjhPV1NXTnVlZHZRY0xKeFdzd1ZFRjBsUFlrVTM1T3AzRnpxSEFab1ZpQ0FPSHRxMWlrQ1NHRmhGYVpSaHQwc3BwLWJQdTZsank2NGhKNktTeFVyZU1Q?oc=5"
+        },
+        {
           "outlet": "The Independent",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGh2WHBOQ25EMDVtdm9vR3RIYUViWlpvU2d0elF5cjlnMlc1b1VfNHpraWhlNDRwLTVnaG0wRUdkeEJ6amwzZ0p0Q2R5eEd0WVpmOVZhZFZFVW9OdVBrN1JfbUdWNlBUdnBDZUpnb2lLcWc3VFZrbENWVUQzamhab3lpNk0xZXRWWUFVRWZPTkg4VnFmX2dHd3pOM0NTeUZEenFPOFBnRTVjWlEzYS0zdnY4ZFJpNkVNOEVCaUQ2R3k?oc=5"
@@ -834,9 +614,9 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XT29oTUlXN0dQeVpHNHlxSGpsV0g2Z1U1MWNLSHB4SmlaU0xYQ1hNbVpXNGp2U3Q4d2pFVGwtWjEwUTlJM1RvS2xuSnRrV1ZkNklHRW51Y0VYZXhIcmJ2VElIYWU?oc=5"
         },
         {
-          "outlet": "The Independent",
+          "outlet": "Newswav",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhNTDd3aWo5SFFfRDY0TERnWHFsYmIzNjg4aGZ3YUFqVTFxZHZnNVRYUGlCNWsxeUxicl9IR2xqWDZLMVIzT2xTV0FRbzAtV2t4b0c4ZjhPV1NXTnVlZHZRY0xKeFdzd1ZFRjBsUFlrVTM1T3AzRnpxSEFab1ZpQ0FPSHRxMWlrQ1NHRmhGYVpSaHQwc3BwLWJQdTZsank2NGhKNktTeFVyZU1Q?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczhuam1YNjFwZVY2Ql9JWi1rbzdqSkVNbnotdFhKbGptektldmlPVjZPNGxDTEZNQ2pXNjRsN1pKODhXV2tjbDk2TWJmYjJjM3luRlZrRWhkRmtTejdGQ0pZTWhSdkdPNk1LdHFFZm84QUdQUmpHZGNNSXhTV2lXSmY0UVNmWjFTUmpRYnBrMElTRHRxU3FzcTFfS29VaXFnWTQtRnNsWkpuZDJKUDYzZWdQLXFnejg?oc=5"
         },
         {
           "outlet": "PinkNews",
@@ -844,21 +624,16 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORHd3YTRmWUk5d05RNmhmaHdjdlphMTRLSDBmMnE3aTFpR3JWRnZTcjFhbzhkYTFIdEZ1WkotajdVZGJUYjlGUGxZT09mQi04eXlBZHFHeE43MnhjQ1pWM1ZxbXJLeUpEZXNWeDFzczNGZ25lcUhzdTJ1cTd1WW5NVjlFeUpsVVZRYXNsY09JOFBHYXp5VThuZHI2N28yQlo5MGZYOHhfLWIzRmtkdUVENzUySEVsTDZBRVdMbVlBY3pWWTY3?oc=5"
         },
         {
-          "outlet": "Nacionale",
+          "outlet": "Daily Star",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0I0VDZQV2o1Q3M4Mm9Ya1hJOFBrRWRsRmJodEFFVTFxS19oMVhCdTlGYXl5ZnFOR0hiTmNOLTlDLTMzaDRXZm0zRVhHV3JxRGpaWG5ZTS1kTWoybjFpbFRqU25RSUtla3VVd1Btc0pFUDBsLWR0RnktUVVKSXVUYjJhcUl2X0xjMGNvcjhfM1NTZ21aUlk1b1VBQ3dCaUc2bUU4RExfRnpiUDhR?oc=5"
-        },
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjVDTl94bjBzbFNuaTlHNE1pVWxLd2cxczhtVDNORE1hZnJzY0pGWGlaVjFLUXVPQWNzMjBaWV9NcWUzYmVzaG1lcU04N1NUNk1KaDlmOVltS3ZpSFFDTnJKZ0lXOHNPZFFPanNjS0sxZk9TNndra2paTG5OejJtUkY0Q1FkRU02TUFTQmM1QjlkRHJHZWVGako1RjVjSEwxQ1hnZE9oUVB4R0lwU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUZraUJ5dHhabHZOM2VhNkM0NjQ1ejktdEg2SVhPVUR3RjdXVEtaYlJtREMySEtjczkzZUpLaDgwdDRqR2ExTi1ieTUzQ2dIVkY5UHpNWWg0dHpRWjJGaFRtaVNXX3NVbjBHUjRzbE9sV3YtdktXb0g4ZFNZenR3VDlEWFk?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 02:20 AM IST",
-      "brief": "Strictly viewers enraged by ‘ridiculous’ Christmas special decision after Lewis Cope wins. Covered by 4 outlets, including The Independent and ATV Today.",
+      "brief": "Strictly viewers enraged by ‘ridiculous’ Christmas special decision after Lewis Cope wins. Covered by 7 outlets, including The Mirror and Demokratis.co.id.",
       "image": "images/strictly-viewers-enraged-by-ridiculous-christmas-special-dec.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -901,40 +676,8 @@
       "image_credit": "Variety"
     },
     {
-      "id": "late-hollywood-legend-clint-eastwood-advised-kevin-bacon-to-",
-      "headline": "Late Hollywood legend Clint Eastwood advised Kevin Bacon to purposefully mess up on Mystic River set - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONlVlVXhFTXlZUjFDRElUWkRsQVk3dWhRZS0wbHNtLUJsNkhqRzJRbGsyYjdmSFpIOWw2LUNmV3V3ZnNFTUZ4ZVVhVk1YZGl1MU9FZlNCLXlvUUxuTDJEZHJ4TmpMTXdydTZZQ0hwTjFhLWk2Y2Jvd3NobFFFcThFNWRfRGRDNE1yS05mc2h6LU1Wa2dGcm04em12UFF1eTBUSERUdEJHUS1XSFpGTUNXYnBxM2M2MWVhZ0U2cTdfVlB6N2ctYXkwNlJlZkFWc0VxU01SVFVwdG1BeWZpLXY5WnY2UUdvbXBxT0ZDNkprZ3NRVmZ0?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLU93V0ZZOW9WNzhFbUMxWHVCZGU5bTh2ZWREbDlSZllKbENaQzVRQnNrS3o3TVZNSUZlbnluQ0tYVzJ0amlBS0stMlFVZ0d3aG1GNFU1NGoxSE1rY0t6VGtmTl9ldnN0NnEzUHUtV19scHNVMm9TVmswd2dhWXdIX3VwU1pCYmJVaW0xbFlLT3ZrbVgtbzNXRUVaU2VnUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 01:23 AM IST",
-      "brief": "Late Hollywood legend Clint Eastwood advised Kevin Bacon to purposefully mess up on Mystic River set - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and People.com.",
-      "image": "images/late-hollywood-legend-clint-eastwood-advised-kevin-bacon-to-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-prem-bristol-36-14-newcastle-red-bulls-bears-go-top-bbc",
-      "headline": "The Prem: Bristol 36-14 Newcastle Red Bulls - Bears go top - BBC",
+      "id": "six-try-bristol-beat-newcastle-to-go-top-of-prem",
+      "headline": "Six-try Bristol beat Newcastle to go top of Prem",
       "summary": "",
       "date": "2026-12-26",
       "region": "UK",
@@ -953,27 +696,22 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3YVNmSUdmLUF0QW5FSzg0bGhBZ2lCcGYyeHRReUhYM2dmU0NvSjJMWXNPVF9rT2c4VkptenFnR1RjSHUyUzR1UHBTWlJhaXlFZEtHdGlFZjA5UXJnRUIzbklQZjdKU2JVWm1idA?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 01:10 AM IST",
-      "brief": "The Prem: Bristol 36-14 Newcastle Red Bulls - Bears go top. Covered by 3 outlets, including BBC Sport and Sky Sports.",
-      "image": "images/the-prem-bristol-36-14-newcastle-red-bulls-bears-go-top-bbc.jpg",
+      "brief": "Six-try Bristol beat Newcastle to go top of Prem. Covered by BBC Sport and Sky Sports.",
+      "image": "images/six-try-bristol-beat-newcastle-to-go-top-of-prem.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "roberto-de-zerbi-on-dropped-omar-marmoush-what-he-is-doing-s",
-      "headline": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough' - ESPN",
+      "id": "nfl-news-roundup-latest-league-updates-from-saturday-dec-26-",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 26 - NFL.com",
       "summary": "",
       "date": "2026-12-26",
-      "region": "UK",
+      "region": "US",
       "category": "sport",
       "topics": [
         "sport"
@@ -981,55 +719,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Sky Sports",
+          "outlet": "NFL.com",
           "type": "news",
-          "url": "https://www.skysports.com/football/news/12040/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnBPVFhFdENvcy1rUFJIYXdOM2RGUmlTNnIyTjNUdFJwbGtCbE5FUFhNU29uZGJZSjZsRU5OZFdURWNfWm05U1dYOGFhUEFfQndpc0lVNk0walZOMlBOUTA3blNlQWJHYzd1eVdybk5EVnA0MkVjN0RWS3FyTkZxM3IwM3UtY2xZb1NKdA?oc=5"
         },
         {
           "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3VvclNaUXpHeFB2LThjdjVtdUFNVFdrcVRZZ2hIMWpaRkxmdHV3blQxOW1oRWJVb2QxZ2ZCR3Y5WGdVbG9DeG1VT3A0Wk53cGdPaEIxdy1obE5Pcl92bUlMbmJjREF5VVg5bXVJbXdMSDlhLV9qakFjLVR5YmdYRjgyWDVQUDc1UnZVdmtsUUhpN2o0TjlKUXd3SzlpblBG?oc=5"
+          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 12:37 AM IST",
-      "brief": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'. Covered by Sky Sports and ESPN.",
-      "image": "images/roberto-de-zerbi-on-dropped-omar-marmoush-what-he-is-doing-s.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "brandi-glanville-rips-ex-eddie-cibrian-over-alleged-deathbed",
-      "headline": "Brandi Glanville rips ex Eddie Cibrian over alleged deathbed snub in furious Christmas rant - Page Six",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWk1QTkM2cWx5cHJ4dVhlT0dPQndIYTFlWU9lN2J6cFJLNnRKRXpiWWFFMzdocFJ4STlaNmlrWm1ic1hrLUJNenp6Q1VURjRnU0F2c2tEVDh6SEhoUWh4Mi1JSkhtNlpheXB2YjBrZDktM01Fc2xRaW9iU0VNSXY4amFPMDBuRnlzN2FxTXdwV0toMU9YanMxc19jbTVEX1dWNjc4S0tmWQ?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMFBjVWFvc3lZaThmOGZrdHN2d041Rk92a3V3bzRCS2NBQlRuVGY5b1dUaTlEd0t0MGo2cHp3cVA2c2R2UjZBY1JNSHFUV0J6ampHZ2h2ZDBXeV96VGk1X1JNcThQM3A4YkNTeV9STjJCaS05c0xYWFBCODZOSHBNOG5ZcGI0aTNmV3RUQXJDeUhLVDloX1NBNnVEb3l4MjFvTzR6dm9fSTI?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 12:30 AM IST",
-      "brief": "Brandi Glanville rips ex Eddie Cibrian over alleged deathbed snub in furious Christmas rant. Covered by Page Six and People.com.",
-      "image": "images/brandi-glanville-rips-ex-eddie-cibrian-over-alleged-deathbed.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "27 Dec 2026, 12:42 AM IST",
+      "brief": "NFL news roundup: Latest league updates from Saturday, Dec. 26. Covered by NFL.com and ESPN.",
+      "image": "images/nfl-news-roundup-latest-league-updates-from-saturday-dec-26-.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "world-junior-hockey-championship-livestream-where-to-watch-2",
@@ -1096,38 +802,6 @@
       "image_credit": ""
     },
     {
-      "id": "emma-watson-reveals-surprising-milestone-in-career-away-from",
-      "headline": "Emma Watson reveals surprising milestone in career away from Hollywood - The Independent",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3Z4bC1TZmNqdXZ6ZmlCcHAxSTYxYlJDelJNckZ4VFlNM0NmVEtfNk1PTV85eWJwaS14eUFYZkgxa3FNeGNGMWV0OHNHNVdlYjVpVkgwU2hTZWNQTGNFQzh4VE5hOUN5bTR1U2xVcnJxa3Y3ZDFqc1ZvV3MzRkVMR1kzZUttRV84dGw5Z3hjb3o4ZGxqdmtBQlM2dTg?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3BNUF8tNjJWQVkxVVlYcUtlWnBGYS1FUDlDWW5fSm1FUVRJWi1hSzU3YXQwYTQyN0VRZkY3VFBLc3h2UEVxbHduN3Bza3ZsNk5ZRDFOVTdHSDY4eWdqeThIUVVGdTRFTmZTMnhJaDJYd1NBR1BKT0FaMXo4RGl0YmhYQ1hsaURDVzc4Tg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 12:07 AM IST",
-      "brief": "Emma Watson reveals surprising milestone in career away from Hollywood. Covered by The Independent and AOL.com.",
-      "image": "images/emma-watson-reveals-surprising-milestone-in-career-away-from.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "doomsday-at-120m-leading-near-record-holiday-frame-jumanji-p",
       "headline": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
       "summary": "",
@@ -1160,222 +834,19 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
         },
         {
-          "outlet": "TheWrap",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0tsRGd6Y01ralYwQXRFejlIXzFKY1I2TGp5MTFiQ2hzRVBCS2xXUXB2TFNzVXZCM1cxYlpjQVNlUDNlcXlqOVJQX3FoMWpwaGJETl9oMHVaLXBtSncyd1dCWGJ2V3g0QU5jNXhZOFhUb2x4N2l0Z0N2YjJVTnh1XzAzbnVPWkN2NWxmeHcyZ1lCM0Q3YzJJdGgxdTc?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 11:52 PM IST",
-      "brief": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow. Covered by 5 outlets, including The Hollywood Reporter and Variety.",
-      "image": "images/doomsday-at-120m-leading-near-record-holiday-frame-jumanji-p.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
-    },
-    {
-      "id": "england-shred-south-africa-top-order-on-day-one-of-second-te",
-      "headline": "England shred South Africa top order on day one of second Test before battling Temba Bavuma fifty and Joe Root scare - Sky Sports",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTjFwSGxTU2lZZzlIWURRQy1oajZyc2lSQmY1aEw5U1c5ZF9ROE9VTGtTR0UtMU9GRTg5bm1nWUZIRTE0QjNCYS1vWjY1RU9aUVZkUGpIdHF6R0ZHanduWVNnYkdmSE40dWprWVhsOGYtTWZKRUJXZTBkSV9HZFlaNDdsUlEzbXVHeEczRU1HeTBtZHduOVNtVlpIbTRnWXcxQkRlSG5qSU9qR3pINkFoeHd3b1J4M29uWUxzdDFqWmVLMHc3cmo0RVNWVWQ4dUNPYzFNWDR1YnBZd2pDZHdzMVF5SHNmR2g5MkpRb1YxNVpBb3dlNXBj?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:42 PM IST",
-      "brief": "England shred South Africa top order on day one of second Test before battling Temba Bavuma fifty and Joe Root scare. Covered by BBC Sport and Sky Sports.",
-      "image": "images/england-shred-south-africa-top-order-on-day-one-of-second-te.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christm",
-      "headline": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels - BBC",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaeUZWLWVySkZJNWhVZ1V3SDZ1eFpTdlpEVUw2UFJ1LWUxYjNIU3d5b2Qza2VwUHpBOTVXSGx1UkpPSDB4NTN0YzV3M3NFY2MzWXFmQlBJNjRPMzg?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSzFSNzFQdmkzUXVfUmhCWlNRVlhZeUhjbzJXZnltaldva19aX01ERExEVXFqVjE2WmdOTFNSSmpqNTFhZXNtcEVCUVA2M044T2dsSzJRQmJBTDB4RFE?oc=5"
-        },
-        {
-          "outlet": "gadget.qoo10.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUd4SjItbHZJcFZnNV9aWE5MQ0hsQmVnY2dhQnV0YzBvdVcwOFdXUHpCY0VQTUs1anJmR00xYnNGOXFYMDZYZGdfSzZUMFp0NFJyS0lZb0ppYllvVHdUN1UtNHpaWXUwVXBlVVc0UHBvSUpRZkhCR2dOeGtHOGtpbk5IUndyeHlselhJcVdJLUl4ZUdoVzBtZnZBTkprZVkzYTBmNE9oZ0Q?oc=5"
-        },
-        {
-          "outlet": "BeritaJejaring.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iZVZaLWRiOFlIRGdPSlpVcEo4TXVfWXM1NlVMVm8yRWZ1VlFvT1kySTduVF93Y3lUcmRkdDFlNWhVUlZ4clNrdmJUdjdoT2JXVDh0NnJYcy11QVRLTTVGc0haeVVQQ1dyTnFoQ2JB?oc=5"
-        },
-        {
-          "outlet": "cwibc.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wWHBxNS1CT212dElYSVlIOXZCaUhFVlNxNDdwLWNnS081dmpxb2xERVlOQ2xnS2VRdDU2Q0RaY25FenJiZ2h2dVl1MXJ2bVl3d3RUdlc2SnAwVVdEVGY2TmNn?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEltSU9Wcms3cHBFcWtPVm9ubUY2a3RoNFdZal9rZTI0cWNJZjdfUktGUGRSeExadnNiX0lvdTFYSlJ0VWtfUFBxa2N4aFpxbmVyOG15eWVtNkkzcFpJV0JBM2pfbkM2ZG5TVVRZZEJaazlQNGQxTF9BMUpTQURtOHZQYjc4eHZXSGZKcHgxUXdWeGVJMFE?oc=5"
-        },
-        {
-          "outlet": "Inquisitr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yY1dhQlhWZ3dhUDN0MXRCcEZjaHNBSjAyNW5XaU41d191S3d4UTBObm5yaWJyS1JDT1RtTEdQVXVkaDdLRjJwT3NvT25fMEZ6Ynl5aW5ScW5jeGRLUlFMeXlfLXI4UlNjbU5SaEdtRlphdw?oc=5"
-        }
-      ],
-      "source_count": 8,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 10:41 PM IST",
-      "brief": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels. Covered by 8 outlets, including BBC and gadget.qoo10.co.id.",
-      "image": "images/harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christm.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "demi-moore-shares-intimate-family-christmas-photos-with-her-",
-      "headline": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta - People.com",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZURseGxYd1A5MFY3SEFkcS1xdUx4MjcyM1p1VUZWZzAxaDFmQ1BSaWtZMHF4OFZzcHEzOE9ITEhodVY2VGFHZGpaeDBZa0VXREdsSFdoOGU4SWVPQWhuY1J0UlotTjZWVWdfRlVuY29FR0I0T182VWR5Q0VPYjRoaEJTY2lLampNSVd0Y0RCZjR2ZUpBM1JlWU5RSHpjeFRUSFlKNVhJQ0lNUlE?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlo3Y0VQNFBHQzlBSGhzWlJxOHFoLS1VcUNOYTQ5M3BDQ1pKdDlHcU5SRkMtQzVuTkNRRjNsUm0wV3gwMFUzdW9kV1RsUG1uVlRybnF1WUlkYWpUeVR4am1aR0NYbXREQzJReGVlWDJOSDA0cFUwZU1iRWVqeWR5eWRDLWdUbGdrdGVqT0JZOUFSSzJMbUV1NDUxdE9IRW50QkJoLUpoUlk2UzBaeGc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:25 PM IST",
-      "brief": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta. Covered by InStyle and People.com.",
-      "image": "images/demi-moore-shares-intimate-family-christmas-photos-with-her-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "alejandro-garnacho-offered-to-bayern-munich-as-unai-emery-co",
-      "headline": "Alejandro Garnacho offered to Bayern Munich as Unai Emery confirms player already wants to leave Villa - talkSPORT",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "talkSPORT",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjkwQTMxMzdXVTFhYVRZWFNDYjZCckdLZm90clk5Q0IxcnVaT1M1ZUFOUnA1NjQwWXRrNkg3YWYyQW5wZzh6TlEzc3NYcmtRV1BZdVJDc1RaV2lQalhYVFRXTXFzQWxZalp3b3VIZ0FGVFJVMGZLNnZkVlhFSUdZX2dPSElnTTBqMnROOXVvRDgxZk9NaGpOZmVVeWFYMDQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:21 PM IST",
-      "brief": "Alejandro Garnacho offered to Bayern Munich as Unai Emery confirms player already wants to leave Villa - talkSPORT. Covered by BBC Sport and talkSPORT.",
-      "image_credit": "BBC Sport",
-      "image": "images/alejandro-garnacho-offered-to-bayern-munich-as-unai-emery-co.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "lebron-james-bronny-make-history-in-first-nba-matchup-agains",
-      "headline": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard' - CBS Sports",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vdG5IOUJhZVkxcGRfdGQwTEY0SkhMRUxvNHhHYl9MUThsZ2lQOVR1WXkxVDA1VFRyejZTdnRHMnQ1VGN4am9EZVZkZ1FIUDBXUTAxY09VN3hEV1lOUllDMkxUekZFZ1dF?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjBhZHducUcxOUlHQ2RPLVBVTTkzeFpIZXFIUUxJaU9fTHhkVzFCRFFCNnY3SVR0ZnMzLVZFU1J0cXJrSzIyTWwzSV9zby1PVzY0cmtSYnRiWk5FV1pZRmhjbWRfRHdyTjg1cXhpcDJfMzZ1RV8xY1NsT1oxb3VBMlphY2pmOGVjbUV2R3A2cw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWm5yb29OWlh6NmxQZmZwTjFMRXVtcXdXSmRQWkl6TGxIcGVsdzRtM0ZoRkNJYVpHMER6SVpLSHVmX1ZfdTNpOEVCOHNhcDc1T1hlVnk1OGZ2U3VhNXN5czFtZUl2TjVGZ0c4TnlscVI0SnpvNkg5RkNnc0hQbnVCTGVUVi1PTWFBTFhOZGdCMTNoUE5XTXVwcWNHal9vVk1fQUFF?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 09:57 PM IST",
-      "brief": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'. Covered by 3 outlets, including NBA.com and BBC Sport.",
-      "image": "images/lebron-james-bronny-make-history-in-first-nba-matchup-agains.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "26 Dec 2026, 11:52 PM IST",
+      "brief": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow. Covered by 4 outlets, including The Hollywood Reporter and Variety.",
+      "image": "images/doomsday-at-120m-leading-near-record-holiday-frame-jumanji-p.jpg",
+      "image_kind": "photo",
+      "image_credit": "Variety"
     },
     {
       "id": "strictly-come-dancing-2021-viewers-say-show-s-a-joke-as-till",
@@ -1430,8 +901,8 @@
       "image_credit": "BBC Entertainment & Arts"
     },
     {
-      "id": "the-15-best-tv-shows-of-2026-the-independent",
-      "headline": "The 15 best TV shows of 2026 - The Independent",
+      "id": "21-best-shows-of-2026-to-stream-between-christmas-and-new-ye",
+      "headline": "21 Best Shows Of 2026 To Stream Between Christmas And New Year Now You Have Time - HuffPost UK",
       "summary": "",
       "date": "2026-12-26",
       "region": "US",
@@ -1455,16 +926,21 @@
           "outlet": "The Independent",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2c2R0dMTlZlUmZsS3hEbmlNbmN5SFJlVVVKMi1XOVhET1N2NXpxeTdHT2hyZ2pCRjdPQ2QzbjdmelZBdDVzQTlxOVByMFRIYWlnc3dGQjB4WTlCZ3pRa1ZPOXk4aHVJSTM3c2tjOGQ0Qkhnc2h6ak4zNEs5b1o5LXdyZzBGSGgyRGY1RThBYVVRQXF4UW9hOWt4LTM3Nm1xem95QjAwaEk0ZXBUby1WWWZfZjA?oc=5"
+        },
+        {
+          "outlet": "HuffPost UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlJ5VklrZC1nUl8zSl9PWTJURmY3MFAtOUVfaW9wWU9sTmlWeHVHOWN1NHNQcU95RllYUnhtaFJCTXBmUG12aFFCcmdhel94WXhRQThaMlcwa0xYVFpGU1NZNjMzd2pZemx5b1pTazNjWjkwRHF3bFlBTDVJN29LRzhrblc0U3c1TTYzZXpaTm9EeE5URzRz?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 09:30 PM IST",
-      "brief": "The 15 best TV shows of 2026. Covered by Rolling Stone and The Independent.",
-      "image": "images/the-15-best-tv-shows-of-2026-the-independent.jpg",
-      "image_kind": "photo",
-      "image_credit": "Rolling Stone"
+      "brief": "21 Best Shows Of 2026 To Stream Between Christmas And New Year Now You Have Time. Covered by 3 outlets, including Rolling Stone and The Independent.",
+      "image_credit": "Rolling Stone",
+      "image": "images/21-best-shows-of-2026-to-stream-between-christmas-and-new-ye.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "wham-s-last-christmas-wins-uk-christmas-number-one-for-third",
@@ -1509,6 +985,62 @@
       "image_credit": "BBC Entertainment & Arts"
     },
     {
+      "id": "christmas-is-over-traitors-cometh-claudia-winkleman-announce",
+      "headline": "‘Christmas is over, Traitors cometh’: Claudia Winkleman announces in new trailer - Surrey Comet",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "UK",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": true,
+      "sources": [
+        {
+          "outlet": "Digital Spy",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlhDTmUta1lrSTlHdEs3QUI1a1Q4Q2dsUWl0Z21qeXEwbG9SWDhJdU1XT1p4aW5GT2tacXFCUXlQOFdqOHo0RkZLVHhzMnRPNkwxRFBldU5yQUl0eWlEakIycXMyYk8wR2t2MFVkT3JaLWZ0NEczWHJRaXhBd2JMSWI5Y3U?oc=5"
+        },
+        {
+          "outlet": "St Helens Star",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEtMV2xqTmsxZnc4MG1jTzVhTjkwMEhKY0tVSnZINUd4V25xZ2dnR295MnJvVW9Yc0hLZUNoUGFnaFNya1ZpdUhFUWNvbUo3VFJaN2VCRXo2TFFzY3dpbklJbDlFbWFxRkhSQmJHQVQxUnZ4WlFHN3IyZy10WTNQd1pMVVpWc0VOYkF3YmlkNW95YW1fQXpmWE0xXzJvVWxWV0lNRzNqM081aXJYS3Jjcw?oc=5"
+        },
+        {
+          "outlet": "Swindon Advertiser",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDFTTWFDSVg4SUUwcHBWTl9fREg4ZGNrN1hRa3QteHU5YmJCckt0MU0xclVzRnRrTEI4ZWppWHBLeGRVWlBaWWtHdTlJb2prb1VNS0ZycDBiZDJpeFdtQU94V2I0MnFJbGpTWkVGZURjSXRMLXU3T0NhbFdaU0RnMzZ5T3BxOXAtd1ZjejBIaTRIdms0TGJtdDlRcFNEeHlFLVRhTnh0OU9oLVhXNDZxTjk3UXhMbzg?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDU1QWlqbEg1SmJkeDdPSnNualBaVkZicjdYSENDaGk1cHY0Q0gwQXZGZlNlbnBndjNIMFZxWW1UQW1mZzBBaFZqOGxnelVZLWQ2bFZ6ZHRoLW1BTUZxLUtabGF3NFNxRDBidDlpT3FDLUszOUItUTlSRnRsNnpkUzVmaW1HVXc?oc=5"
+        },
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmdxQm5MLU1vd3NRTlF5THRWYUdpSTlwd3pSMXlXekhOX2JPR0xpQVROQXludG1xZzV0eEh3QzJQWENwV2RGQ1pwVUloNkE3REE3aEU1WHJLWFJYdkdkclFZY1o0RzhOUVRQcFljZHBaV25UMm9waHN5R2xHWEhrVjZaXzBKeHZmQWU4Z2xLRmRwMFBqVEpmUXFDdDNxcmVPVk5kSjlTaUNldw?oc=5"
+        },
+        {
+          "outlet": "Surrey Comet",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXAyRUhPR1NwMGk2MDlSWWN1Yk1xMG9nUEQ4WWZ2aUw2VEJQX0ZDMGVycTlyZDlmS1RZRF84Ty1pbFRwZVdwOFhJclZ6ZnBqOTFwSG1YSkxELURDUXE5THR4M2E3NnVSeVFoVWZ4NzhVN0x5Q3FLNE5nYXVRY08tV19pYjVpa0htZmwzaHdWeWlTZmFuaEszU3R2NTl2LU56bTdEVHl2YU5HcXF1a3pUcXlXN1B6NmxMaEo4enBuWQ?oc=5"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 7,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "26 Dec 2026, 08:01 PM IST",
+      "brief": "‘Christmas is over, Traitors cometh’: Claudia Winkleman announces in new trailer. Covered by 7 outlets, including Digital Spy and St Helens Star.",
+      "image": "images/christmas-is-over-traitors-cometh-claudia-winkleman-announce.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "dementia-means-bruce-willis-can-no-longer-say-yippee-ki-yay-",
       "headline": "Dementia means Bruce Willis can no longer say ‘yippee-ki-yay’ - The Telegraph",
       "summary": "",
@@ -1539,47 +1071,6 @@
       "image": "images/dementia-means-bruce-willis-can-no-longer-say-yippee-ki-yay-.jpg",
       "image_kind": "photo",
       "image_credit": "BBC Entertainment & Arts"
-    },
-    {
-      "id": "how-to-watch-call-the-midwife-sisters-in-arms-online-stream-",
-      "headline": "How to watch 'Call the Midwife: Sisters in Arms' online — stream the prequel from anywhere - Yahoo",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Mirror",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYWh2MmJfbDJ1TFMtZm84SjFVZ3k0UmtDU2RfMXFDUDFTOGxsTEFWTS16ajJRNHQtaTU4ZTVrQzBkaFJfT2tka1AxaGNJbjFVZldwSC1wMWt4b3NldmNId1VQbGhDSmZjUHhwSGR6d1dRQ0Nqb25ocnBkNml6M2hlQXpPOTPSAYoBQVVfeXFMUC1RZUNwYW9abjV1QkRGR1d0SmVBNGY5WVNvWl9tS3hPV0t3V1pkLWRIRzlNLUE0RHM2Vm1sdUplcFhyMmZBVkNyRnlRSG1qc0ZvWHJRb18xd0RWYmZyZjc4TVNOWUVXSGszN2UyTTdrLW85dEVDa3Y0bjRySWRTYnJ6ZVRxSmtMOWR3?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVBnV254UEVkY18yLTR2b0tMZjVBeE9HZTZWcHNRM3VQR2xJSS1aUEVLakw1dDQxOTZkc09KVjNwZlVFT0g0c2JadTd5VGcySWExQ2U0MGROWHZwcFRuSTZVNVptVkg2VC1sOEd2OHptc3phZ1RlekRRSFViSk5qWnA0NHRlQWNQY0oyQTJWOWJpMmdCZ2JrNVV3?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWgzcUNPYzMxeFNuQ2NkWkswQzRhUDgzVlBleWg2dldKRjFfNFNTNUw1REJMYkhicUpwaEdpUDRrX0xuZGV5X2pDempkQzFaZklicm43S3REcFVhYTg1MXRWV2xiUjljQlRDVDkxbGZVMFpUVnlfcGZRalpaeFBLUGloMW5ZOVpidlRzSkNZVko5Q0Q3RjRTcXZn?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWi1sOVpRRWpKWF9LMjhWQ0dqU1lzVS1VOWNraHVtYUNMdFY3aTBvZkRfU0ZMMkZRbUhZME1weWNQSTJtc0hlMmVjYlBkR3N3ZEw5TjdWazAzcmJPWkRuVnFDRkktdFhob1BvUXdLTktGcTJON3c1OWZxOUtzejBaNTljRDR4a3J3YmlqdS1oa09yTjhsYjdYclgyUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 01:19 PM IST",
-      "brief": "How to watch 'Call the Midwife: Sisters in Arms' online. Covered by The Mirror and Yahoo.",
-      "image": "images/how-to-watch-call-the-midwife-sisters-in-arms-online-stream-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "los-angeles-rams-wide-receiver-konata-mumpfield-s-third-catc",
@@ -1614,9 +1105,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "26 Dec 2026, 10:22 AM IST",
       "brief": "Los Angeles Rams wide receiver Konata Mumpfield's third catch of the night yields 13-yard gain vs. Seattle Seahawks. Covered by Billboard and NFL.com.",
-      "image_credit": "Billboard",
       "image": "images/los-angeles-rams-wide-receiver-konata-mumpfield-s-third-catc.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Billboard"
     },
     {
       "id": "bbc-premieres-the-baddies-animated-special-on-christmas-day-",
