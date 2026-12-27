@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-27 03:54 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-27 04:24 UTC",
+  "feeds_ok": 20,
+  "feeds_failed": [
+    "Google News — UK Entertainment",
+    "Google News — UK celebrity",
+    "Google News — UK Sport"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
@@ -9,35 +13,35 @@
       "items": 70,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:20 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:21 AM IST",
-      "newest_age_hours": 4.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — Hollywood",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:19 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "27 Dec 2026, 09:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK celebrity",
-      "ok": true,
-      "items": 61,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:51 AM IST",
-      "newest_age_hours": 0.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Variety",
@@ -45,7 +49,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:18 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -54,7 +58,7 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:21 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -63,7 +67,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:28 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -72,7 +76,7 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 11.3,
+      "newest_age_hours": 11.8,
       "error": null
     },
     {
@@ -81,7 +85,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 98.2,
+      "newest_age_hours": 98.7,
       "error": null
     },
     {
@@ -89,8 +93,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:12 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "27 Dec 2026, 08:30 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +103,7 @@
       "items": 2,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 223.7,
+      "newest_age_hours": 224.2,
       "error": null
     },
     {
@@ -108,7 +112,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:48 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -117,7 +121,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 7.2,
+      "newest_age_hours": 7.7,
       "error": null
     },
     {
@@ -126,7 +130,7 @@
       "items": 51,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:19 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -135,7 +139,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -143,7 +147,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:59 AM IST",
+      "newest_ist": "27 Dec 2026, 08:31 AM IST",
       "newest_age_hours": 1.4,
       "error": null
     },
@@ -152,8 +156,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 09:03 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "27 Dec 2026, 09:05 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -162,7 +166,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:17 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -171,7 +175,7 @@
       "items": 76,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:40 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -180,7 +184,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 03:54 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -188,69 +192,111 @@
       "ok": true,
       "items": 34,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "27 Dec 2026, 09:42 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 67,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:42 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "27 Dec 2026, 09:43 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Sport",
-      "ok": true,
-      "items": 41,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:59 AM IST",
-      "newest_age_hours": 1.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 09:24 AM IST",
-  "story_count": 37,
-  "us_count": 15,
-  "uk_count": 14,
-  "us_uk_count": 8,
+  "generated_at_ist": "27 Dec 2026, 09:54 AM IST",
+  "story_count": 26,
+  "us_count": 17,
+  "uk_count": 7,
+  "us_uk_count": 2,
   "category_counts": {
-    "sport": 15,
-    "film": 4,
-    "celebrity": 13,
+    "film": 3,
     "tv": 4,
-    "music": 1
+    "sport": 8,
+    "celebrity": 9,
+    "music": 2
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "world-junior-hockey-championship-livestream-where-to-watch-2",
-      "headline": "World Junior Hockey Championship Livestream: Where to Watch 2027 IIHF Tournament Streaming Online Free",
+      "id": "this-was-also-the-biggest-day-dwayne-johnson-thanks-fans-as-",
+      "headline": "\"This was also the biggest day\": Dwayne Johnson thanks fans as 'Jumanji: Open World' records biggest Christmas Day opening in movie history - ANI News",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US+UK",
-      "category": "sport",
+      "region": "US",
+      "category": "film",
       "topics": [
-        "sport"
+        "film"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Yahoo",
+          "outlet": "The Hollywood Reporter",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVBnV254UEVkY18yLTR2b0tMZjVBeE9HZTZWcHNRM3VQR2xJSS1aUEVLakw1dDQxOTZkc09KVjNwZlVFT0g0c2JadTd5VGcySWExQ2U0MGROWHZwcFRuSTZVNVptVkg2VC1sOEd2OHptc3phZ1RlekRRSFViSk5qWnA0NHRlQWNQY0oyQTJWOWJpMmdCZ2JrNVV3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3g3bExhNjducGNyaW5DWmgxOEVkel9Tc0ZNcGszdjVOT0haOWRXblZUSHNQX3NVam9UWmQ1b2NVV1N6Q3ZBVGNiNGlBNmdJMEtIQXlYRGRhX3djaF9uTjE0N2FWbE5lbERRRkVCblJlcTBhS3l3WlVTNGM1T0JfN3RlMEFqazVyQy02ZVdhQ0k5ZnBDbV8tWTlaZTlGZTZBbHFHQ3lBOVkxR2Q3X0x2WXJwNEtKYWpCeDAxTERkOA?oc=5"
         },
         {
-          "outlet": "Yahoo",
+          "outlet": "ANI News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWgzcUNPYzMxeFNuQ2NkWkswQzRhUDgzVlBleWg2dldKRjFfNFNTNUw1REJMYkhicUpwaEdpUDRrX0xuZGV5X2pDempkQzFaZklicm43S3REcFVhYTg1MXRWV2xiUjljQlRDVDkxbGZVMFpUVnlfcGZRalpaeFBLUGloMW5ZOVpidlRzSkNZVko5Q0Q3RjRTcXZn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTG1KMWpfZnhoNEdQSUlkVVVrUmV1MkJweVlLd3pKR0ZKckFEeXI3X2tFaW5tU0JKVVM4QkwxZ1B0SW5TUFI0eUo0eEVZU0lLQkJXRERWMGpYOV9idWluaF9rRzlRTjFFaE9mSDZkRTRabXdVcWkxZHo5WTY4LUgyMElNMUVFNjVpZzhvWXh2OVZNVXA5b09BVHpuMXFpdFRtQnN1VWdKNUNxeFlHbUpnT2pyVElsc2JIWUNmZnRvaF9QWk1ac2pFZDhUZ1c3Qk5TenRBUEVLV0JHazBLQW9UV1VRWXNQYVFnOTFlTHgzRTRXd1BIZmlrUDBGSFI5RzZ1YUdtYWh5MU9sTXY2bkpSOHRsZllMd0dmR0tvWDJLVXlmU0FlYldn?oc=5"
         },
         {
-          "outlet": "Yahoo",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWi1sOVpRRWpKWF9LMjhWQ0dqU1lzVS1VOWNraHVtYUNMdFY3aTBvZkRfU0ZMMkZRbUhZME1weWNQSTJtc0hlMmVjYlBkR3N3ZEw5TjdWazAzcmJPWkRuVnFDRkktdFhob1BvUXdLTktGcTJON3c1OWZxOUtzejBaNTljRDR4a3J3YmlqdS1oa09yTjhsYjdYclgyUQ?oc=5"
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWm5yb29OWlh6NmxQZmZwTjFMRXVtcXdXSmRQWkl6TGxIcGVsdzRtM0ZoRkNJYVpHMER6SVpLSHVmX1ZfdTNpOEVCOHNhcDc1T1hlVnk1OGZ2U3VhNXN5czFtZUl2TjVGZ0c4TnlscVI0SnpvNkg5RkNnc0hQbnVCTGVUVi1PTWFBTFhOZGdCMTNoUE5XTXVwcWNHal9vVk1fQUFF?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 09:25 AM IST",
+      "brief": "\"This was also the biggest day\": Dwayne Johnson thanks fans as 'Jumanji: Open World' records biggest Christmas Day opening in movie history. Covered by 5 outlets, including The Hollywood Reporter and ANI News.",
+      "image_credit": "Variety",
+      "image": "images/this-was-also-the-biggest-day-dwayne-johnson-thanks-fans-as-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "where-to-watch-the-2026-kennedy-center-honors-ceremony-strea",
+      "headline": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free - The Hollywood Reporter",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUF0UFZQUGR0YjdXcVlCWlYwLWFrcUo4SExzS1B4VE80aDVIdk9sTktVOHNsemloajg2ZHZ3bnByc3k0clg2cHI2UjRIX2t3SjdTUmdmd1RqTW93QzlWbjZQcGhVbTNmMk1PVExaQnNFZEgweEx6X01OdFM1NmNNSDFxN1pzRi1Pd1pYQjR6bDRsYmoyVWd5UGppSkFmVVVGSUtFdlpza1VnMnFHTkZKcXY2SWozTE5F?oc=5"
         },
         {
           "outlet": "Hollywood Reporter",
@@ -268,44 +314,49 @@
           "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/world-junior-hockey-championship-2027-livestream-online-free-1235681154/"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 08:28 AM IST",
-      "brief": "World Junior Hockey Championship Livestream: Where to Watch 2027 IIHF Tournament Streaming Online Free. Covered by 4 outlets, including Yahoo and Hollywood Reporter.",
-      "image": "images/world-junior-hockey-championship-livestream-where-to-watch-2.jpg",
-      "image_kind": "photo",
-      "image_credit": "Billboard"
+      "brief": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free. Covered by 4 outlets, including The Hollywood Reporter and Hollywood Reporter.",
+      "image_credit": "Hollywood Reporter",
+      "image": "images/where-to-watch-the-2026-kennedy-center-honors-ceremony-strea.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "tiffany-haddish-returns-to-la-comedy-club-that-fed-her-when-",
-      "headline": "Tiffany Haddish returns to LA comedy club that fed her when she was homeless 30 years ago - New York Post",
+      "id": "nfl-news-roundup-latest-league-updates-from-saturday-dec-26-",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 26 - NFL.com",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
-      "category": "film",
+      "category": "sport",
       "topics": [
-        "film"
+        "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "New York Post",
+          "outlet": "NFL.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmpaVHpFVTlybm1EM0p3YklmR0s1cHNncE1JSlN3TC1GMllvNTliUGZzVVNqREVVb21DdlBWTG5JUGdkTjhvYU1PVHVucTRHNW14RDVhd0NrbVhTbFZDVFJNdU5VMlJPaTZGX0dUQ29KekpzQWFKdVB2MnNVVHRnMGRfWjA5OGdPOXJBUlMwYlItUmV6TThkYXlocm9QWTN2cXdLMWlEaHlUbFRuM09Ea0hOdU5aZnpt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnBPVFhFdENvcy1rUFJIYXdOM2RGUmlTNnIyTjNUdFJwbGtCbE5FUFhNU29uZGJZSjZsRU5OZFdURWNfWm05U1dYOGFhUEFfQndpc0lVNk0walZOMlBOUTA3blNlQWJHYzd1eVdybk5EVnA0MkVjN0RWS3FyTkZxM3IwM3UtY2xZb1NKdA?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "NBA.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUFqM3FENVRmVnFaWU1ITXl2dEZxMVpGamVEVTFQd3NyaWx0N1Y2cEFVSFlrTG9yX1NSRnRhcG9uOXN5RGJGRF9TTDRoSUlEV3JRbllrVFpmZTA4S1Z4aWtRVlV6a291QnpxdDVNRUY2YXdIU1NkMWRfZlJzdUttNGt2eE81VWhXZzhYRkpXMGFSX1l5bWI4Zi1tWHg0YTY3eGRXQS1oNFM1N1l5cmJkZXZTbmxTVkc3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBpVlA4bmVqMjBxRjBibV9oT29BcVplM1BvUldpcnpBUU93Q0hpaTFzQWpJXzlFTFpXUENQUg?oc=5"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 08:12 AM IST",
-      "brief": "Tiffany Haddish returns to LA comedy club that fed her when she was homeless 30 years ago. Covered by New York Post and People.com.",
-      "image": "images/tiffany-haddish-returns-to-la-comedy-club-that-fed-her-when-.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 07:51 AM IST",
+      "brief": "NFL news roundup: Latest league updates from Saturday, Dec. 26. Covered by 3 outlets, including NFL.com and NBA.com.",
+      "image": "images/nfl-news-roundup-latest-league-updates-from-saturday-dec-26-.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
@@ -314,7 +365,7 @@
       "headline": "Fatherland Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ - The Times of India",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US+UK",
+      "region": "US",
       "category": "film",
       "topics": [
         "film"
@@ -322,34 +373,9 @@
       "is_trailer_launch": true,
       "sources": [
         {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JVjEyMFVCNU1XMDgyQjZCbTNucHIzU29iVW1Fbm9DR0lmOWlQQ083Q3A1LVNfVllCNkRyM2owUHpGbmloVmpEd2ZYMXFYLUhNMlhaTFN6QjlSRk85alZmSFM3bDc5WmtJZGd5UXBtb0k4TXlF?oc=5"
-        },
-        {
-          "outlet": "RTE.ie",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmdxQm5MLU1vd3NRTlF5THRWYUdpSTlwd3pSMXlXekhOX2JPR0xpQVROQXludG1xZzV0eEh3QzJQWENwV2RGQ1pwVUloNkE3REE3aEU1WHJLWFJYdkdkclFZY1o0RzhOUVRQcFljZHBaV25UMm9waHN5R2xHWEhrVjZaXzBKeHZmQWU4Z2xLRmRwMFBqVEpmUXFDdDNxcmVPVk5kSjlTaUNldw?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDU1QWlqbEg1SmJkeDdPSnNualBaVkZicjdYSENDaGk1cHY0Q0gwQXZGZlNlbnBndjNIMFZxWW1UQW1mZzBBaFZqOGxnelVZLWQ2bFZ6ZHRoLW1BTUZxLUtabGF3NFNxRDBidDlpT3FDLUszOUItUTlSRnRsNnpkUzVmaW1HVXc?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "outlet": "Dark Horizons",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wamx5ZEZKUmtSSVZWSjIyU1pqd0MxNU02OFFuZW5wOVdfU0s2TTdLd3JGcUVvUE90ZVh0V3M3cGlUeVg2VkJ3QUNDU1JLeXdvSlJ0eERfUEpQWUpMVHVHNFJwc2VpSjRJQkJpOGtULW1KX3RXNnc?oc=5"
-        },
-        {
-          "outlet": "Digital Spy",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlhDTmUta1lrSTlHdEs3QUI1a1Q4Q2dsUWl0Z21qeXEwbG9SWDhJdU1XT1p4aW5GT2tacXFCUXlQOFdqOHo0RkZLVHhzMnRPNkwxRFBldU5yQUl0eWlEakIycXMyYk8wR2t2MFVkT3JaLWZ0NEczWHJRaXhBd2JMSWI5Y3U?oc=5"
         },
         {
           "outlet": "keithlovesmovies.com",
@@ -407,11 +433,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55cWxJbDRFNEdQZW1MWWs1M2h1QXFKZU1QdHBySnpQMVJDdE15OFZQOVhEejhtcFlWVW5YclFGSFFPQWpSQ1pyQ1VRWDFhUGI0bWltUmVIUmV0ZDRlZHlHTzV5V2ZZZjlWQkhjSzd3?oc=5"
         },
         {
-          "outlet": "St Helens Star",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEtMV2xqTmsxZnc4MG1jTzVhTjkwMEhKY0tVSnZINUd4V25xZ2dnR295MnJvVW9Yc0hLZUNoUGFnaFNya1ZpdUhFUWNvbUo3VFJaN2VCRXo2TFFzY3dpbklJbDlFbWFxRkhSQmJHQVQxUnZ4WlFHN3IyZy10WTNQd1pMVVpWc0VOYkF3YmlkNW95YW1fQXpmWE0xXzJvVWxWV0lNRzNqM081aXJYS3Jjcw?oc=5"
-        },
-        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByWG5OWl8xMW5zaENqTE1jTEZUTExtTV8zRWVBVjZiR1RneVBTWGNSMl9YclpGbG9DQm5zUUJoY0NHdjQwX0JZa2dwT243MlNJWlJVaHlpUWN2OE5oa3Q0MjY4TUZvdFpXRkE?oc=5"
@@ -467,11 +488,11 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjloZ25KTnE1R0R2Z1RESmxQa2VIWTZDcDhPSGhnOHpOSGYzLWVkUVhlR0M2RzhiZ1J6UXdlWkladjNPOHJoXzk2Q0RHbk1jNzRrM1J2eUhkV2xacFJZMTVmS0ZIMksza1owaGwydmV1NzZfeUdGMURucTVKTXBjMUJ2dmpyRnZHUU9FX0FyWWZGY0YzazVyS0xNZ3BfM3ZrMFFUU1poNS1LNGo1cHd2eTl1elpIZw?oc=5"
         }
       ],
-      "source_count": 17,
+      "source_count": 12,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 07:19 AM IST",
-      "brief": "Fatherland Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 17 outlets, including BBC and RTE.ie.",
+      "brief": "Fatherland Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 12 outlets, including Dark Horizons and keithlovesmovies.com.",
       "image": "images/fatherland-trailer-the-times-of-india.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -516,7 +537,17 @@
         {
           "outlet": "NBA.com",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEhoODNycElGVk80S1RrVy1vQkZRSGNHTEY2QVVRS192emNmYWduaU9lUVJ3emR4YUJ5WURVYmtySm9LUmdJa3lvSEFCdWpRZHhDVGJDM2hYZThaQ3NndjZBY2QxRHlucFYzdW5lNkdXVi1wY3Y4cVNZUEdPc2ZXbFpTOHQxR2Vf?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWJLQW5aeEk1UUR4RElfU3dTVFdmNkJ5cW95WXB1ZExpNlp0a3lMRW43RXNaVnRjZktYWE4wWVgtWTdNN3V1VDd4akZhMW81Q3loUGdaRUdvQVlwUS1CQjdla25XYjVVTmNNa2lQUGtlTDdZcG1vNGwtMjZUMThRRXptcWRKQXZM?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWh3cEw4STlTbUY2YWFQU3k2Q3V0NlRIemUyT1hkTnBEeHQxQWNaX2dPZEI5SmdmR0RPTnZvaGl1NFc1U1d4bWNvMDNHN2F4UlZFVjFqRG1iZEdyOFdWX045alYyTVROUGZsN011Y29VeDBFYUphc2VkVktQZUJrZVFlNkJnUWlq?oc=5"
         },
         {
           "outlet": "NBA.com",
@@ -626,110 +657,23 @@
           "outlet": "Domain",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTJSNmdGSnRUMG9tcU8zSWc4dHRPRDc5SUVrcGhyVXFxTmxucnFhNmczdGVhZTB4dlA5emphT1h1aEIzYWhPWjAwUEFBY0ctcmRleWdRTlYxb1FMSmdJTE9JMHFOaHdaVzBNaEtEMVRLOWJPakNQVC1JQjV2WHdaUVlhWGlZY003UU82MDZPdm9sd2JHWUdFRS1ON1NlLXlBdm5nbVZEUVVVcTQ?oc=5"
-        },
-        {
-          "outlet": "Business Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmdBeWVFRDJQTmdMNWNkQ3Z0dmJoRkloRWN6VGJOeEJPVmo4ZFRyVWdNSzRjamJkX3k2YmdPT3h6OU9VTWxHQUp6c0huelZteTkya2s2V0t6aXZPTXQ4VnZEVV9NNnFaTXNpQVFkOExMU0t4bWRJM1MyMlcwdzNFanA0cmh1YXBwVWo5NjNhX3NlXy1tUmFONnNDeU1jY1pXbXl6Z1hrWDhtemNOdmVLWVpiZjZRSDEyT2xJM1duRTU4T2NoWjhqZmtTU2k4M09jdVBaMmNVblQ2cnVEVVVv0gHkAUFVX3lxTFA4cVJfcGZ2WEp5bDJoc1BwZGgxVXljTHk2LXdkZ2ctRC1oajlldldBM1FzRWNmV3dkODNJU0U0SHkyVWM2MkY0SkkxVEhpeUJDaFdoUmJIWlUyY3RnSGVPb2IxRGFpbU11ZXljZHRqTGlKY0dxWWp3UDVLWVB1TWF2QTdCODBPZ1JEZlFCTFVMX1FMa3Q0Y29tRDJPNWZwOVJWMEtKWjhlMjdOa3hQY2k3X3hCd2JURkZ0YWp5c3dxUDhhNVNiYkllejZwc3JlVjl1V3J0eGhLMDg0LVJEaXNCTWY0Mw?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 06:00 AM IST",
-      "brief": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”. Covered by 8 outlets, including The Hollywood Reporter and Deadline.",
+      "published_at_ist": "27 Dec 2026, 05:54 AM IST",
+      "brief": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”. Covered by 7 outlets, including The Hollywood Reporter and Deadline.",
       "image": "images/francesca-eastwood-and-siblings-pay-tribute-to-clint-eastwoo.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "harry-potter-review-hbo-s-sumptuous-detail-rich-series-adapt",
-      "headline": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US+UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Telegraph",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb05MV1k1VUxVam5EY2lTVHpxMGVoUmk5UnRwZnlHT3U1V1lvVWJCYmtWNEhDY0NPejBGWkJXVm94czdIUk1fTzY1TjRoSS1BT1RBbzBoLWFmSnd0b2dTVUNWZHFWU2Rmc3BfdUtVdTdYeXV4YklXemJXY096WWI0REFiWF9RS1Nzbmx1TGtfbVFNcUM3MlZPMWNMdHBDTkVFZ05CdXpR?oc=5"
-        },
-        {
-          "outlet": "Inquisitr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yY1dhQlhWZ3dhUDN0MXRCcEZjaHNBSjAyNW5XaU41d191S3d4UTBObm5yaWJyS1JDT1RtTEdQVXVkaDdLRjJwT3NvT25fMEZ6Ynl5aW5ScW5jeGRLUlFMeXlfLXI4UlNjbU5SaEdtRlphdw?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSzFSNzFQdmkzUXVfUmhCWlNRVlhZeUhjbzJXZnltaldva19aX01ERExEVXFqVjE2WmdOTFNSSmpqNTFhZXNtcEVCUVA2M044T2dsSzJRQmJBTDB4RFE?oc=5"
-        },
-        {
-          "outlet": "gadget.qoo10.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUd4SjItbHZJcFZnNV9aWE5MQ0hsQmVnY2dhQnV0YzBvdVcwOFdXUHpCY0VQTUs1anJmR00xYnNGOXFYMDZYZGdfSzZUMFp0NFJyS0lZb0ppYllvVHdUN1UtNHpaWXUwVXBlVVc0UHBvSUpRZkhCR2dOeGtHOGtpbk5IUndyeHlselhJcVdJLUl4ZUdoVzBtZnZBTkprZVkzYTBmNE9oZ0Q?oc=5"
-        },
-        {
-          "outlet": "BeritaJejaring.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iZVZaLWRiOFlIRGdPSlpVcEo4TXVfWXM1NlVMVm8yRWZ1VlFvT1kySTduVF93Y3lUcmRkdDFlNWhVUlZ4clNrdmJUdjdoT2JXVDh0NnJYcy11QVRLTTVGc0haeVVQQ1dyTnFoQ2JB?oc=5"
-        },
-        {
-          "outlet": "cwibc.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wWHBxNS1CT212dElYSVlIOXZCaUhFVlNxNDdwLWNnS081dmpxb2xERVlOQ2xnS2VRdDU2Q0RaY25FenJiZ2h2dVl1MXJ2bVl3d3RUdlc2SnAwVVdEVGY2TmNn?oc=5"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0NMWEpXZUczTUR1cnk4cGNxS0VHdHp1RTkyM1lSdEFOel9FN1RYUkMxaENKWGlYRnB1WVctVDJmeFlZcUQxc0dhdG1DU2ZNOTcxbzd2bFBpbm9yZ1hTQkFtbU1jcHZDQVUwOExma2ZoNy1VSG43Ti13VHN5YTc0TldWemRSM2EzdHBMVlFERWw1UjBldWFWLTBfaGVTcWNVMl9JVUdwQQ?oc=5"
-        }
-      ],
-      "source_count": 8,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 05:49 AM IST",
-      "brief": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for. Covered by 9 outlets, including The Telegraph and Inquisitr.",
-      "image": "images/harry-potter-review-hbo-s-sumptuous-detail-rich-series-adapt.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
     },
     {
       "id": "emma-watson-celebrates-major-career-milestone-after-taking-a",
       "headline": "Emma Watson celebrates major career milestone after taking a step back from Hollywood - Nine.com.au",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity",
       "topics": [
         "celebrity"
@@ -742,21 +686,16 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUE0VHpOMW5LYUtLSEwzRlVuZ1F1YTVqWXhWbDV3NUc3RUFDZ2JucGFXVm5qRjdOU3NHbkdlZnJxWHlsbHBzc242R19wU2JqN0Znb0I5blhpZkZjRmFyS3k5NVB5TWlfX1F3aUp4aTVlTWlrN2ZKS0pfVTE1dnBfcDJoX0FXZk9DQTNtN3lXUDFVVjh2aG0wTGlXS2RzeVhwNnlQbVVTSG9aZmhkX2tLSHR4WlNYNmxFREREYg?oc=5"
         },
         {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3Z4bC1TZmNqdXZ6ZmlCcHAxSTYxYlJDelJNckZ4VFlNM0NmVEtfNk1PTV85eWJwaS14eUFYZkgxa3FNeGNGMWV0OHNHNVdlYjVpVkgwU2hTZWNQTGNFQzh4VE5hOUN5bTR1U2xVcnJxa3Y3ZDFqc1ZvV3MzRkVMR1kzZUttRV84dGw5Z3hjb3o4ZGxqdmtBQlM2dTg?oc=5"
-        },
-        {
           "outlet": "Nine.com.au",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNTUmhpeWhpV2RJRGtWejFIal9uNGs0QkM5X0g4cEZ5Yi1mU1ZfY191MlQtanNTSnRDUVpGNWtzUmNoUlBUN3dVQU84ZzVsX2d0YXFuTUt3RFZ1MGlyam83OWwwMVVMZUlpdVdFWXVsbXd3YjJTLTNlcjJac0xHNE5zYlZESk1qT1lVNEZqTFZQNVRrck5UQkNKS3hmRFZNSTZUcmlSeHFmc3V5T1JDTWppTTB0M1lwTjRKdWJuR0dENy1jaTRMNndYMlNhQUtUNVE?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 05:28 AM IST",
-      "brief": "Emma Watson celebrates major career milestone after taking a step back from Hollywood. Covered by 3 outlets, including Page Six and The Independent.",
+      "brief": "Emma Watson celebrates major career milestone after taking a step back from Hollywood. Covered by Page Six and Nine.com.au.",
       "image": "images/emma-watson-celebrates-major-career-milestone-after-taking-a.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -799,40 +738,8 @@
       "image_credit": "BBC Sport"
     },
     {
-      "id": "everton-fans-pile-misery-on-moyes-as-sadiki-ensures-sunderla",
-      "headline": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win - The Guardian",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXZZUXF3RDZwY2dvbEdlazlSUlBacU5fSDRqUm5ydTBjOGpQOFY0TzUyX3E4dW9Oemo5OXhrT2dQcnM0cGhTTG9fU0R1YW5NRmFoNzBEZC1yRmIwaTZyblNRRWpVTFhDb3F0NmZlLTJUSGRScGZpcHdUX2VYbk9ZempQM2RHRnlqYnBVMm5TV3FObFh2VFVTOEtZdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 04:54 AM IST",
-      "brief": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win. Covered by BBC Sport and The Guardian.",
-      "image": "images/everton-fans-pile-misery-on-moyes-as-sadiki-ensures-sunderla.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "man-city-player-ratings-vs-newcastle-with-three-8-10s-but-gi",
-      "headline": "Man City player ratings vs Newcastle with three 8/10s but Gianluigi Donnarumma awful - Manchester Evening News",
+      "id": "doku-brilliance-helps-man-city-overcome-donnarumma-error-to-",
+      "headline": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
       "summary": "",
       "date": "2026-12-26",
       "region": "UK",
@@ -856,21 +763,15 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
-        },
-        {
-          "outlet": "Manchester Evening News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2dKQldXYTFyZlcwZGZ6U0owM0txVlZ0VVhjekRlX3RGVjlzMzc4OXpvLVIwYmJpZWk1bTlSRkFfeFhvUkJCeW9zQk1sVzltdk5aMjF3YWgxUURHT3REcDY0dlBBdVhGVy0xeUlZRVUyb1NXNEY3UXJVb0w4MUEwLTIxdjZPeUJoV3FhQlJrTEpQazlfQjVHVDdUZGh1dFBPLThmMjV4SdIBrAFBVV95cUxONmYzeVU0cVo1aVJBd25FS1k3QXFvdnpkdXhIazBxLVJLbXZtQXVXZXhURUVWZ3Y4VFJxQTdySVVMMm5JRk1wU3VkejJWY3RTeWJWeFZ6dUxqRGtpRGNSdkRnakFKTkM1dEJCMG5zTlpMeGhyR1FsM3pkZ0QyWU5oem9tWWZvdkxLSzc3NlJ5RXlRSVFFdHBLSkFEcDk3YzJqVjVQQWMtUkFSQkdn?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 04:07 AM IST",
-      "brief": "Man City player ratings vs Newcastle with three 8/10s but Gianluigi Donnarumma awful. Covered by 3 outlets, including BBC Sport and Sky Sports.",
-      "image": "images/man-city-player-ratings-vs-newcastle-with-three-8-10s-but-gi.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
+      "brief": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle. Covered by BBC Sport and Sky Sports.",
+      "image": "images/doku-brilliance-helps-man-city-overcome-donnarumma-error-to-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "liverpool-latest-carragher-fumes-at-ridiculous-hull-equalise",
@@ -999,43 +900,6 @@
       "image": "images/star-trek-icon-william-shatner-says-he-was-broke-and-living-.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "will-rangers-motor-on-after-contrasting-boxing-day-in-title-",
-      "headline": "Will Rangers motor on after contrasting Boxing Day in title race? - BBC",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckn99g435n4xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KWmtSRU4yOVZyckNWVE5xOUhCaGpXeEc1TnNrdHZ6Njc1bGlxSXhUbGx5TUpNVTBlcnR0NWpEZ2NtMGdHTm13cUJOMlVNT255VHk0U056S1owem1xOUxEOERRR2V6d1dS?oc=5"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 03:03 AM IST",
-      "brief": "Will Rangers motor on after contrasting Boxing Day in title race? Covered by 3 outlets, including BBC Sport and BBC.",
-      "image": "images/will-rangers-motor-on-after-contrasting-boxing-day-in-title-.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
     },
     {
       "id": "los-angeles-rams-wide-receiver-konata-mumpfield-s-third-catc",
@@ -1177,7 +1041,8 @@
       "published_at_ist": "27 Dec 2026, 02:20 AM IST",
       "brief": "Lewis Cope and Lethabo Monametsi celebrate Strictly Christmas victory after perfect 40. Covered by ATV Today and PinkNews.",
       "image": "images/lewis-cope-and-lethabo-monametsi-celebrate-strictly-christma.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "doja-cat-drops-surprise-girljunk-mixtape-featuring-leaks-and",
@@ -1217,8 +1082,8 @@
       "image_credit": "Variety"
     },
     {
-      "id": "the-prem-bristol-36-14-newcastle-red-bulls-bears-go-top-bbc",
-      "headline": "The Prem: Bristol 36-14 Newcastle Red Bulls - Bears go top - BBC",
+      "id": "six-try-bristol-beat-newcastle-to-go-top-of-prem",
+      "headline": "Six-try Bristol beat Newcastle to go top of Prem",
       "summary": "",
       "date": "2026-12-26",
       "region": "UK",
@@ -1237,53 +1102,15 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3YVNmSUdmLUF0QW5FSzg0bGhBZ2lCcGYyeHRReUhYM2dmU0NvSjJMWXNPVF9rT2c4VkptenFnR1RjSHUyUzR1UHBTWlJhaXlFZEtHdGlFZjA5UXJnRUIzbklQZjdKU2JVWm1idA?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 01:10 AM IST",
-      "brief": "The Prem: Bristol 36-14 Newcastle Red Bulls - Bears go top. Covered by 3 outlets, including BBC Sport and Sky Sports.",
-      "image": "images/the-prem-bristol-36-14-newcastle-red-bulls-bears-go-top-bbc.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "nfl-news-roundup-latest-league-updates-from-saturday-dec-26-",
-      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 26 - NFL.com",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnBPVFhFdENvcy1rUFJIYXdOM2RGUmlTNnIyTjNUdFJwbGtCbE5FUFhNU29uZGJZSjZsRU5OZFdURWNfWm05U1dYOGFhUEFfQndpc0lVNk0walZOMlBOUTA3blNlQWJHYzd1eVdybk5EVnA0MkVjN0RWS3FyTkZxM3IwM3UtY2xZb1NKdA?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 12:42 AM IST",
-      "brief": "NFL news roundup: Latest league updates from Saturday, Dec. 26. Covered by NFL.com and ESPN.",
-      "image": "images/nfl-news-roundup-latest-league-updates-from-saturday-dec-26-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "brief": "Six-try Bristol beat Newcastle to go top of Prem. Covered by BBC Sport and Sky Sports.",
+      "image": "images/six-try-bristol-beat-newcastle-to-go-top-of-prem.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "brandi-glanville-rips-ex-eddie-cibrian-over-alleged-deathbed",
@@ -1318,53 +1145,6 @@
       "image_credit": ""
     },
     {
-      "id": "doomsday-at-120m-leading-near-record-holiday-frame-jumanji-p",
-      "headline": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3g3bExhNjducGNyaW5DWmgxOEVkel9Tc0ZNcGszdjVOT0haOWRXblZUSHNQX3NVam9UWmQ1b2NVV1N6Q3ZBVGNiNGlBNmdJMEtIQXlYRGRhX3djaF9uTjE0N2FWbE5lbERRRkVCblJlcTBhS3l3WlVTNGM1T0JfN3RlMEFqazVyQy02ZVdhQ0k5ZnBDbV8tWTlaZTlGZTZBbHFHQ3lBOVkxR2Q3X0x2WXJwNEtKYWpCeDAxTERkOA?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWm5yb29OWlh6NmxQZmZwTjFMRXVtcXdXSmRQWkl6TGxIcGVsdzRtM0ZoRkNJYVpHMER6SVpLSHVmX1ZfdTNpOEVCOHNhcDc1T1hlVnk1OGZ2U3VhNXN5czFtZUl2TjVGZ0c4TnlscVI0SnpvNkg5RkNnc0hQbnVCTGVUVi1PTWFBTFhOZGdCMTNoUE5XTXVwcWNHal9vVk1fQUFF?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 11:52 PM IST",
-      "brief": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow. Covered by 4 outlets, including The Hollywood Reporter and Variety.",
-      "image": "images/doomsday-at-120m-leading-near-record-holiday-frame-jumanji-p.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
-    },
-    {
       "id": "demi-moore-shares-intimate-family-christmas-photos-with-her-",
       "headline": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta - People.com",
       "summary": "",
@@ -1394,70 +1174,6 @@
       "brief": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta. Covered by InStyle and People.com.",
       "image": "images/demi-moore-shares-intimate-family-christmas-photos-with-her-.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "alejandro-garnacho-offered-to-bayern-munich-as-unai-emery-co",
-      "headline": "Alejandro Garnacho offered to Bayern Munich as Unai Emery confirms player already wants to leave Villa - talkSPORT",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "talkSPORT",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjkwQTMxMzdXVTFhYVRZWFNDYjZCckdLZm90clk5Q0IxcnVaT1M1ZUFOUnA1NjQwWXRrNkg3YWYyQW5wZzh6TlEzc3NYcmtRV1BZdVJDc1RaV2lQalhYVFRXTXFzQWxZalp3b3VIZ0FGVFJVMGZLNnZkVlhFSUdZX2dPSElnTTBqMnROOXVvRDgxZk9NaGpOZmVVeWFYMDQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:21 PM IST",
-      "brief": "Alejandro Garnacho offered to Bayern Munich as Unai Emery confirms player already wants to leave Villa - talkSPORT. Covered by BBC Sport and talkSPORT.",
-      "image": "images/alejandro-garnacho-offered-to-bayern-munich-as-unai-emery-co.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "actor-hilary-swank-announces-she-gave-birth-to-third-child-b",
-      "headline": "Actor Hilary Swank Announces She Gave Birth to Third Child: ‘Best Christmas Ever’ - TODAY.com",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "TODAY.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTRhTDFYQVBwNXV5azVoeHJESXVQRlNEaHlyMmprUndXNXprZXk4NVRGOG5BeFNiWGxKVmhqVnVIVTlPdEdIeGJGLXRDcWViaW5DSnhlZnUwWl9yVVZSRVY1bFdkaExJRzE3N1NKUnl5cURoSTF1WWt5R2dPcloxRjQ3bXNaY2dUQVJXZFBGTHY?oc=5"
-        },
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGJtY1JSX2pKVTkyVERHMDBHcEMwYkxUeU1lZmpfME9FdWhPVWFYVkFQVWtER3NHLUJOeEVYc1B4ZF9yOTJ0SUs1LWp5Q2dIdzZkUWpuaDBBUUNyc2NtaXp2anQ0V0dxZERNcE9LQnRKZ3JsckVUX3FNQ3BJVVRFVTZ1UE1fdUlJN3EwOTNHVEhJQXZmWWVr?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:09 PM IST",
-      "brief": "Actor Hilary Swank Announces She Gave Birth to Third Child: ‘Best Christmas Ever’. Covered by TODAY.com and The Independent.",
-      "image": "images/actor-hilary-swank-announces-she-gave-birth-to-third-child-b.jpg",
-      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
@@ -1513,8 +1229,8 @@
       "image_credit": "BBC Entertainment & Arts"
     },
     {
-      "id": "21-best-shows-of-2026-to-stream-between-christmas-and-new-ye",
-      "headline": "21 Best Shows Of 2026 To Stream Between Christmas And New Year Now You Have Time - HuffPost UK",
+      "id": "the-15-best-tv-shows-of-2026-the-independent",
+      "headline": "The 15 best TV shows of 2026 - The Independent",
       "summary": "",
       "date": "2026-12-26",
       "region": "US",
@@ -1525,57 +1241,36 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEUwTUxVU3NGWF93Y08ySnAxRk1mVWpKdFRwbEtST1FSMnpUaUNzcGNVZndnVjlaa0xwQ3pONzMwSkYxTnlYQklwTGE1XzZaZWsxcEs5Q0xoSDUwNGxFb0ROYlZrUEtFV3poMDhqUENIc05vTHNNdTltMGdxS2lOcXdJLS1OalNkVW1JUDZB?oc=5"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/culture/culture-lists/best-new-podcasts-2026-1235680902/"
-        },
-        {
           "outlet": "The Independent",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2c2R0dMTlZlUmZsS3hEbmlNbmN5SFJlVVVKMi1XOVhET1N2NXpxeTdHT2hyZ2pCRjdPQ2QzbjdmelZBdDVzQTlxOVByMFRIYWlnc3dGQjB4WTlCZ3pRa1ZPOXk4aHVJSTM3c2tjOGQ0Qkhnc2h6ak4zNEs5b1o5LXdyZzBGSGgyRGY1RThBYVVRQXF4UW9hOWt4LTM3Nm1xem95QjAwaEk0ZXBUby1WWWZfZjA?oc=5"
         },
         {
-          "outlet": "HuffPost UK",
+          "outlet": "Rolling Stone",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlJ5VklrZC1nUl8zSl9PWTJURmY3MFAtOUVfaW9wWU9sTmlWeHVHOWN1NHNQcU95RllYUnhtaFJCTXBmUG12aFFCcmdhel94WXhRQThaMlcwa0xYVFpGU1NZNjMzd2pZemx5b1pTazNjWjkwRHF3bFlBTDVJN29LRzhrblc0U3c1TTYzZXpaTm9EeE5URzRz?oc=5"
+          "url": "https://www.rollingstone.com/culture/culture-lists/best-new-podcasts-2026-1235680902/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "26 Dec 2026, 09:30 PM IST",
-      "brief": "21 Best Shows Of 2026 To Stream Between Christmas And New Year Now You Have Time. Covered by 3 outlets, including Rolling Stone and The Independent.",
-      "image": "images/21-best-shows-of-2026-to-stream-between-christmas-and-new-ye.jpg",
-      "image_kind": "photo",
-      "image_credit": "Rolling Stone"
+      "brief": "The 15 best TV shows of 2026. Covered by The Independent and Rolling Stone.",
+      "image": "images/the-15-best-tv-shows-of-2026-the-independent.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "wham-s-last-christmas-wins-uk-christmas-number-one-for-third",
-      "headline": "Wham!’s Last Christmas Wins UK Christmas Number One for Third Time: 14 outlets compared - NewsCord",
+      "id": "wham-s-last-christmas-is-u-k-s-christmas-no-1-single-for-rec",
+      "headline": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
       "summary": "",
       "date": "2026-12-26",
-      "region": "UK",
-      "category": "sport",
+      "region": "US+UK",
+      "category": "music",
       "topics": [
-        "sport"
+        "music"
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "NewsCord",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYjVUbmhzT05ESjNsaVZxcF8yem1pMnVnZ3RoWXE4Rnc1MG85OWdpSTRzMUhEUlJ3UlNtTnRDMDFUWHFVNEUwQXBMbThTWFBieUVkZUp6ODdaZkxwdTJDaVduelpKNVAteTdmVWdUQ3JtcVlYODVGS21CeFNpUHAxQnhUdmc3YVJLNkVOeEZuVThPVkw2ZXBHcGlGRHRlSW5DY3ZLUkdiNUlLWldWcDhVdGs4Vl8yV1JsZDZRQmtOV084UXpGWVFGWFRUMXF4dnpOU0t3Ug?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhN3NPcmxyeTN5anAtZlVzZkVzOW5iOVNMVlN4bEwwSURWcDVRbzB3bmRMU0p4SFVnalZYNWpYb2pJTlJvYklEa1ZuMTNzUkR4ZUMtRWlKOFQ4YmlHQXc?oc=5"
-        },
         {
           "outlet": "BBC Entertainment & Arts",
           "type": "news",
@@ -1587,46 +1282,13 @@
           "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 09:18 PM IST",
-      "brief": "Wham!’s Last Christmas Wins UK Christmas Number One for Third Time: 14 outlets compared. Covered by 4 outlets, including NewsCord and BBC.",
-      "image": "images/wham-s-last-christmas-wins-uk-christmas-number-one-for-third.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Entertainment & Arts"
-    },
-    {
-      "id": "from-abercrombie-to-zappos-these-boxing-day-sales-offer-up-t",
-      "headline": "From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2tqOWpQMTFhSHRyS0MwY082dE53d3Y2Q3FUblZNRy1fRFRicnJWOUp2NTdxakw1RmliX05nR24yMUVvdlljR1o2TEYtX05ob2o5MWI1VGlUMzVBd042emdQTjFDV1AtdU1wNVRBcnJDUk9YUHhndjlkNTc3U25QMm1vMkxTZG5oY21r?oc=5"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/product-recommendations/style/best-boxing-day-2026-sales-deals-promo-code-discounts-online-1235680899/"
-        }
-      ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 09:06 PM IST",
-      "brief": "From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online. Covered by BBC and Rolling Stone.",
-      "image": "images/from-abercrombie-to-zappos-these-boxing-day-sales-offer-up-t.jpg",
-      "image_kind": "photo",
-      "image_credit": "Rolling Stone"
+      "published_at_ist": "26 Dec 2026, 09:18 PM IST",
+      "brief": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time. Covered by BBC Entertainment & Arts and Billboard.",
+      "image": "images/wham-s-last-christmas-is-u-k-s-christmas-no-1-single-for-rec.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "strictly-viewers-left-enraged-by-ridiculous-shirley-ballas-d",
@@ -1667,132 +1329,6 @@
       "published_at_ist": "26 Dec 2026, 05:26 PM IST",
       "brief": "Strictly viewers left enraged by ‘ridiculous’ Shirley Ballas decision in Christmas special. Covered by 3 outlets, including The Independent and Newswav.",
       "image": "images/strictly-viewers-left-enraged-by-ridiculous-shirley-ballas-d.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "dementia-means-bruce-willis-can-no-longer-say-yippee-ki-yay-",
-      "headline": "Dementia means Bruce Willis can no longer say ‘yippee-ki-yay’ - The Telegraph",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Telegraph",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaXh2WkN1Ym5lam44V04yYnp6QjhXeUZXX2owTjVQdGFxTWxITFF2TlRFTDBpeVJDU2VCek1xbE5mVFpWbm9KR19wc0tYMjlYcFNxYVN4ZnpHQ0IxWGhVS3p4QjF1b0xOUWxKaFZ1bUdhdWM1bnJTTEJuRzVhQnQ1bEp1QnlRaUpvSkt0Si1JWXByajk1QUdHQU04OWIwT0Z4TDVQcFJ5RjdZTDkzQkJn?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 03:10 PM IST",
-      "brief": "Dementia means Bruce Willis can no longer say ‘yippee-ki-yay’. Covered by The Telegraph and BBC Entertainment & Arts.",
-      "image": "images/dementia-means-bruce-willis-can-no-longer-say-yippee-ki-yay-.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Entertainment & Arts"
-    },
-    {
-      "id": "it-felt-like-the-backyard-lebron-and-bronny-make-father-son-",
-      "headline": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vdG5IOUJhZVkxcGRfdGQwTEY0SkhMRUxvNHhHYl9MUThsZ2lQOVR1WXkxVDA1VFRyejZTdnRHMnQ1VGN4am9EZVZkZ1FIUDBXUTAxY09VN3hEV1lOUllDMkxUekZFZ1dF?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 02:23 PM IST",
-      "brief": "'It felt like the backyard' - LeBron and Bronny make father-son history. Covered by NBA.com and BBC Sport.",
-      "image": "images/it-felt-like-the-backyard-lebron-and-bronny-make-father-son-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bbc-publishes-2026-year-end-news-quizzes-for-southern-englan",
-      "headline": "BBC Publishes 2026 Year-End News Quizzes for Southern England - gadget.qoo10.co.id",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "gadget.qoo10.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1NRS2Uzd0VpRzhrWmRNZnlOU3pMdmhDNUFtbjZCZm85djBfS1dRSUJmMklrMVVVRHNEQW1TbHpwaUE4QmdxRXY2Uk9oX3pWSEFvTVBSYUdmVmR6dnViNE9xVEhNcUhsZ1BFS1NUdnlILVl6Q2RRem5tRzEtX2didXVicFlUUnZCRHFfOUR2NExMTll2d1MxdQ?oc=5"
-        },
-        {
-          "outlet": "Demokratis.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUTZtcWlNYWN0RDkyRXBoTXNobUhrdmRtNklNUmk3QUhSX0ZpUmM4VXF3VGJKallzb1NrbU9JeHF3c0cwWmJQNE5vdkNXNW5ULVZFN1NNQll6d1VSSU42YzV1bW84Wlp0dWJIenZ3?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 11:09 PM IST",
-      "brief": "BBC Publishes 2026 Year-End News Quizzes for Southern England - gadget.qoo10.co.id. Covered by gadget.qoo10.co.id and Demokratis.co.id.",
-      "image": "images/bbc-publishes-2026-year-end-news-quizzes-for-southern-englan.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "bbc-releases-love-naturally-wildlife-documentary-for-christm",
-      "headline": "BBC Releases Love Naturally Wildlife Documentary for Christmas - Demokratis.co.id",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "cwibc.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dWp0X2RPd0haMUF4a2FzWEl6b3daR0k0MzEtblY5RW92Z0t4RVZ6RkF2UUFYaHl0RkkzNlpuRjZOSzQxUkszWWRfU1k0M1lkVnNTT3BBa2wxdHpTcVltVUt3QQ?oc=5"
-        },
-        {
-          "outlet": "Demokratis.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TbXNRdEU5YXJzbE9lM1dJWWdEaVF0Y3VTRk9vZVVqMHlzZ3ZETlo0cU5iaGEwekxkODl4YXVtWFJZMzZvYkdGZkc1Mnlzcy1uOG5rT1ZFSFZqVWV0LTdDc0FTRnBmV1VyZVNXQTlzbEI4SG5EUHc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 10:05 PM IST",
-      "brief": "BBC Releases Love Naturally Wildlife Documentary for Christmas. Covered by cwibc.co.id and Demokratis.co.id.",
-      "image": "images/bbc-releases-love-naturally-wildlife-documentary-for-christm.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     }
