@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-28 17:54 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 18:24 UTC",
+  "feeds_ok": 22,
+  "feeds_failed": [
+    "Google News — US Entertainment"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:24 PM IST",
-      "newest_age_hours": 1.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Entertainment",
@@ -18,7 +20,7 @@
       "items": 70,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:24 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -26,8 +28,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:16 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 11:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -35,8 +37,8 @@
       "ok": true,
       "items": 52,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:55 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_ist": "28 Dec 2026, 09:44 PM IST",
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -44,8 +46,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 11:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +55,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:15 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "28 Dec 2026, 11:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:15 PM IST",
+      "newest_ist": "28 Dec 2026, 11:45 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -72,7 +74,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:25 AM IST",
-      "newest_age_hours": 20.0,
+      "newest_age_hours": 20.5,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 136.2,
+      "newest_age_hours": 136.7,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:15 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "28 Dec 2026, 11:15 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 2,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 261.7,
+      "newest_age_hours": 262.2,
       "error": null
     },
     {
@@ -107,8 +109,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -117,15 +119,15 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:14 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
       "ok": true,
-      "items": 54,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:15 PM IST",
+      "newest_ist": "28 Dec 2026, 11:43 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -134,8 +136,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:10 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "28 Dec 2026, 11:38 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -143,8 +145,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:52 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "28 Dec 2026, 10:57 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -153,7 +155,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -162,7 +164,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:48 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -171,7 +173,7 @@
       "items": 89,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:10 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -179,8 +181,8 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "28 Dec 2026, 11:47 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -188,43 +190,122 @@
       "ok": true,
       "items": 37,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:02 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "28 Dec 2026, 11:48 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 68,
+      "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:00 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "28 Dec 2026, 11:09 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Sport",
       "ok": true,
-      "items": 64,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:39 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "28 Dec 2026, 11:31 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 11:24 PM IST",
-  "story_count": 35,
-  "us_count": 18,
-  "uk_count": 15,
+  "generated_at_ist": "28 Dec 2026, 11:54 PM IST",
+  "story_count": 28,
+  "us_count": 12,
+  "uk_count": 14,
   "us_uk_count": 2,
   "category_counts": {
+    "sport": 12,
     "film": 4,
-    "tv": 5,
-    "sport": 16,
-    "music": 3,
-    "celebrity": 7
+    "tv": 7,
+    "music": 2,
+    "celebrity": 3
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "jerry-jones-admits-changes-coming-for-cowboys-but-stops-shor",
+      "headline": "Jerry Jones admits changes coming for Cowboys but stops short of naming potential candidates - NFL.com",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlQzZjlxanVRZkNGNEtkc28tWjhUQTg3NWlSdFE4bEVISnZRNU1oYk1ib3ZRak45VEVMRTdQSU5JUXYxTlV6RWU0RHVtNG5uYWhyazF1STMxM0JjYk5DWmtPWjZzV2RyTTdXdUdrcndMdzVFdlJmd292Y3MyUlhUU0oyd3hWYmpORTY3Q19MTWVJYXZxVFloUWYxT2xSd0pUd0J2bC1ZWHhDY04yTThvczlQZ2Zydl9PUlpTMy13?oc=5"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details"
+        },
+        {
+          "outlet": "Fox News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVlIdjR2Z1NFd1diOUUwNk12Y1VhMWk0MUJKTmp1WnZqaDV4c2dMcTB6OS1aaE9EcEFFWTZMMlpscmNieF9YaXo3RW0wdkgwdW9odGFzMGFFZmxjVXdzM0NFNHU1VEh6TzM5bTlqV2s4aUlGeDlFc0h4a0R3X2VFSWpxT0FKeEpaZjhlM043TmlBRHRPbk5wMGJRLVB1YTg?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 11:47 PM IST",
+      "brief": "Jerry Jones admits changes coming for Cowboys but stops short of naming potential candidates. Covered by 3 outlets, including NFL.com and ESPN.",
+      "image": "images/jerry-jones-admits-changes-coming-for-cowboys-but-stops-shor.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "curry-to-have-mri-on-hyperextended-knee-out-for-warriors-gam",
+      "headline": "Curry to have MRI on hyperextended knee, out for Warriors' game in Phoenix",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFhKWk5FbFRLVjVubVEwTGlHVnpkcW0zb3VDWjVqaUJEQXlKdXQydHB1V1RWYkNWYjhzTEJlQ1BpM0pyY1lXU2MwaU5PUjQxazRPbVBPVU83Wmp2LVF2SGo5UEVBUEZFcWhuMFFqVi01UEFacEtOaElKRTlxSVNQYnVB?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0kwYzZ2SWJVcjdZX0FvanNNOGxrZ2dTbjNjUEN0Y1BpWkQteEE2bkZWcEQwbkVkRlctNktQMjRiOHRac3VjUHRZOWlIQ2hOTV9UaUFRWnVfanA0dE9URVRuNTZwU3UyRXZOMWhnd01XeDdZUWd1Q0J4cFZoRFY4WmYtdw?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1FjNlJqemluQzZWVVpMRm1VREtldEdTTjF1X1FXZVJxSzlPeDhyVS1zcm5PaS1LQTlzMVZQTzJlUDJrcDdiQ21WamFfaHVuYVFIS2pmZzRVZ2xmNE9MVkRiNk1yTlFROHNSbjFNOVFLbmdRbkNBU0tvazk1MjlsYngtR1RVQmlYRTZaS1hGSURSTGRGRkU4ak9Gbw?oc=5"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 11:47 PM IST",
+      "brief": "Curry to have MRI on hyperextended knee, out for Warriors' game in Phoenix. Covered by NBA.com and ESPN.",
+      "image": "images/curry-to-have-mri-on-hyperextended-knee-out-for-warriors-gam.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
     {
       "id": "baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-a-sa",
       "headline": "Baawri Trailer Out: Taapsee Pannu and Sakshi Tanwar Play a Saas-Bahu Cop Duo Hunting a Killer in Rajasthan, Film Premieres January 8, 2027 - Howl.Link",
@@ -240,7 +321,37 @@
         {
           "outlet": "IGN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XYzVSM2RDaENVQzZiNEtIU094bWxjTTFIUVAwd2N6SWRDbnN3b2ZoX3p3YTJQelQxY3NsN1hvTUZ4U1JjUm1kWThYT1k0N0MycnlpWW55b3NZaWZPdnEzYVh6YVM0Mmpkb3h3SE9uWnhJbzhkRFpF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWHQ5eTlhQW9jd2JhRUZFdGp6QTJFM2JqSW9CY0U3Y2RsQUtnUWE4ZHZaTWwyWk9ONW5GWWxYdzZOc3FQQ2I1UnlhRnBSZ3VaZjlsTDN1R1lEWHhYc1ZwVHAzeTNzQzZPc2RFSw?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pTUp5bGFVMUw3OUpQcTlvbGhOb1kwcUE2R0dRZlZKZ1BXUEw1eTBhaG9iQzB4MDBjTmdVZHlrZFRFcUQ1U3R3ZnRSWW9zY3I1Ri1pWmgtM3BiQ1VKWlozTngxUDhzcGNsVmRBRnAyYjltaEoxc0t5Nk5fYw?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Oekh5WUdWWGJXUEZhMWd2OS1HclhRQkJ3RHZOQ09ESUJGSnlIMTRneF9UZlJ3ZU03cGE0Ty04Nk9ybEp2Wm9yZmNUTzJTZkFjZDdkUkFsNmpJY0NoZ290bUV3ekplRjFMRDl3X3Q3UUZVM2ZE?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OdXZsZ2VsVkVXa1Jac2NqRXBIelRwaGlrWGRGay1VWFhUbXc3OGo0azZrT1lQaElOck5OaDZ5WDlwSGpDR1lnMDZzRlUyYm5PZ2ZnX1RsWERBVDZWdm8tZUd3UjhtN2V4dXFCdV9Qelo1ZW82d1dta0JiZDctQQ?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1NRMmlYUmdyRGE5YVoxVVVERUE1YlVoVU1uM0pwM24yU2UtVjRTUlF4bmpIYm9iTGhFaFktTVUxOVNpRmJiWS1WMVBhY1hLNVIwN0E1Z0tTV3MteVRvcXZuLXNqRklpSlhGbkc1YmpFamt0U09sWU05TnBBWmVEMmlhYjhHZ1V5MEVLTA?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDF2a1RyN25TRnhFQ3pGN0RJRm85YVVuNjNNNVN4YXRWTUdFdGRhXzRDaWc4ai10U0VJaXZoVHNzRWZKaTVOQ25qOENnbXBJQ0tfNE4yYUhfdExxOFJKMl9raS1HVXdON0xwUGwyWjhFU1k4RE1EZm1pb29ENzFXeQ?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHpobmUxdTMwV2g4SXlzVlNaWGd1T2M4NEViQjJWaFZWRGZjOVJkSFdaV1VhcnZ0cDFjVXI5ZFFZbmJjdVBvOERJdGJXaDRDVm9nN0h6RktwU3NQV3B0WWFBaWJ1VVBuUkhZbW9SaUtPX0R3VFNLc3RHZHBJWG9JcEdzZWZWbm9vdUxxOWhGYVRaWWR5bnp2SWYtZkFwci1admtFbGtZR3kyOG9ZN2dmaG93S0NoeTF5QXRFMkg0UGVfQlpRT2o3cg?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -318,34 +429,9 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQ2JKa0c4a0ZObDEySk9CRHltSFE5dXdwd3EwR210U2RGN1lYbGNLZ2tNWTlqenVjbUVCVXJNSC1hMFRWTE5JalJNNUtLSF9KV0E?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02R3liRVFwbXBKZ3F5dTI0Zk5raHVaUkN0YWpuRzVaV0JpcFZDS0xyWElQSnV0bGc2VXpSekw0a2FnT0RMdzlMb1pBbDhjUzF6Z2dpVlBfMUY?oc=5"
-        },
-        {
-          "outlet": "IGN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDJiTHhMQmY5NnEyZnUzbEVrbV9xYTJfWVlXY19WcG1GcmFkYjdNWkV0SnhaWjVfeHVHYl96QVNHaDBlbmd2MV9FY0l2X1RNaDFvbVJ5Z2pzRUZIc2xubHk3LVVQRHBsamhKT2d0a01NQWZHQVhtLXNjYk9GX3Utcl9tNkVKSzlUN1FCOTVR?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1NRMmlYUmdyRGE5YVoxVVVERUE1YlVoVU1uM0pwM24yU2UtVjRTUlF4bmpIYm9iTGhFaFktTVUxOVNpRmJiWS1WMVBhY1hLNVIwN0E1Z0tTV3MteVRvcXZuLXNqRklpSlhGbkc1YmpFamt0U09sWU05TnBBWmVEMmlhYjhHZ1V5MEVLTA?oc=5"
-        },
-        {
           "outlet": "stupidDOPE",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWhUNG9tR1M4TU51cTVPQk1zUnU0UlV1ZzN6cDFacFVETUlva19YODJhb25WUXRUTHlVc3NfMkFfbHAyMXczUmRrWnpPNEM4cTVjZE1HVFdLWmJNLVpISjJuSU5xRDUxazhDWWhadUQwaWJYQzZlNFFFVjZSaE9LMVdxc1puc0NLY1hqcTFEeGlTb1FQeEZPeWxjNU9TZTN3YndERnE2RVRSSFRYbWJzSUVDMEt0cWEwYmk3V1BBbTdWdw?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDF2a1RyN25TRnhFQ3pGN0RJRm85YVVuNjNNNVN4YXRWTUdFdGRhXzRDaWc4ai10U0VJaXZoVHNzRWZKaTVOQ25qOENnbXBJQ0tfNE4yYUhfdExxOFJKMl9raS1HVXdON0xwUGwyWjhFU1k4RE1EZm1pb29ENzFXeQ?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHpobmUxdTMwV2g4SXlzVlNaWGd1T2M4NEViQjJWaFZWRGZjOVJkSFdaV1VhcnZ0cDFjVXI5ZFFZbmJjdVBvOERJdGJXaDRDVm9nN0h6RktwU3NQV3B0WWFBaWJ1VVBuUkhZbW9SaUtPX0R3VFNLc3RHZHBJWG9JcEdzZWZWbm9vdUxxOWhGYVRaWWR5bnp2SWYtZkFwci1admtFbGtZR3kyOG9ZN2dmaG93S0NoeTF5QXRFMkg0UGVfQlpRT2o3cg?oc=5"
         },
         {
           "outlet": "Howl.Link",
@@ -366,11 +452,85 @@
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 11:15 PM IST",
-      "brief": "Baawri Trailer Out: Taapsee Pannu and Sakshi Tanwar Play a Saas-Bahu Cop Duo Hunting a Killer in Rajasthan, Film Premieres January 8, 2027. Covered by 9 outlets, including IGN and Bollywood Hungama.",
+      "published_at_ist": "28 Dec 2026, 11:43 PM IST",
+      "brief": "Baawri Trailer Out: Taapsee Pannu and Sakshi Tanwar Play a Saas-Bahu Cop Duo Hunting a Killer in Rajasthan, Film Premieres January 8, 2027. Covered by 9 outlets, including IGN and IGN India.",
       "image": "images/baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-a-sa.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "24-strictly-come-dancing-winners-from-2004-to-2026-where-are",
+      "headline": "24 Strictly Come Dancing Winners From 2004 To 2026: Where Are They Now? - PinkNews",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "UK",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "PinkNews",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sQjN4ZEt6dWhrVVRPYWp1TUQtNlhacnRHSlVLdzB2VE9pU0l3d0d4NWFVWU81TjhPVVRjVWZUblFvWUNnLW9WUTlRSnF0ckNINkhNMUNnRHVfY29Nb09yM0FONzlmVHlPXzBUZnNtZmpHdDBXRlAxek5sOG5zZw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 11:38 PM IST",
+      "brief": "24 Strictly Come Dancing Winners From 2004 To 2026: Where Are They Now? Covered by BBC Entertainment & Arts and PinkNews.",
+      "image_credit": "BBC Entertainment & Arts",
+      "image": "images/24-strictly-come-dancing-winners-from-2004-to-2026-where-are.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "dig-unearths-second-season-renewal-at-peacock-the-hollywood-",
+      "headline": "‘Dig’ Unearths Second Season Renewal at Peacock - The Hollywood Reporter",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVE2dGNnV3lsMmdDWHlUcW5pQkMyODhrMnktZ1lMUmNTdGZ2aHBiRE1ENlkyU21QSktMcVk2aDgxalM5ZEhZaWdzR3ZSSy1jYVRMS2gyVEozQk1EdjllemV6UkRKS25ZRzBpRVZhbi1ySHBoakd3VmRlSDVDSkF1a21IMWF6dDhOQWM3dlp3?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/dig-renewed-season-2-peacock-1236786368/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 11:30 PM IST",
+      "brief": "‘Dig’ Unearths Second Season Renewal at Peacock. Covered by 4 outlets, including The Hollywood Reporter and Deadline.",
+      "image_credit": "Deadline",
+      "image": "images/dig-unearths-second-season-renewal-at-peacock-the-hollywood-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "strictly-christmas-winner-lewis-cope-speaks-out-on-emmerdale",
@@ -395,14 +555,14 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVFyYjJDQU93YkNLX3pOMkVTY1R2U05GaWZlR3dMT1V2amNROXVZd3lPUEVRZE5TR0IxOWJTZ3gwUzA5bnZCdGNiTW52QlE5QUo1eTJlbm13b2E4aS1GVlQ1MFJ3Wm5TWnVGc2RGS1ZoWmktNFpWdERNcXpkTUJHdUgya1ZHeE9I?oc=5"
         },
         {
+          "outlet": "Howl.Link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNczVtcG84OUJzS2R2b3BvQlpLS0ZFQVlMeUhfc2c1UWtWcWlRaVRWTGR0Y1N6Wmx4R19Z?oc=5"
+        },
+        {
           "outlet": "The Sun",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjg0Y3BxTDVuMUlnald0UjRBOF9ES3ZEaDJaLVh5WUF0aGtNSjVrU0JQVHFTNjg5cjN4bENpNWwyb1RJR05rdHVkaGg2Yno4MTJYdlFKXzQ4d2JXb0NoODdqMVNidnFxeWNsZHBuX0pZbU1BeTkxakJqMmpEVTJxekVoN1lmMjZmRlE?oc=5"
-        },
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1BMcXE2RnpGb2lrWHdvYm44RUItUVd4b2lDMF85Q3RsQ3NMWHlEUWZmR0dGa1lrN1QyNncwYnpDMVdOU0x2WUQ4NmlNVVo1NDg4aEZnSWFqMG9QVHY3RGItQ2pmSE40a1VYRHV0ZldlN2Y0VURDZnFDUE9WTk1PYldTTEg5TjQ3Z0RPOHVENi1FTUI0eHhMeg?oc=5"
         },
         {
           "outlet": "Howl.Link",
@@ -428,6 +588,11 @@
           "outlet": "Howl.Link",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VMjRKS0d6VFRnRlVia2VNZTJsT0lYSVRXR3o4c01Nc01Ca3BrR0cyLWFLRTdxQWVtS2t3?oc=5"
+        },
+        {
+          "outlet": "Howl.Link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RMjlqLUx1VWN0a0Y0bmNkZmFScjhXai1OQjN6ZXpIaW15VHQ0cHdrQjlENUx5U0FkN0NJ?oc=5"
         },
         {
           "outlet": "Chattr",
@@ -485,8 +650,8 @@
       "image_credit": ""
     },
     {
-      "id": "nfl-playoff-picture-2026-27-week-17-standings-afc-and-nfc-wi",
-      "headline": "NFL Playoff Picture 2026-27, Week 17 Standings, AFC and NFC Wild Card Bracket Hunt - Bleacher Report",
+      "id": "cover-32-did-aaron-glenn-just-save-his-job-plus-game-balls-b",
+      "headline": "Cover 32: Did Aaron Glenn just save his job? Plus game balls, biggest gaffes from Week 16 - CBS Sports",
       "summary": "",
       "date": "2026-12-28",
       "region": "US",
@@ -499,20 +664,20 @@
         {
           "outlet": "ESPN",
           "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns"
+          "url": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur"
         },
         {
-          "outlet": "Bleacher Report",
+          "outlet": "CBS Sports",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdXpZRS0tQ0dEUVRMYlZqVmJ0N2Y3UV9CQ3pRQ1RMcXAyZ0FfSDQxZEF2VllFNTNjTHJBRXMzVkR6dy1Va2tic2NQVC1Lb0pON3ZVdHMtejRwNFY0Y3ZoMGpyUU9MNkdjWDZCVDFtMnlzUkRTbzRQZXdONVdxV3RrWXZORV9rdDNKdmtfSlA3a0dMR1RnRURmeWtxeDgwUXpyVkszdG1aUmFHVERoTmFfdVU4dS1uVUVqSm1nSHhfcm9GRG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0RRQmg3ejdLdnJSWlhZdnNmbTJlUXNoRU8zWG85Nkp2NHBjQV9xWDAzZFpCa2ZPR0lFX2NFQlJPUUl2RzlwYXJ1MTF1MXNHZmZsSk5EQXhSNmxJN0NRaGFicjR5Y2JlXzdWZTUtM1hzSF9rdDY5WEpOdi1FZ25ZSUZ6VEpXWWlodVlQdjBjYkVFZC01SWZsZjRqYm12M3dLejlNMVlFbkhFQ3hCaU15akVGazZyY2ZCbGc?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 11:02 PM IST",
-      "brief": "NFL Playoff Picture 2026-27, Week 17 Standings, AFC and NFC Wild Card Bracket Hunt. Covered by ESPN and Bleacher Report.",
-      "image": "images/nfl-playoff-picture-2026-27-week-17-standings-afc-and-nfc-wi.jpg",
+      "brief": "Cover 32: Did Aaron Glenn just save his job? Plus game balls, biggest gaffes from Week 16. Covered by ESPN and CBS Sports.",
+      "image": "images/cover-32-did-aaron-glenn-just-save-his-job-plus-game-balls-b.jpg",
       "image_kind": "placeholder"
     },
     {
@@ -541,7 +706,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 10:43 PM IST",
+      "published_at_ist": "28 Dec 2026, 10:44 PM IST",
       "brief": "Former Strictly pro Joanne Clifton shares first snap of newborn son Lennon Ray. Covered by Digital Spy and The Sun.",
       "image": "images/former-strictly-pro-joanne-clifton-shares-first-snap-of-newb.jpg",
       "image_kind": "placeholder",
@@ -552,7 +717,7 @@
       "headline": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record - The Guardian",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "music",
       "topics": [
         "music"
@@ -583,121 +748,6 @@
       "image": "images/bing-crosby-has-us-no-1-album-for-first-time-in-69-years-bre.jpg",
       "image_kind": "photo",
       "image_credit": "Hollywood Reporter"
-    },
-    {
-      "id": "jerry-jones-admits-changes-coming-for-cowboys-but-stops-shor",
-      "headline": "Jerry Jones admits changes coming for Cowboys but stops short of naming potential candidates - NFL.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlQzZjlxanVRZkNGNEtkc28tWjhUQTg3NWlSdFE4bEVISnZRNU1oYk1ib3ZRak45VEVMRTdQSU5JUXYxTlV6RWU0RHVtNG5uYWhyazF1STMxM0JjYk5DWmtPWjZzV2RyTTdXdUdrcndMdzVFdlJmd292Y3MyUlhUU0oyd3hWYmpORTY3Q19MTWVJYXZxVFloUWYxT2xSd0pUd0J2bC1ZWHhDY04yTThvczlQZ2Zydl9PUlpTMy13?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDlJNENFQWIwbGJrN2JfTnRtZnhhdVc3LVFVU1hELWh6SE5pZHZJdkNXX1MyZk5ZSXRuS2R6NER0X3hBSEd6bVZteDFpZWFSSDd1ZWNqVEVtREhSVF9LVTl5dHRudnR0ajh0dTREYUNMNm5lME10bWtETElCV2UxQVZKQlJpVnlYUklKR0x3UlAwSmR6eHVDT1VNbTRuVXh3dlVwUWNOWXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 10:34 PM IST",
-      "brief": "Jerry Jones admits changes coming for Cowboys but stops short of naming potential candidates. Covered by NFL.com and ESPN.",
-      "image": "images/jerry-jones-admits-changes-coming-for-cowboys-but-stops-shor.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "steelers-to-start-qb-allar-in-week-17-after-howard-throws-4-",
-      "headline": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnpFMkgyNHV2Ulk3aTA1cmN3S0RpQlhUZjRDZ0JCVzdOVkt5SW51cUpLcWFDNzRHbmZNQnVsSzRfYjlYV2dqYkJZZUpoNVJLOGRJeGNsSVdzMXk5RHMwVXQ4MzBqN1lvbS1aR3BJdWdXOFhaOE1sejEwMUE5R2ZHWTlfNA?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 10:34 PM IST",
-      "brief": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut. Covered by NFL.com and ESPN.",
-      "image": "images/steelers-to-start-qb-allar-in-week-17-after-howard-throws-4-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "curry-to-have-mri-on-hyperextended-knee-out-for-warriors-gam",
-      "headline": "Curry to have MRI on hyperextended knee, out for Warriors' game in Phoenix",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFhKWk5FbFRLVjVubVEwTGlHVnpkcW0zb3VDWjVqaUJEQXlKdXQydHB1V1RWYkNWYjhzTEJlQ1BpM0pyY1lXU2MwaU5PUjQxazRPbVBPVU83Wmp2LVF2SGo5UEVBUEZFcWhuMFFqVi01UEFacEtOaElKRTlxSVNQYnVB?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0kwYzZ2SWJVcjdZX0FvanNNOGxrZ2dTbjNjUEN0Y1BpWkQteEE2bkZWcEQwbkVkRlctNktQMjRiOHRac3VjUHRZOWlIQ2hOTV9UaUFRWnVfanA0dE9URVRuNTZwU3UyRXZOMWhnd01XeDdZUWd1Q0J4cFZoRFY4WmYtdw?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Pd1RBS05PMXBPLXE4TDZOOEVPU2hWRFNRWHhJd0FNZmdHV2xmSjViXzBTZHREWDBsSmttaVdOY1pzUHJXR21VVlJRUmVjOWZaSVdPeFNnbUNfR3UzdTE5UnMyYmgwMUVzOU10MFk0U2pjQllELS1mcTJzNA?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1FjNlJqemluQzZWVVpMRm1VREtldEdTTjF1X1FXZVJxSzlPeDhyVS1zcm5PaS1LQTlzMVZQTzJlUDJrcDdiQ21WamFfaHVuYVFIS2pmZzRVZ2xmNE9MVkRiNk1yTlFROHNSbjFNOVFLbmdRbkNBU0tvazk1MjlsYngtR1RVQmlYRTZaS1hGSURSTGRGRkU4ak9Gbw?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 10:34 PM IST",
-      "brief": "Curry to have MRI on hyperextended knee, out for Warriors' game in Phoenix. Covered by NBA.com and ESPN.",
-      "image": "images/curry-to-have-mri-on-hyperextended-knee-out-for-warriors-gam.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "david-bedingham-spurred-south-africa-to-a-commanding-385-run",
@@ -759,14 +809,24 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Toronto Star",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc2dhaG1aV1M2cWVIam1JQkVKRU5UQVI5czlOanoxcWd2TmRVSGVHakN3cFZHUXpCd2V4UUsxakMyaDczNlFZTDFSa2dlYzJNMkdWNlNyc2tJU2JKLWJuRHlBRHh5cWVyY1M3Q3ZILXpfcnRiaVRqeEllMUphajhrVGxfdHdybkRDOGpnejlKeE9vLW1OOTg0YWQxLXhDTGg1XzY0YXVHOXVFbUJXV2RVZFdnSDhRQ2dQQ2ozc0NlbFdUQW5acUJEd2dFV0VxcWpEU2hxRnFxZmFsdlVfM3kzSm9jSTRRcWxIRzM1UzJ0VlZsN0V4NFIyU1lna25JU00yWmVOTWpZOGtwaE41NHJGdmxsWQ?oc=5"
+        },
+        {
           "outlet": "Bozeman Daily Chronicle",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdmVsSFRRckRRTVRVWjlnbXVGOVNja25HQTltY3RFa0hEejJXOUt3OG56U1VMc2QwV2JQa29oTEVadFJKRHVjZzZpc0RkcU9GWTBsUmpZT1hKTTBBXzVXMUxKS3RsZlE5U0NxZnVzTEViN3VyWFhweFE2MkYzaVhYaDNlUzJ3N2QzQ3FublZhRnVEVks5ZHBreVF4SlhaelV1UE5pWld0MTZDZlBvODdITzdtRjNtQXVCaXRIY0JDdXpXLVZVRnFMTUxHTW91WHI5U2V3a05Xb2NCT3I1cFZMMFRFRlU3U0RVWGpHZVQwRE9zczBOazdjNElTTGM0VDh6QkVnanF6dFl5Sy1TYUwzS04tOGVJZw?oc=5"
         },
         {
-          "outlet": "Henry Herald",
+          "outlet": "The Daily Item",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ1dtSU9HdmxHbExzRUwwempodjVTOG4wa0xseG5QZUxnQkIzMkQtV2Q4X19kNTVhN3Y3ZDRoalZxc3NZY09qb1FYT3k2bnMtVjEySXd2MUtJUU05TVp2SUZkWHZNT2FtNTdUY05LTkhQSjdDQ3lCVzBmNldGLWtwcjcxQ2I2b2lnOWI0Z2tDaXdsLVVydVBIYzg1NFpXaVIzeUF4enRqZ0xkS1NaY3BvT1h6TUlsTzhaN2hYSmFWRGpYTzJnNzd1UmZpUFh0ek5idDc2Q1dWcGgwS0JnMjQ5R0RmaGd1YjlQaXZyTjZzMEJ0c1lMa29GRTFseUlaMHV1ZlVGNjQ3M1VzXzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR25jTzhIZWRrNDVlbGRqbS1lNXRybjVON1RiOU1YcE9ldDIzMnFmemdNajlUMkFmMHdvU1RVanNNVzIyOXQ4TjJhSWI4SDlMUG1sb0FRdkpfcjNWRXd6a08yajQ1TTNqTjVHTnV1WVZSeE0zNkMyY1kyUkFVaHZBeGtoQjB4QXgwTFRpeUJsUEl0enRJWnFBaUFHQzEzdkY4VHU5MGh2WXc0LWVRTXUwaW5RZ0pMdHhIdlh6SlRVc1hoQnkxSU80NnZNU282cmFabGpGRHU1bjdSYTlXakU1bGtHV2s4bzJpbEJkdE9MN3BpMHlIWkZV?oc=5"
+        },
+        {
+          "outlet": "Times Argus",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYlBoR0ZvZGs0UVB2NTJ3OEY2QjZBcUdHQjVJclphMnRxaFpqak5ERnVNVWlXWl8xNFk1X2FYdUp4SXMzVGFZN3M5SjIyYzVwZkxWY0FmdjF1c3p5VW5JMW5DeldWdlFqR1FEUFdDaGluaGZrRmc0dE96ckR1emIwQkpmRGtLUnJpLWRMOC1iT1VlZ3VMQ3RobXctam9FRDl1Zjc2c0N5MVF5c0dUYUtWT2x6NTZhSVNkbzBmT0FVV1VNb01EV3FMUS1xbVZpT0tkV2tuaTV0N3JfejBzeGNiTTJkYU5sZzd0M25wb3oyTjAxbkdSTnNIM3dHOGh5Ty1TWnlnWg?oc=5"
         },
         {
           "outlet": "Jacksonville Daily Progress",
@@ -774,21 +834,16 @@
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdThZdEp2V0RTZGxDWExnUE1GQ2thUjUzZW1vLTNuSUJXVjlWdUNJT1R2dnlzVGZMYVNqRHZkMUN1TE1qRjdmVkRPWXNEQnJ6R3c3dndrUVRUTGl4WVg4Z3Q4dXFESVJUYzNSQWVUTW4xMDloYTlLQy1IalN6YngxMDI3RlpnU2tJcHRqTHRtejNoXzNhd1ZoRDJaX2xvSUpFZElzaE0tNHVQMEpQbGJxWmFKeHdOaVhoUFJOZVIzQjZxWE1LNHpVazlvd1Z4NXNtNzMyeDAzWUZDWU1wdUMtdk5udE04T0tuTFFFV29SY1VmNEFmZjNrZTlwR1Bwc0dMWE5DdHlCaWhMdzA?oc=5"
         },
         {
-          "outlet": "Athens Daily Review",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR1dDcm4xWk14cm1RM2hBXzZHdWpGSG9sZUVRYXRvZlE0YTJMbUg1emNkYzVjOVViMmU1X2ZkTzVuT2l5NE5sS1d0anhEWVJWY25UWUozeFkwQkVjWWYxMTMzZ2pFUk92V21jSF9MbTFsUi1xcFN1eFVEeGNGSGNodEV0MkNEUGdfOTJFMzJuTzdtbGdBV05FZFBjZGl5NktfclBpa2NlWDJ0VVFQNzV3enFjSmRQWS1sM3JvSlhRbGxwY2MxNHYycGcyd1RacnJJZWZMUDItU3hOTmZYbWEtVXlKOGxqUjVkdmZSR0NmZ2ZTOGxFVkpsSEdNSkROOTlv?oc=5"
-        },
-        {
           "outlet": "The Independent",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmp1VFVUaUt2OTlSOVg1Zlh4Q25hYkRUakN4dlR1c3FpUFM5ZWZkdnFmSk9hQzJQc0h6ek15M3JhSkVVbF9XTlF4STRmUDhFVmNiQWROX21VN1VlMUpUWFppT1ZCd2xwelNPamU3cDRISTQ0cS1vNnA0Tm1sbjBTNk9hWkM1dlFoTkszMlYzY09MSFktdXZTVy1mdzFoZ3JrelJJbmM1Z21tVldudldBbms5Vjg0Zw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 10:20 PM IST",
-      "brief": "Celebrity birthdays for the week of Jan. 3-9 include Florence Pugh, Jeremy Renner and Cynthia Erivo. Covered by 5 outlets, including Bozeman Daily Chronicle and Henry Herald.",
+      "published_at_ist": "28 Dec 2026, 10:22 PM IST",
+      "brief": "Celebrity birthdays for the week of Jan. 3-9 include Florence Pugh, Jeremy Renner and Cynthia Erivo. Covered by 6 outlets, including Toronto Star and Bozeman Daily Chronicle.",
       "image": "images/celebrity-birthdays-for-the-week-of-jan-3-9-include-florence.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -805,11 +860,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3QxWFhFT0FsSXJXM0ZmWDV4dHRaZThDZ284RFhwVUdiaG5VazI4RXBJdDRKRXVLSjR1Q242RllZVTg5VXdlSzZjWnItbmNyeTNyVkZoSG90dTl4dlhlRjJKNGlZUWFnZl82TU5uQ0h0VXIyWkcwbHVrTDJFMWNDa0dqSFdTd3RlMUZkZVM1cnpnWVdnSWRwOGV4XzZGSGQwNm0tNW9samRkMDlXTTRlbnJqV3lxS2FaQXVYZDFicThKQTVETnlDVVlETTNFM2dMZmVj?oc=5"
-        },
         {
           "outlet": "The Independent",
           "type": "news",
@@ -846,11 +896,11 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aXzFINWEtZDZOazhpWDVVelR0b084ZkF4UU1oRDlWX1NpclhyNHhOcmFHcm5VUmNzd0gwNVN4RHpScEZ0Z2FiXy01SEpjbHF4N2hUVmlvbW5UZ1FFTXNyVDJrNml4MXBJ?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 10:08 PM IST",
-      "brief": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80. Covered by 7 outlets, including USA Today and The Independent.",
+      "brief": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80. Covered by 6 outlets, including The Independent and Variety.",
       "image": "images/marlin-boots-southerland-yellowstone-and-no-country-for-old-.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
@@ -868,21 +918,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Howl.Link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBueHBOYWdNejVZTDlxVS01bThYLW1hVVhqQjdqdGtUTnM1VmlZZ1RkT2RvR0FBRk5RbXY4?oc=5"
-        },
-        {
           "outlet": "Kent Online",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3dlS2FiQUFqalJMNVFqeWVpS0oybnFCb1ZwVUwxVEQwRGlWSU5TNU80bndUWHd0SGxGWl9URkVDcXN0eGE1c1RBZmhncG1uRVI1TXhZa3VTMTFIb0c0bnZzRHJWSko5b0Q4T2I0MUZvSXZweF8ySXNxaTFwUWx6SG1RZ0dCOUgzNFRUX3hjd09hSnpSVHRoMjZlQktBaWpuUlp3VVZRQWM?oc=5"
+        },
+        {
+          "outlet": "Howl.Link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBueHBOYWdNejVZTDlxVS01bThYLW1hVVhqQjdqdGtUTnM1VmlZZ1RkT2RvR0FBRk5RbXY4?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 10:05 PM IST",
-      "brief": "Strictly star enjoys festive family days out in Kent - News and Spoilers Hub. Covered by Howl.Link and Kent Online.",
+      "brief": "Strictly star enjoys festive family days out in Kent - News and Spoilers Hub. Covered by Kent Online and Howl.Link.",
       "image": "images/strictly-star-enjoys-festive-family-days-out-in-kent-news-an.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -918,11 +968,6 @@
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/darts/news/12040/13627848/luke-littler-hoping-to-meet-beau-greaves-in-world-darts-championship-quarter-finals-for-match-of-the-ages"
         }
       ],
       "source_count": 3,
@@ -1092,7 +1137,8 @@
       "published_at_ist": "28 Dec 2026, 09:42 PM IST",
       "brief": "In 2026, The Bra Was The Outfit. Covered by The Zoe Report and NBA.com.",
       "image": "images/in-2026-the-bra-was-the-outfit-the-zoe-report.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-legend-of-zelda-live-action-movie-gets-first-official-tr",
@@ -1123,7 +1169,8 @@
       "published_at_ist": "28 Dec 2026, 09:34 PM IST",
       "brief": "The Legend of Zelda Live-Action Movie Gets First Official Trailer, Adds More Cast Members. Covered by The Movie Blog and Wazzuptechph.",
       "image": "images/the-legend-of-zelda-live-action-movie-gets-first-official-tr.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "fishery-lane-takes-them-all-the-way-in-the-welsh-grand-natio",
@@ -1227,165 +1274,6 @@
       "image_credit": "Variety"
     },
     {
-      "id": "harry-styles-gives-a-peek-inside-the-kissco-sessions-in-surp",
-      "headline": "Harry Styles Gives a Peek Inside the ‘Kissco’ Sessions in Surprise ‘Berlin, Berlin’ Video",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRV8yeHM3MUZRdEhaSy1GazhQUm1teFVScTFrSGREODdSckdLSlRMTDVQcG4zUkpvTWtaNGxGYWFYUDBrcXlZdjJQNWxRSWo1aV9XZTVwZFJxZnNxWUJra1FVTnhkZm1wUl84OThuNU1ZN0JiNkp3dEVTaGxZQlQ5LTNOeU54eEZWSzJHNFpaNjA?oc=5"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-news/harry-styles-berlin-berlin-music-video-1235683967/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:40 PM IST",
-      "brief": "Harry Styles Gives a Peek Inside the ‘Kissco’ Sessions in Surprise ‘Berlin, Berlin’ Video. Covered by Billboard and Rolling Stone.",
-      "image": "images/harry-styles-gives-a-peek-inside-the-kissco-sessions-in-surp.jpg",
-      "image_kind": "photo",
-      "image_credit": "Billboard"
-    },
-    {
-      "id": "clint-eastwood-hollywood-legend-dies-at-96-11alive-com",
-      "headline": "Clint Eastwood, Hollywood legend, dies at 96 - 11Alive.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vocal",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1VUR3TlVFYUU1d0k0SElxNDBDaUtNMFR4ODZjNDVkRktJalVVdW9mRWNIQ0huTUxkWmEwdE4tVFZBeXUxbVllVHY5a25reUtHcG9EYlg4YUZxOXBjTWVZcHVKNVJ5bjFKVVNIMjJobWNmaWtiLUkw?oc=5"
-        },
-        {
-          "outlet": "11Alive.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkNEb2RMWmNuVFBQVzlPVHYtd1B0Y1ZSakl1VHN4cTBtcU8tdFQ3SUJmT2FvSlNLYTk4ektuZkZlZ01ydE9qVF96UmtZV0N2UUpJUE1pMFVocVhUQ0hGNGQ4eXJ5V3VTU2xmMUQzSTdKQV93cVlJdW94WTZJMUxMeU9fQUwyZ0lvTU9DbXJnRmN1bk9YRDhYVEFqN2tpbFEzdjRYaEFyYS1aV1JudjNNaE1TRDZ3ODlw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:37 PM IST",
-      "brief": "Clint Eastwood, Hollywood legend, dies at 96 - 11Alive.com. Covered by Vocal and 11Alive.com.",
-      "image": "images/clint-eastwood-hollywood-legend-dies-at-96-11alive-com.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "world-darts-championship-2027-live-justin-hood-vs-gary-ander",
-      "headline": "World Darts Championship 2027 LIVE: Justin Hood vs Gary Anderson - scores, results & updates - BBC",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzXzBBNW9mTUF1WVNPMHcwTXpndm5uTFFJOTdibFlrd21qemc4V1NaamNRblZQT2J4a1BFVWR2VHlHcXdpaUN2QTQ1bWFLYkhHV1I1SUttbmNkN1FfM0RiN1JR?oc=5"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDhCc1dUQ3FfRC1vMXJ5U3A5Q2paNERJYUo5OUQwZ2RfcHZSbmFsdk9Db3BPcWlPV3FGY1pldkpZME1UVDFhWlZ2MnlGTVJXQmxicDRLS2lJWi03Y0Z2d0ZkVDdLMHZMWDZMWlVyeldVQ0l6bklqUUhWdlNqVW1JRVJwa1dMMUg0Z2lTMFdJUGx3cl9TRGt3X09PTmdEQ0pJUlBBVFRleXdzNXFoSXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 07:55 PM IST",
-      "brief": "World Darts Championship 2027 LIVE: Justin Hood vs Gary Anderson - scores, results & updates. Covered by BBC and The Sun.",
-      "image": "images/world-darts-championship-2027-live-justin-hood-vs-gary-ander.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "camryn-manheim-reveals-110-pound-weight-loss-via-a-glp-1-thi",
-      "headline": "Camryn Manheim Reveals 110-Pound Weight Loss via a GLP-1: ‘This Has Been a Miracle for Me’ (Exclusive) - People.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmZuODR3cEdlT3FiV0ExMkw0VG02T0ZCSHZBVDJkdEJJLW9aSXlUdmwzQ3JyN2EwWktqbGNEMXhWZ09Vbm1WOWs5TVN4VUo3S1JjclpSX2wwdTluX1RDb0ZjaTZTNzFIQUhuZHE0aE5xNm9lVGM0QUVsemlUWWg0bnFCQnZMWlQ5akxmNXFodVptRUhmU0V6MnJ2dXduTnNDbVNpX094R3gtN2NBdzlVcWNQZjNqQjY4?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONVM0TlJGd2hjeGtpeHhLUDNMd0t2Uk10enFfUlFIdHMyaU10V2IzcTQ3OGEwcVJSUU5GZ01rV0E1c3B1Z19Md3ZVU0VleTJRRW1zQ1Y0dkJCQkNwQ3NOQ3Z2a3kxTTVYSnRPYV9lV25mX3hST0E1c3prbUsxeUlnaEpBX3RNU2lzUUE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 07:33 PM IST",
-      "brief": "Camryn Manheim Reveals 110-Pound Weight Loss via a GLP-1: ‘This Has Been a Miracle for Me’ (Exclusive). Covered by Page Six and People.com.",
-      "image": "images/camryn-manheim-reveals-110-pound-weight-loss-via-a-glp-1-thi.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "denosh-bennett-who-appeared-in-making-the-band-3-and-hairspr",
-      "headline": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’, Dies at 50",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "music",
-      "topics": [
-        "music"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Entertainment Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vZVlFX243QnZ0b2F6bXZWXy1NWlFtV0F3eERid3FLc2dvSVE2UGVxNUFSZGpjZFRMb2tCSU11MmVmLU4yR2VUbFk2b3dpTHJHcFI5b0V6OWY1RGFEWDZ4SURWNnU3ZnFFXzRUSjBoLU9SMmx6VzdLRGNn?oc=5"
-        },
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 07:01 PM IST",
-      "brief": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’, Dies at 50. Covered by Entertainment Weekly and Billboard.",
-      "image": "images/denosh-bennett-who-appeared-in-making-the-band-3-and-hairspr.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "2027-nfl-draft-why-the-dolphins-should-pick-qb-drew-mestemak",
       "headline": "2027 NFL Draft: Why the Dolphins Should Pick QB Drew Mestemaker Over WR Jeremiah Smith - Sports Illustrated",
       "summary": "",
@@ -1414,7 +1302,8 @@
       "published_at_ist": "28 Dec 2026, 06:59 PM IST",
       "brief": "2027 NFL Draft: Why the Dolphins Should Pick QB Drew Mestemaker Over WR Jeremiah Smith. Covered by CBS Sports and Sports Illustrated.",
       "image": "images/2027-nfl-draft-why-the-dolphins-should-pick-qb-drew-mestemak.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "strictly-come-dancing-fans-make-clear-decision-for-bosses-ab",
@@ -1449,44 +1338,8 @@
       "image_credit": ""
     },
     {
-      "id": "alonso-issues-joao-pedro-injury-update-as-chelsea-star-force",
-      "headline": "Alonso issues Joao Pedro injury update as Chelsea star forced off vs Coventry - London Evening Standard",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHE2MUttZmg1TkdOMElGMmVXM1dqdC01ZFZSRDExaXJnazRHa1dLMU1pemVabmN3cjBpc3lvX2hKRmpKb3BIeG5rOGQ5VXJhQWNNNkxYejE1Q0dWWVZyUHRTTEVOcTlmSWRvTnJPd0VwclhUajdiRl81UDk5MTIweDlUZ2p6LXpmOUdpT2xkZFZoWVprVDlQUFB5cU05MzFYR3dwYjJyWTc?oc=5"
-        },
-        {
-          "outlet": "London Evening Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXdHbjlMVk1Ob18zM05TVFlBWFgxbkF4dHVOczhPVFl6bFI4VmF6RWxraTY2dEFBMW95R2RXQ1NldTBjVXM3d0tfU1NzVFRzaGc3UjhGUEZkSldIc1BJRWl5bmo5YzQ5Q3hFcUNCZklxeURRV2dnczVVQzZJZ0NpVktORnYzWk42T3l2eno1M2tqN0xSd0ZQTDN2c05Zd0xCZjE1dXB1YlFjczhTeHgzdE9neWpVRlVSZ1RCX2Z0cHJIQmZhaW5PMlNB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 05:29 PM IST",
-      "brief": "Alonso issues Joao Pedro injury update as Chelsea star forced off vs Coventry. Covered by BBC Sport and London Evening Standard.",
-      "image": "images/alonso-issues-joao-pedro-injury-update-as-chelsea-star-force.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "the-chiefs-remain-kyle-shanahan-and-the-49ers-dreaded-white-",
-      "headline": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale - The Guardian",
+      "id": "portland-trail-blazers-vs-detroit-pistons-dec-27-2026-game-s",
+      "headline": "Portland Trail Blazers vs Detroit Pistons Dec 27, 2026 Game Summary - NBA.com",
       "summary": "",
       "date": "2026-12-28",
       "region": "US",
@@ -1497,37 +1350,30 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Guardian",
+          "outlet": "NBA.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0lER2dCMmI0a2ducEw3eXJBNE5jU1ZfYml3V1RZX1NCYXhWajBxbWZaSjRSZVBDMm1Yc1ptWlFURkpwODBZNGVVXzJpMlVNNXhGb1dqcDIxRjY4b0NtbFRjejduZ3ZqOGVvTjdpS094ZTZ5R3VWMjVqN1NUdkktSnpwNVdzMndwTGRzdVFMUUJpNUEwYmN4cUF0SGZsbUk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQc1F4czgwSml5aDhMaGxhR1lsWDAtc0RYMmVJS0JOTnhBTGpPaWJzX29Jc1BUWmFQX1V2aW5yLVQ0SWMxa0pLRVB3cWRXTW1zQWJTcE1lQlpVa3pueHZLWTNySHN1aF9ZM2hkUXZGWVNaVDN3NEZra2ZZNDJTNmlmdVJvaThwS0NrMlRlVFZTRzlxQW93blVRT1JPc2k4Q2xSdWNkcklwdDVJUy1CVjM3aFZ0Y0RrZ2gtLUc2X1l1YzY4cWNkTllXU3VZM0pqZlA2aWZxSkk5Y2ZwQnZEcjlVc09wR2dUZkFKT2pteWtDbTdaTHR4bnJTbGpPcGpzM3lFaUVGSUZCMHRSZ0JBNEtoUU01eWUwM1d0VWkzRjNsb1pwUHBJOWlDR2Zad2VDRW8yaDdxWmFNbmdUUzBKQ1RTYW13YzZVLVY0anl6c05GUGt3Q0tLdU9PS2RJOFhHN0prd0drcUhFN0ZZdXU3VnhtZHhKclR1U0pCRTlXcWtxd2tNUTJQNmVfWjBWdm00UzN0U1lsWVRMUFdaR1pYakJtTkNKYi0tem5EYVBPWDVrREI5bkt5bmE3aWJmNG1ScWF6TVhxMlZXcEc4NG9PN0N5Ylc1RkhHTGI4MzlWNDQxdkhHbDRwYXFUQ3hJTmlpTFdMRFVtZHRFRXpYQnJ2YzZHWnNPcnBlLWt5Z2QxQ0xMT0d6LUp0QUVoTHI4NEZfRUc0dkpYLXUyRGhOZw?oc=5"
         },
         {
-          "outlet": "San Francisco 49ers",
+          "outlet": "NBA.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15QnVOa1BqQ0FfU1BvYWFtRUlhM3B2UGhydHBBSWJ3Q3hubDMzRWNNQTU0cnJfWExOdEctZENWeEFTNklwcHhXVGthOURUME95V0t0YW50b0llSldVbmxaenk2c3EwVnM3R2F6aUNNa1h4Q2xpeVVF?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 05:01 PM IST",
-      "brief": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale. Covered by The Guardian and San Francisco 49ers.",
-      "image": "images/the-chiefs-remain-kyle-shanahan-and-the-49ers-dreaded-white-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "indiana-pacers-vs-denver-nuggets-dec-27-2026-nba-blueprint-n",
-      "headline": "Indiana Pacers vs Denver Nuggets Dec 27, 2026 NBA Blueprint - NBA.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
+          "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPZzZDM1lzZUdxaERJZncyMEwyMkJsRjNrY0o0ejUtSm9Qd0t2YmpmVFhlYmhKNmR5NlczTmMzNUNHRlI2ZnZqRFNESkJFU3pWTVRDaFpMSjBVODI3cGRjTWF6UlZXYmJkSGY3eDNhSldnUjZncXZjVUM0OUNIRlZYQWprWVo5VTd1OHdIYU9IekFhM09idXBWWkY2dGlNMVFSNERZYTBsQ2hkS1ZXRE5MUV9xM2lXcmF5dzlReTRnNDJzcmdtdkRnZ2Y3bFdaclcxUlBveEdyOWdsNktxQUFHaDRLOHFTdnJWdWFVQXo3TEpRV2ZrbWl5QnQ2VnNlaU9FQzItNlppdmJkQTlEMXdRY0thRW5tSjh0YU5qaHZwd2RGODh3T1lYZldPVUlManQtREFKUDZrUXJFNUZhYkJEbjlNWXNWNFZ6MkRMYTBnUU5JZ0F4eW8ycUI1a3pOdF9lNk9WQTE0dnNvTGEyeU1CUF9sS2dGa3FNN3BCY2hYTWhZQkJDb04tZU5wZUtneHo2RnZtWm1Fejk5Tm1hempZbEpWQnU0SnZQdWZFOWJYSVVoS21COFIxM0xaQWRhaEpkVEpNNDBBUHFwcjZDRmdqRkpkU3czU2h3YTd0ZW1yd2FQSHl5SFd4U3hqWUtJZ0JRN1FzVWVjaHFxa3Bfb1JUTlVHSklCZXljRWpQTlBGcnIyMVQ4MDlQeDFYRUhyQnlyV3lzT1Q2S0NDdw?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPSnRRVGlKUm0tZFdhOXJsVXVsOXF0TmNzaE5kc2pWclVtVzNHZmxIbVJodGl0bjJBVzNPVmM1MnAtMTF4eDJRSGJxTkNteG9IZnpySmJtbzR3VVloaXRIdWhtMFBkSzZVa21TNmxvbjI1M3pDU2x0MVE2eG1ZSXdzM2V4eGVoQjdBemlYYS0wTlZQMEYtQVBOTnpYSkJBNHdCOFd4UzdjaVJ2TWZodEg2a0V5RWxtei05Vl9lM2swQk92ei1ER1NTWWlrb0hxN0QyUkpEWkxxWkVRczEyNW1aVmU3SEFhX0ppV0VNeS16bE8yTE1yaUxLdVF5ZmpyamhXNjFsbXBVYkJXMlZVR1hhQ0FaYzI2bEN2WWVwTGNBY2xBbTg0ZmxDZ0F1REwzVlIySEtMQmduSWNZR3Y0MmR2Tk15T3JOV0pNbjdQSGNPVmtDWkkyNUZNdV84ZkMxODh4NklvMDZsX1J5dXBhdktuNjlSWkxUZkdCMTBnb09idnJoMjd1Z0Jwak13NEY0VWZLVzhIQTJTaF9Bd1BhOTNZckNKR2MzNmJydV9oclRVdzA2OVVkVlk0alNkZXlPSU1aMlZoSkFTOXdibzl3UDloVlVELXBZSkpnNWRqNzlzUXU4U3hhcS03QkFjeUMxQjh4UmpoeEMwczI2RkQ3WC16RHQzUFpvSEZYSmRKYzlMcFczdDJJQzRtYjZpOW96dkZWbjdpNnVOS2hoQ05ydzgzUXBaT2dESWV6Z0NBS3dLZXRTanJYMnc?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanF0bnNhVGR6VGRET3R6amMwTVZ6WHp1eFZUaWQzWUZncnd3Vk4wa2tqTU5HdHV6U3BScno4Ui1ieDZtYnJEWXc4eFZjTGlvaDVNVjg5aWlma25VdkRFQUFwOURVSVFEYUtJb2Jrai1zRWlLbmRnUmxoUXRITVpTSzUxc3M?oc=5"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90MG00bUVuVmZXemdNbElnYk44YnMwY2NhR25hODZzWXQtNENnU1dwQmFaRlcyTmlnT0g0UW9NUUNhTklVdVBZaHdVZGd6N2VWOURCSVJaS2VLVUk?oc=5"
+        },
         {
           "outlet": "NBA.com",
           "type": "news",
@@ -1547,25 +1393,15 @@
           "outlet": "NBA.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRa21xZllXLXYwVjdEdTZYRWRkRU9IOWdGOThpcDZMdUpVbFpLV3NiOUF0TjBPTEExbHR6aXF5VFpTSmtRbWRHRWd4WVphUzlmb1VYZmt0V3Z6eVZvdHB0VjNXZjN3cjg?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanF0bnNhVGR6VGRET3R6amMwTVZ6WHp1eFZUaWQzWUZncnd3Vk4wa2tqTU5HdHV6U3BScno4Ui1ieDZtYnJEWXc4eFZjTGlvaDVNVjg5aWlma25VdkRFQUFwOURVSVFEYUtJb2Jrai1zRWlLbmRnUmxoUXRITVpTSzUxc3M?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90MG00bUVuVmZXemdNbElnYk44YnMwY2NhR25hODZzWXQtNENnU1dwQmFaRlcyTmlnT0g0UW9NUUNhTklVdVBZaHdVZGd6N2VWOURCSVJaS2VLVUk?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 02:15 PM IST",
-      "brief": "Indiana Pacers vs Denver Nuggets Dec 27, 2026 NBA Blueprint. Covered by NBA.com and ESPN.",
-      "image": "images/indiana-pacers-vs-denver-nuggets-dec-27-2026-nba-blueprint-n.jpg",
-      "image_kind": "placeholder"
+      "published_at_ist": "28 Dec 2026, 04:34 PM IST",
+      "brief": "Portland Trail Blazers vs Detroit Pistons Dec 27, 2026 Game Summary. Covered by NBA.com and ESPN.",
+      "image": "images/portland-trail-blazers-vs-detroit-pistons-dec-27-2026-game-s.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "trump-declares-precision-strike-against-cuba-bbc-first-with-",
@@ -1598,38 +1434,6 @@
       "image": "images/trump-declares-precision-strike-against-cuba-bbc-first-with-.jpg",
       "image_kind": "photo",
       "image_credit": "Deadline"
-    },
-    {
-      "id": "emma-watson-graduates-from-oxford-with-creative-writing-mast",
-      "headline": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3k4TDluU2JoTWJEcE9xUzNSd3VKbVVMazZCa1c3cHpxN3dyZlQ1aW41TTYzTU9aTWZJUkNoTGd4Q3pvUVlVcWQ5N1dwRkZUVGQ0TU1CaGQzWGU2c1dhSlFGZjR2dGxYNTZlX1M4dzlJUWNtY2k1M25ib2kxc25BS1NTaXFQejJPbUxXNnhqcVRoeEdMbXFsbkZyMUJmMTFMcXVQdlRLMFZvNHpHbnBvYWt5NUt5WWc?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 01:54 PM IST",
-      "brief": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack. Covered by The Independent and Deadline.",
-      "image": "images/emma-watson-graduates-from-oxford-with-creative-writing-mast.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "the-traitors-season-5-teaser-revealed-as-the-bbc-promises-3-",
@@ -1712,7 +1516,7 @@
     },
     {
       "id": "it-s-over-ruth-jones-explains-why-gavin-stacey-will-never-re",
-      "headline": "‘It’s over’ – Ruth Jones explains why Gavin & Stacey will never return - Belfast Telegraph",
+      "headline": "‘It’s over’ – Ruth Jones explains why Gavin & Stacey will never return - Daily Echo",
       "summary": "",
       "date": "2026-12-27",
       "region": "UK",
@@ -1728,9 +1532,9 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaY25QQXhjMEJRa3pTSk9pc0cwd2prWEQ2Qjl5djlHQnpOcmlzbGU3THBtOFFmN3ZTeWxhdWM3YWdObG5TWkhQV1R4OXdEWU44cDVYWVBKWmZUZkE?oc=5"
         },
         {
-          "outlet": "Belfast Telegraph",
+          "outlet": "Daily Echo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1RRekE2MWg1a1ZUejdiNXFJSnpleEdHM2hHQXItNG1FUVlnMGhUUE1WMlR5MWVmTWhlU1BoNGpIMVhGcXNtNE5QSVFzYXMwVC04TndNT016bWt3a1hfR21CRUtVVmsxVmtyRDdtMDJSZ0lkMXJEbG1YbVhaOExaYTZfOXRHYm1lbURQaExaTVptSzU4dWlOcTl6RHRMTm5VcHItWDhESGNKbkdmcGRMLVJwSDNVYnJsRk9lUi1MbVlzV19pbWZfMmJsX1pUVnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczhEa0hlUnhkVm1JTjJhTEZWNnduME1HdVVNUkU3eS0yaFp2dlgtRnlCX19TeWlsQW8tUjlJODNJY2FIWGVFSGpScjJ2eV9VeXNWYUZtX3MtY3h5YkRBQmRJcFhrTVQzeVkzdkxvNkQtbS16em15MmRzczBnaXhaTEwtTk8wVkRVLWVGcV9vSkxYZWI4clE4VGhiVWZHU2JvX182UFYzUWw4ZVdOTzBWQzhIMF94S1E?oc=5"
         },
         {
           "outlet": "BBC Entertainment & Arts",
@@ -1742,7 +1546,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 09:15 PM IST",
-      "brief": "‘It’s over’. Covered by 3 outlets, including BBC and Belfast Telegraph.",
+      "brief": "‘It’s over’. Covered by 3 outlets, including BBC and Daily Echo.",
       "image": "images/it-s-over-ruth-jones-explains-why-gavin-stacey-will-never-re.jpg",
       "image_kind": "photo",
       "image_credit": ""
