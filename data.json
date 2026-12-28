@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-28 04:54 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 05:24 UTC",
+  "feeds_ok": 22,
+  "feeds_failed": [
+    "Google News — US Entertainment"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 08:12 AM IST",
-      "newest_age_hours": 2.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Entertainment",
@@ -18,7 +20,7 @@
       "items": 70,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:56 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -26,17 +28,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "28 Dec 2026, 10:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK celebrity",
       "ok": true,
-      "items": 46,
+      "items": 47,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:49 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -63,7 +65,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:25 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:25 AM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 123.2,
+      "newest_age_hours": 123.7,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:40 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 2,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:40 AM IST",
-      "newest_age_hours": 248.7,
+      "newest_age_hours": 249.2,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:35 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -117,16 +119,16 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 05:54 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
       "ok": true,
-      "items": 53,
+      "items": 55,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 06:55 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_ist": "28 Dec 2026, 08:23 AM IST",
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 06:43 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -144,7 +146,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:01 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -152,8 +154,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:17 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 10:40 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -161,8 +163,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:18 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_ist": "28 Dec 2026, 10:54 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -171,7 +173,7 @@
       "items": 80,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:58 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -180,93 +182,56 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:48 AM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 29,
+      "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "28 Dec 2026, 10:47 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 66,
+      "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:09 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "28 Dec 2026, 10:13 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Sport",
       "ok": true,
-      "items": 40,
+      "items": 38,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:26 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 10:24 AM IST",
-  "story_count": 39,
-  "us_count": 22,
-  "uk_count": 13,
+  "generated_at_ist": "28 Dec 2026, 10:54 AM IST",
+  "story_count": 38,
+  "us_count": 20,
+  "uk_count": 14,
   "us_uk_count": 4,
   "category_counts": {
-    "sport": 14,
+    "sport": 16,
     "music": 4,
-    "celebrity": 11,
+    "celebrity": 5,
     "film": 4,
-    "tv": 6
+    "tv": 9
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "nfl-week-16-inactives-players-ruled-out-for-sunday-s-nine-ga",
-      "headline": "NFL Week 16 inactives: Players ruled out for Sunday's nine games - NFL.com",
+      "id": "pirates-ace-paul-skenes-livvy-dunne-announce-engagement-with",
+      "headline": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post - ESPN",
       "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzQwQ1FSVDFhVXBNR2xnaVlMZVV2WGZfeV9lcHF1b3NxYjNXcUF6VHdlQVpNM1NhTFo5QWw4YUlHdnAxVnJDZDRqczk3OHpTNTZ1cEdqX25qT1UyX3lyOFZkQi14OFlieHFsUjZiS0VCRFhTUnFSQjZwSlNISlFYaUNZa096Y1FwVzZvdg?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMTdsamtCc3B6WVpvbEF6U3BYMXppUkd6ZmtydzJPN3IxUHAzaThMaXh3ZXBEZmVhd0Q3SEZIX1BkdF9oSDktNk5Yd19DMXR2em5xbmJ2UTd6V01EajhUOVByRS1ENWNUWElJdjdBSlpLM1hBZjBCbXBJNTlsSDhLZXFOM1NoSDFtTi1Z?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 10:14 AM IST",
-      "brief": "NFL Week 16 inactives: Players ruled out for Sunday's nine games. Covered by NFL.com and ESPN.",
-      "image": "images/nfl-week-16-inactives-players-ruled-out-for-sunday-s-nine-ga.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "pirates-ace-paul-skenes-and-gymnast-turned-actress-influence",
-      "headline": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement - AP News",
-      "summary": "",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "region": "US",
       "category": "sport",
       "topics": [
@@ -285,24 +250,24 @@
           "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement"
         },
         {
-          "outlet": "AP News",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFxcU5VY0pJbzZfNVBRamtNX01CZ0ZxdVYteGdnalJoSHljU1c4VFJuQUIxWFdoMnU3aVd0am5tbUZ2dk1nalNmbmxsdHVWYlVHQXBzbElJdzFxeDFZT3FTTHpnMmg2WWtpSTNXVUFYc1RnLWYtbWVwVjBtM3l1YmZNbHpEeFNZN01F?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHg1SlV3azZ0TGRvc3R1N2xGQi15eGlsc1FhTFpYOER4ZlZyM2kxQXFBSmNsUHpuQmZDMDhZc051YnZUUHhGaEFPbVJ0akxDNk9xMzZONU9iTHNpbmx5dE5YLTV0dDd1LWVYSWxPRlF3alhGOFl0cE9jNV9ZeUFZU0tKSXNQUQ?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 08:59 AM IST",
-      "brief": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement. Covered by 3 outlets, including People.com and ESPN.",
-      "image": "images/pirates-ace-paul-skenes-and-gymnast-turned-actress-influence.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 10:47 AM IST",
+      "brief": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post. Covered by People.com and ESPN.",
+      "image": "images/pirates-ace-paul-skenes-livvy-dunne-announce-engagement-with.jpg",
       "image_kind": "placeholder"
     },
     {
       "id": "steelers-to-start-qb-allar-in-week-17-after-howard-throws-4-",
       "headline": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
       "summary": "",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "region": "US",
       "category": "sport",
       "topics": [
@@ -324,10 +289,78 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:59 AM IST",
+      "published_at_ist": "28 Dec 2026, 10:47 AM IST",
       "brief": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut. Covered by NFL.com and ESPN.",
       "image": "images/steelers-to-start-qb-allar-in-week-17-after-howard-throws-4-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "49ers-frustrated-by-sloppy-play-missed-opportunities-as-woes",
+      "headline": "49ers frustrated by sloppy play, missed opportunities as woes vs. Chiefs continue",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFdzOGUxVTFoUXBqb3J0TkVXMHU3OFJVX0JHbmZUU2szcThEeXpZaGg5YnVVaG4xS3M0OUFwYUwxMHoyU21yeWdzX0VQS19pa3lKMG5KeFVZSDZsWjExbHk1TG1ZQncybGY1alZvQmFBNUNpVzBnb2pOT2VWQlR1cUFJd2NtMFZ0aW5JeUN6UVh0OV9VRnh3QmQtVWVDWjA?oc=5"
+        },
+        {
+          "outlet": "San Francisco 49ers",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15QnVOa1BqQ0FfU1BvYWFtRUlhM3B2UGhydHBBSWJ3Q3hubDMzRWNNQTU0cnJfWExOdEctZENWeEFTNklwcHhXVGthOURUME95V0t0YW50b0llSldVbmxaenk2c3EwVnM3R2F6aUNNa1h4Q2xpeVVF?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 10:47 AM IST",
+      "brief": "49ers frustrated by sloppy play, missed opportunities as woes vs. Chiefs continue. Covered by ESPN and San Francisco 49ers.",
+      "image": "images/49ers-frustrated-by-sloppy-play-missed-opportunities-as-woes.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "week-16-nfl-playoff-scenarios-broncos-clinch-bills-49ers-can",
+      "headline": "Week 16 NFL playoff scenarios: Broncos clinch; Bills, 49ers can't yet secure No. 1 seeds - Yahoo Sports",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYkU4MFl2bUZvU1RkNzJlcTdIb3hPdEFtclZObVgyTVpoVUdWM2hhTjM4REVneTktemF0aWRVZnU3OF9KaWItQzdIalYxTW9naklxYkNTaE5VRDNSSkFFYWFEcXBnX1JJNWVsZnc4d2NwS1lqbC1PN2V5d2ZHMU9HakRIR3QydmtPVlBEVVIxYkN1NG53VTRTTVR1MlVCeUUzMUFreXplaldSNVloeWNsYmF3MlFfUFQ1emZJMWVGdFVWRktJY2lzbFNnT2pKSWJsbDBRNXo0UG5LdWdiNlNjdXlMRQ?oc=5"
+        },
+        {
+          "outlet": "NBC Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVpOVU0wOVZFa05mODZJT2Y2U1g0R3lXQmp4YXNSaE9vYkxNZ3VNWVJibTcwYnhDdXUzeGpjemRUMjVoVTBLT1o2Qko0VnBOMGRVZ0t0V0txX3FyZzU5QnRqalRUcUFUQTg1VXZhU1BwWEpRQmVmbDAzeW05MUI5eTNSX0JFakhWWm82ZTlaU3pwR2FkOVJTc2U5elVaQUl5OExLbg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 10:13 AM IST",
+      "brief": "Week 16 NFL playoff scenarios: Broncos clinch; Bills, 49ers can't yet secure No. 1 seeds. Covered by Yahoo Sports and NBC Sports.",
+      "image": "images/week-16-nfl-playoff-scenarios-broncos-clinch-bills-49ers-can.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "portland-trail-blazers-vs-cleveland-cavaliers-mar-4-2027-gam",
@@ -341,6 +374,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdFhSazlQZ2FqR0M4d1lBdFhTdGlyc2Z2Sm5XRzI3OGFiTDJmS21md3NiMXFpNXJDWlZ3a0QwS1Zoa0dPSE9RbEo4Qm5hWFJlRkZLeXh2UVY3YmdJSHpDVU1Qd2ZaYzJMSDI2bjBnbnBWWEkxWTIxdEZnWDB1enNmUTBTQ1NqTUE?oc=5"
+        },
         {
           "outlet": "NBA.com",
           "type": "news",
@@ -364,12 +402,17 @@
         {
           "outlet": "NBA.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPbURtd3Q3VkQ0dWRhQnliVmd0b2NzWmFFdkVjaUxLcEVUTC1TM2VWX0xQOV8yTDgtYmpPenloODR4VHFlZXhUSUhkak9pTklMODZoTjBmZEl4VktZQnl6bTZYOGprUElDaHdPY1llRUdyVENRVHlnU3l0WEw4bFJtaDBaSnZjdmZBVzNlNXl2a1UtVkZjR01VRHR0RWR1U1VZSEJfS2prUUk3VVlHbzRjZmJ0VGVoMTlUWHJCZnRZQXZVanVLT0p1SmxQNGhjRDMxSGEwajNDRWs4bWQ1X1UyLUU5amN0ZE5hUjRfbVBTQ2tvSkh3cW1PQ3pfQWpEWDkwTmNYYXJmOG94eFZnU2cyZ3FJVFNDdVlYbS1tR2o1WVBGUERZemF0b0c2QUJYd1RrWUE5dFdXOUJpcmFtb0g2LXVtc2x2ckIyYUw5RE5JRHExaUxIa05ReEdrc2hrR3RieUdNLS0wSlhoQlJmeG9DRzgtNW9nM01sY2s5ZFIzUjVVOVBld1h3MEhYX2k1UEpWWnhLVFR3ZjhGRU8zRmNKM1RHQ1dOVmp0NXpYMTN4SVlJYVlDRHJiMnNEY3hvdk56Y2N3T0lUSkIwcW5kU3pFNTVPdVl6YVN5QTNxV1Rzd2pwcGsya21QNmZCQldCQ093ZmhoekctM01pWGNmS3k2dGVjdVpQLU9lNGdVTVZ5OWw0RmpHQ0VqU19aQW01UVBtbjVPcVhxaU1rMzBlY0E4ckJNejlNaXYyeDVKU1pReEkzbU51VVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ndFNwWjF5Tkh4ODZNdUVZYk9vcHE4ajZiNm5mVG5wQzJ6eTVFMmpCX1lwdmg0SzhNaEw1d0ZVOHJXSmlVT2R4dUtTNngteW1JNG1pWGF5d1dldzJQQlNn?oc=5"
         },
         {
           "outlet": "NBA.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQaUhuVWgtRGt4T1h2bEpBcHhXazRkWGxjYnRra0NUYUJTM0hqZ1NIVjJlVW1IUEUxcHN2RTNtMWlVZmJmMUs0dlJWbG9adWc1LW51MXNZSzFVeWdXWUtWdjRUa3YxU1U3VVlkTk9GSE11UjU1bzZxbm9lcXJ3dkJGQzhkMVZrRWdMN3ZudEJ3Ym41bENMdmFSUHROVWdxRmNOZVRsSk5nUHUwVzktb3JYLUtobXBFdFhiWmh0NXNhVWx2ZzRfU2l6Tmh2S2NSTWxDcFdPbk8yYmtZZncxWTYxMEdJNlBZRENONzFIbTVKSW9kaU1rVlpVbGFXY0FleE1Fakl4aWp3VlpwdjN1azhYVkV6LUREaDI2SW1rT0k5S2piZVlWMFBiQjNjb0UzSllEb1RoeXNkYWxVZmt2Q3F6aXhvSnFpXzZfeWdwVzdFZkdMN0J1ZWpHbUd0a1RVRHYzUTdfcjFpRHF0N2dYTGZWNXhocktOWnJwRGMybXp2UlpHcTJEaXFaTHhDa1dsaDd4UjBUN3JyUmN4QXdPUzlta2VhOVpOcFB0THhLdWtDeVhzblAweExuTXg2eVJrbzZCRjk1UHR6dElSeS1QRTUzMFVndFNtb0lpSlp4blFLRUZpYmo2d0REY2hJdHNJNVZjaHNaZVF6YzhmZGlCNGtaQ0ptMWRkMlk2Ql9mNldVcjRLbHBvN243TXB2SXB1Y3BLRVJIUGFtUUJkZF9RMUNsMTVTbWpLbkYtaG5waE5vSW12SlBvY3RV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QejJuejg0a1hRLUpYajkxUG9xZk5keWVUbERPLVE5X2tPVTZjQjBJc0tzOThiSVVzWUFRNmJQRXpJcTJ5dEpiQ0d0cmVhSDAxMllVajZVQk1vZlNaRFc1UUpFYzVaVk0wTWFN?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPbURtd3Q3VkQ0dWRhQnliVmd0b2NzWmFFdkVjaUxLcEVUTC1TM2VWX0xQOV8yTDgtYmpPenloODR4VHFlZXhUSUhkak9pTklMODZoTjBmZEl4VktZQnl6bTZYOGprUElDaHdPY1llRUdyVENRVHlnU3l0WEw4bFJtaDBaSnZjdmZBVzNlNXl2a1UtVkZjR01VRHR0RWR1U1VZSEJfS2prUUk3VVlHbzRjZmJ0VGVoMTlUWHJCZnRZQXZVanVLT0p1SmxQNGhjRDMxSGEwajNDRWs4bWQ1X1UyLUU5amN0ZE5hUjRfbVBTQ2tvSkh3cW1PQ3pfQWpEWDkwTmNYYXJmOG94eFZnU2cyZ3FJVFNDdVlYbS1tR2o1WVBGUERZemF0b0c2QUJYd1RrWUE5dFdXOUJpcmFtb0g2LXVtc2x2ckIyYUw5RE5JRHExaUxIa05ReEdrc2hrR3RieUdNLS0wSlhoQlJmeG9DRzgtNW9nM01sY2s5ZFIzUjVVOVBld1h3MEhYX2k1UEpWWnhLVFR3ZjhGRU8zRmNKM1RHQ1dOVmp0NXpYMTN4SVlJYVlDRHJiMnNEY3hvdk56Y2N3T0lUSkIwcW5kU3pFNTVPdVl6YVN5QTNxV1Rzd2pwcGsya21QNmZCQldCQ093ZmhoekctM01pWGNmS3k2dGVjdVpQLU9lNGdVTVZ5OWw0RmpHQ0VqU19aQW01UVBtbjVPcVhxaU1rMzBlY0E4ckJNejlNaXYyeDVKU1pReEkzbU51VVE?oc=5"
         },
         {
           "outlet": "ESPN",
@@ -380,10 +423,63 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:55 AM IST",
+      "published_at_ist": "28 Dec 2026, 09:45 AM IST",
       "brief": "Portland Trail Blazers vs Cleveland Cavaliers Mar 4, 2027 Game Summary. Covered by NBA.com and ESPN.",
       "image": "images/portland-trail-blazers-vs-cleveland-cavaliers-mar-4-2027-gam.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "we-will-stay-up-how-many-teams-in-bottom-three-at-christmas-",
+      "headline": "'We will stay up' - How many teams in bottom three at Christmas do this? - Premier League",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYXVmWHBzaDlsX3ZYQnpubzIxbGxTQ3p2S3E3VjZHM3VkTm5VR3dXYVVXdVZoaGdlSkFDeDFrZUc3aG5VTkRhb2E0SGRjanAtc2Q3RWtzYVo0WHVoanhMRjRNOVNpUTNqZnhqWnFVUVhDNS0yVk9HNm9Wc2NSWDN3dTJ1QWQxTzVwYVE?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0JxMDlMVWpocjA5eDdsNTJQLS03a3JmZml0c0N0RkpzOHNibnJLY1pOVDA3N2QwTFluRm4wSkN3eXBTMUVqakU2UQ?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSm9YQW51ZlY5cmJUYXJ4RVBSNFpqZkFvMFYyZ1hDSW44QXE1UVE2d3NFdEZmeFVUbEUtZXRybUJ4ODl3U1Z3WHV1ZDdZdTVabUlsUk41cmppNWM?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2NZdFJYbnQ2dnBKZnZpRlVRMHBpdUZobUh5SnBhRV9xSDk3SmhmajAzbWFUbVRLbjk0VFNGM3hCbVN6NDlBX0h3Z0NfSFNjSFhQdGlxSThEcHYySVc1MUdQTnJsc292OWxNSFBKdi1BalhQWTZSdHRfQzFJYks0bG4yU0ZYWWtYdkNmUmNtREJpRldCOEJVbXdVUk80ZGlEcm41OFFaeDBpVHhLaUpnV2EwUDNfRUh0ODY3ZjN3?oc=5"
+        },
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUlCMXZYLWdJS3pBQ3p6Vi1YOW5JZWJOWTgzWDl2U1FDRVd6Wlc1cWxIMDZxTkZuYXRZbnQ1c1NnMVFzU1d3OFlZYjJURW5kLTdLZ3FwZmdNbmVzMnZ0bmoyS2k1Z2lXS3hlZXp4djBOQWE5dE95VG1XNHllT1BwcnBmaGpjUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 09:40 AM IST",
+      "brief": "'We will stay up' - How many teams in bottom three at Christmas do this? Covered by Premier League and BBC Sport.",
+      "image": "images/we-will-stay-up-how-many-teams-in-bottom-three-at-christmas-.jpg",
+      "image_kind": "photo",
+      "image_credit": "BBC Sport"
     },
     {
       "id": "bing-crosby-hits-no-1-on-billboard-album-chart-for-first-tim",
@@ -397,11 +493,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnFoV1l2d2g5aXdTRnlZb0tIZC1heUJyZnBjb29zSlFqY2s2SFE1T0l4aVZKNHFpOVdVbUx2dEdXS3gzMGhOZ2lDT2FhNVUxb0pxelZ1eVFZV29uMWJRTjBiNm1GdVIwOGswRnVVY0NSMXM3dk1JWDBuRFlGUFpuam1hU29PS0tpMEZOUVhmZFM4Tjk0LXE0SWxYN3ZGNUhpN05vRlpoakhqS2lFZ0R4QXl1dFhJOWc?oc=5"
-        },
         {
           "outlet": "Variety",
           "type": "news",
@@ -427,10 +518,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 08:49 AM IST",
-      "brief": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’. Covered by 4 outlets, including Rolling Stone and Variety.",
-      "image_credit": "Variety",
+      "brief": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’. Covered by 4 outlets, including Variety and Hollywood Reporter.",
       "image": "images/bing-crosby-hits-no-1-on-billboard-album-chart-for-first-tim.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Variety"
     },
     {
       "id": "ariana-grande-shares-sweet-christmastime-photos-with-boyfrie",
@@ -461,7 +552,8 @@
       "published_at_ist": "28 Dec 2026, 08:40 AM IST",
       "brief": "Ariana Grande Shares Sweet Christmastime Photos with Boyfriend Ricky Alvarez. Covered by People.com and Billboard.",
       "image": "images/ariana-grande-shares-sweet-christmastime-photos-with-boyfrie.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "mikel-arteta-issues-myles-lewis-skelly-update-after-arsenal-",
@@ -491,6 +583,11 @@
           "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
         },
         {
+          "outlet": "The Guardian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmhpM0VXeXJVbWcwYUp5OHFsY29ka0VWRnlYOWotd3RnU3dlVElDbml5VXk0TG1kcE9kVVZnTHFhOWVRTUNKdnlfUzdYWWR5bXlYenVuYzdJREZ2Q1hiMnZYUlZqY3BoQ2ZCX1lVX3VkSTJoZlhocUd2SnFDWGdqYmREc1VnVl8tNjE2TkJTU2tpM19nVXFPTzVRNjYyY2RTa1dtaUxtekg2QmVmMDlaZHNB?oc=5"
+        },
+        {
           "outlet": "Arsenal.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXpMclFoZm8zUV9SS2w2bUFHRFhRWm80NUYydHprMFk2YUZ4UUhQVXlrdlJsNUZSSFY0bUpLVk4ycjNqdGNPclhrUFlHWF81N2lYd2YyODdPUHlCekNqWGFmT3JrWktvQzhtbDItSUl2b25NbkVaeTZuMmt1cVlOQUFlOGpSdw?oc=5"
@@ -501,14 +598,45 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdm9BYmxlYzJneGlybDBEczI2d1VSREo3c0F1NVUwRmJ3ZzhPNFVPZXZKZE1tVlZLZ2dZTGo5MFllbm9Yc1hJbGtkZGtSUi1paF9tV1VrSWNsa1FHWU90dE1taVZRbmNEWXRhTWdCZjlkMU8xUWlZQ3FuVVZHYmdHVTlPSVlvUjhpcHJTUFYwYWNOTVVYSGt0ODdBaGFKV0lWcF9meUtFLUNxWFVUdmhULS1IY1RCbWlt?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 08:26 AM IST",
-      "brief": "Mikel Arteta issues Myles Lewis-Skelly update after Arsenal draw vs Crystal Palace. Covered by 4 outlets, including BBC Sport and Sky Sports.",
+      "brief": "Mikel Arteta issues Myles Lewis-Skelly update after Arsenal draw vs Crystal Palace. Covered by 5 outlets, including BBC Sport and Sky Sports.",
       "image": "images/mikel-arteta-issues-myles-lewis-skelly-update-after-arsenal-.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "obsession-director-curry-barker-s-new-horror-film-anything-b",
+      "headline": "'Obsession' director Curry Barker's new horror film 'Anything But Ghosts' gets official trailer - Hometown News Now",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": true,
+      "sources": [
+        {
+          "outlet": "LRMonline",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91dGRvb1VieFJHdk9uZHNHb0RHZlN5TkxDTWpNdWVfeXRUdi1idmFhYzduOWJLYWRFTVNhWEM0Zk9nS19WazVTUUFWbXZjTjFJOTdmZ3IzQ1UzMmkwR0duZE5BaEVOd9IBa0FVX3lxTE1VUDVmbFg5Zkc2bGV4QXg2dkxsSzBTOGJBaVlPNTZwQlgyYzdRbUdzcVdsMXh2aHZfcW9uRWJwTGxWLUtoUy1YdnVoVHE3ZUlHT2IxMGxVMXU3a3ZCWTVtOS1kNHdJYXg0TkQ4?oc=5"
+        },
+        {
+          "outlet": "Hometown News Now",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFItLWhjRVprQnBQbnp4QXZfTkdiN2lqNEpBU1UzT0hNd2tRN3VIY1NPWGM2SkoxbXNVUWtKVlRvWmZCeWI0aHFBYjVjbU54TGJ0N1c2RTlXbExQNElzb2otdUpIWTNrRWlRQnlOZjhjTjBGSllmVUpUbl9HdGZrVWdkZ3B1Zw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 08:23 AM IST",
+      "brief": "'Obsession' director Curry Barker's new horror film 'Anything But Ghosts' gets official trailer. Covered by LRMonline and Hometown News Now.",
+      "image": "images/obsession-director-curry-barker-s-new-horror-film-anything-b.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "hollywood-inches-towards-acceptance-of-ai-the-straits-times",
@@ -531,13 +659,18 @@
           "outlet": "ABS-CBN",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNV9SMUc2OHJDcHFuOFUzWmZEcG94eUFmNDRjcVg5U1llQWt6ZVRQV3FXYzJMSlBldTNuR05PVXNORXB2OEowR2RPQ0FpV0MxT0Y2RGdPa1NNRzBmemgtVDJHYjYtTUNNY3NKTHpCMC0tc0dIVmtXcWZ1cnBsS3Z6M3ozWVp2TUpUcERvTWtLX2g1NXplVzZYWEIzYTE1Q3dPQXVlc0t4bUVxbXNwWC13MW5VVHluMlR6TXc?oc=5"
+        },
+        {
+          "outlet": "Vanguard News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjZfZmFCSzF0ZkhFV0UxaVJLNjlCWVE2anJUTmZsdUdlenJ2QUMtaHRQY3p0YnVlVUREYU82UG1LWmhvcUVLeXNRa01SRE1BQnRiSHRmcnBzYnFad2Z4cWwzSnc1T1JUMDNFY1VwcU1JSEpvOURPb25qTnJPQjFZUkhaZXHSAYoBQVVfeXFMTVdLaWVOUTE2LTFoaFR6RlFvYURYeTFaVXgtNlREbkJkQ0o5LU1jaDNlLTJPZGJwUTNDUDFSVTIwLU44UkVCRy15S1BrNlp2U3VxME5vVEdOQkJHb1l4d0prQklod2VkNklkUkhOaGMwSEk0X1d6S0tBVU9yRzhwcmdPSGFhbXFST09B?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 08:15 AM IST",
-      "brief": "Hollywood inches towards acceptance of AI. Covered by The Straits Times and ABS-CBN.",
+      "brief": "Hollywood inches towards acceptance of AI. Covered by 3 outlets, including The Straits Times and ABS-CBN.",
       "image": "images/hollywood-inches-towards-acceptance-of-ai-the-straits-times.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -603,7 +736,8 @@
       "published_at_ist": "28 Dec 2026, 06:14 AM IST",
       "brief": "World Darts Championship: Luke Littler reaches fourth round after Beau Greaves' historic win and Martin Schindler's nine-darter. Covered by Sky Sports and AOL.co.uk.",
       "image": "images/world-darts-championship-luke-littler-reaches-fourth-round-a.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "at-least-21-killed-in-deadly-stampede-ahead-of-rapper-tiakol",
@@ -641,6 +775,37 @@
       "image": "images/at-least-21-killed-in-deadly-stampede-ahead-of-rapper-tiakol.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "miami-marlins-prospect-pedro-montero-dies-in-motorcycle-acci",
+      "headline": "Miami Marlins Prospect Pedro Montero Dies in Motorcycle Accident at 19 - People.com",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0w2QWQ5cVdfenRhZERKaHZSSGFkVWRydlFCTkplX3NlUDRKVWhlNnhPWng0LWpNZW1XZGRkZk8wMTlsYTVGdWFUdDVqOEJpZjNIczhkSGNPMndwSFdfRnl2am9qY3hLRnJCQWZqM2VudWtaUkhwVHowSm5lMjBicmJzTmJGellYM2hLTVZUZm1mb09nOFRiczJHYVlydw?oc=5"
+        },
+        {
+          "outlet": "MLB Trade Rumors",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObEJhaDN6ZS10QjNuVFBTRGJXWENvMGg1UWtwcUVvMzV6WEpTcEFTaS1vV3gxekJIbjBsSjR1eHFyVnNJSkM0ZV9QWmp1SWM5NEZKWU4yS1dEbmJQbnE3STZONDM3TE4tbmNaX1lOaTFXTEZ4U0hzM3BGMTEwTnZEWXM0Vzc1VEZfN0E5cmdyaw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 05:49 AM IST",
+      "brief": "Miami Marlins Prospect Pedro Montero Dies in Motorcycle Accident at 19. Covered by People.com and MLB Trade Rumors.",
+      "image": "images/miami-marlins-prospect-pedro-montero-dies-in-motorcycle-acci.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "beau-greaves-makes-history-as-first-woman-to-reach-pdc-world",
@@ -691,7 +856,8 @@
       "published_at_ist": "28 Dec 2026, 05:44 AM IST",
       "brief": "Beau Greaves makes history as first woman to reach PDC World Championship last 16. Covered by 4 outlets, including BBC Entertainment & Arts and BBC Sport.",
       "image": "images/beau-greaves-makes-history-as-first-woman-to-reach-pdc-world.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "injury-report-12-27-26-07-00-pm-nba-com",
@@ -755,11 +921,6 @@
         {
           "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSmhWY20zSWJEcGpVaDIxbTRTYmxLUDEwM3JXYWNYSlQ4WWg4ZlE5TG1OY1FwbWtMWExLNThqRGVKdFZ4bWhsaGRTQW80LW9EazU1V3Zwb3p5WWFqaDQySlNOTGkwanNWbGdPS1huMFFYSXRtTzdqSGZHbVlDajBPSW9FbmoydlpYU0RIZ2ZXY2d0M0VyUUZCX3lfWDY3MWJETVpuLQ?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
           "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
         },
         {
@@ -788,8 +949,8 @@
       "image_credit": ""
     },
     {
-      "id": "we-will-stay-up-how-many-teams-in-bottom-three-at-christmas-",
-      "headline": "'We will stay up' - How many teams in bottom three at Christmas do this? - Premier League",
+      "id": "alonso-issues-joao-pedro-injury-update-as-chelsea-star-force",
+      "headline": "Alonso issues Joao Pedro injury update as Chelsea star forced off vs Coventry - London Evening Standard",
       "summary": "",
       "date": "2026-12-27",
       "region": "UK",
@@ -800,166 +961,67 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0JxMDlMVWpocjA5eDdsNTJQLS03a3JmZml0c0N0RkpzOHNibnJLY1pOVDA3N2QwTFluRm4wSkN3eXBTMUVqakU2UQ?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSm9YQW51ZlY5cmJUYXJ4RVBSNFpqZkFvMFYyZ1hDSW44QXE1UVE2d3NFdEZmeFVUbEUtZXRybUJ4ODl3U1Z3WHV1ZDdZdTVabUlsUk41cmppNWM?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2NZdFJYbnQ2dnBKZnZpRlVRMHBpdUZobUh5SnBhRV9xSDk3SmhmajAzbWFUbVRLbjk0VFNGM3hCbVN6NDlBX0h3Z0NfSFNjSFhQdGlxSThEcHYySVc1MUdQTnJsc292OWxNSFBKdi1BalhQWTZSdHRfQzFJYks0bG4yU0ZYWWtYdkNmUmNtREJpRldCOEJVbXdVUk80ZGlEcm41OFFaeDBpVHhLaUpnV2EwUDNfRUh0ODY3ZjN3?oc=5"
-        },
-        {
           "outlet": "BBC Sport",
           "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHE2MUttZmg1TkdOMElGMmVXM1dqdC01ZFZSRDExaXJnazRHa1dLMU1pemVabmN3cjBpc3lvX2hKRmpKb3BIeG5rOGQ5VXJhQWNNNkxYejE1Q0dWWVZyUHRTTEVOcTlmSWRvTnJPd0VwclhUajdiRl81UDk5MTIweDlUZ2p6LXpmOUdpT2xkZFZoWVprVDlQUFB5cU05MzFYR3dwYjJyWTc?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 05:26 AM IST",
-      "brief": "'We will stay up' - How many teams in bottom three at Christmas do this? Covered by Premier League and BBC Sport.",
-      "image": "images/we-will-stay-up-how-many-teams-in-bottom-three-at-christmas-.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
+      "published_at_ist": "28 Dec 2026, 05:23 AM IST",
+      "brief": "Alonso issues Joao Pedro injury update as Chelsea star forced off vs Coventry. Covered by BBC Sport and London Evening Standard.",
+      "image": "images/alonso-issues-joao-pedro-injury-update-as-chelsea-star-force.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "from-hollywood-to-writing-harry-potter-star-emma-watson-begi",
-      "headline": "From Hollywood to writing – ‘Harry Potter’ star Emma Watson begins a new career chapter - Українські Національні Новини (УНН)",
+      "id": "emma-watson-earns-master-s-degree-from-oxford-as-harry-potte",
+      "headline": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
-      "category": "film",
+      "category": "tv",
       "topics": [
-        "film"
+        "tv"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Variety",
+          "outlet": "TheWrap",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlFpY0x3Y0NZaWs2ZkFwbVhKbnFPUmJhbVNqOVdSRC1jdW1fRHhkbXFXbmR0dGlCZjlvM2JGNmc4SVNJU0o0MWQ3czYtWmp4Wk55dFJrS215ci1kdWFtalgwUGNqb080MnFaTU95OVdGMFBTbS1leWxDbTMwN0IyRUdmeUFuWlNXRzJ1NnNtbWZOX0Vsbkl5Q3UzU0lzTlFkXzJMRWRR?oc=5"
-        },
-        {
-          "outlet": "Українські Національні Новини (УНН)",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE1KVzdnS3FCbVVfOXExeWRYaFpjd0FHMjZXLTlWY3ZtMU1oUkxJMWdId2NjaWljUXNyR3B4Y2NSS3g4M2pTVEd6N0FiTURyMW52ay1CNHRZTWhYWVBrLXdiaFpsY2VJX1pGWVoxRF9YV3FNci0zR05EYWFmNlZqXzh6alVOZ3NzWDJCb1dwS0cyS3hicnBISjNrNGdoWEZoSzd5ZXlRWWxZZ9IBqAFBVV95cUxNQmROUjd0aWRTeDRydzFkeDFodnl4NDFjTXQxQTZRb0x6RDlRNU5TUS1qbFU1bkI5LXpxN0tEMWZkN2g3dUwtU0ZqWUo3ZUhWeUNnbEsyRmRjQWV0bXJCckZVbmI0TElsZ1hwbm1laUh2a2NUWlNyODV4M1lFX05ESTMtTElCQ0JONVc1bVlGdUFjQ0NfLTRUWFNGeXg5NWlsUk5QTjBORGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTlIUVRZQW5JSTJhWjNVVHNtM0RWTF9TSjhuaXkyOE1hd01maVpRaHFUR2RlSHd6YWlsZ3FlTTd2RGltdGQtaEpSUUd6dmgzcTQyemFjNVdZUXNHcFBKWXJYV3hRb0R0SWZrNnVWVEVXdExNZ0tOMnlUWDV0VTNFdGlHWXFZNTBMbENHdE1KR1l6X05aVEh4YjVObmFJNGZsTmc?oc=5"
         },
         {
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/"
-        },
-        {
-          "outlet": "TheWrap",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTlIUVRZQW5JSTJhWjNVVHNtM0RWTF9TSjhuaXkyOE1hd01maVpRaHFUR2RlSHd6YWlsZ3FlTTd2RGltdGQtaEpSUUd6dmgzcTQyemFjNVdZUXNHcFBKWXJYV3hRb0R0SWZrNnVWVEVXdExNZ0tOMnlUWDV0VTNFdGlHWXFZNTBMbENHdE1KR1l6X05aVEh4YjVObmFJNGZsTmc?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 05:21 AM IST",
-      "brief": "From Hollywood to writing. Covered by 3 outlets, including Variety and Українські Національні Новини (УНН).",
-      "image": "images/from-hollywood-to-writing-harry-potter-star-emma-watson-begi.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
-    },
-    {
-      "id": "arteta-we-need-to-lift-our-levels-arsenal-com",
-      "headline": "Arteta: \"We need to lift our levels\" - Arsenal.com",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Arsenal.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclhtVnU5cFJiWXNwaG1wQ3l6TVNOaWtpTkpEWi1sSHNPSVNhaTBXQWhnTE5VczdHZmhkdXo5TkQxUXlmczJWMGVNbU1NenFLVEt3N0E3Z3Y5RTAyRHlLQ2lQbnlqd3c5YS16R0JQU1hlY21xWDc0U2pyYUJ6aUdnbg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 04:37 AM IST",
-      "brief": "Arteta: \"We need to lift our levels\". Covered by BBC Sport and Arsenal.com.",
-      "image": "images/arteta-we-need-to-lift-our-levels-arsenal-com.jpg",
+      "brief": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’. Covered by TheWrap and Variety.",
+      "image": "images/emma-watson-earns-master-s-degree-from-oxford-as-harry-potte.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "miley-cyrus-reunites-with-dad-billy-ray-cyrus-and-elizabeth-",
-      "headline": "Miley Cyrus Reunites With Dad Billy Ray Cyrus and Elizabeth Hurley in Rare Family Holiday Photos - InStyle",
+      "id": "where-to-watch-the-2026-kennedy-center-honors-ceremony-strea",
+      "headline": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
-      "category": "celebrity",
+      "category": "tv",
       "topics": [
-        "celebrity"
+        "tv"
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlZZbVdPUWprMGw3TnFCcVJxT0RxcEQ2VXpzbU5sZU1UZ3I1MWEtRF9xam1hZzhaYkljZmhvWjdtZ1F6ODJhVFF3cndiWUtUSVZNSzBhSVFERVV1QURBUEJkT3hTZ1dESjU1MWxWNlA3eGFNbEVBNF9QUEU0bzdva3dISEVRRGh3MV81aTFHZGxXeXBCZkxFSnVXMTFSdw?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY25XRWRfMEVzNmNSdU1yMUxtQjllV2l1bDd5SXp4MU1vck5jMWZPSGNhUV9jdFZ3RWdMWUlJV1h4Vmt4MkdjWVZRSVBLT05NeVhiRG5IdlgzX2xoTk9PQlV6VDcwaTdOUHhzUm1HUDdmS3FYQjZCNnJHMnFhNWVaS1RMTERhMkJuSGFZYmVfM1pySWh3VzY2QlhLd0FuSzJr?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3FhNklwNUZVcTNpdmNFcEF0U3lWTnZZWWRWSE1VRW9DN0xqd3dDcHhhUFFLWWZLYmxoT2dIc2lDTUxiNDN0LTBMTkZvVUtDZHBlZU5xRVRhbVVqdGtDX3ZPckcxWTBkRGdPSWNXOWFzc2VabXRNWmJmenRJYlBVTm5pNW02RWtURll6ZGtYNEdkeFN2OEk3X1VBUUlsNVAtRGNj?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDR0M01mbHVGcVNtdUFvTHRkWVFzLVJhcmRWRWFERnJpRmdLM0lRbFh5ckVkY2ZPTTM5Q2F1QUY5OUN2SUpuaG9jLVlyeU1XbVFtZEg0VE9GTloxQ1U5RFBFeXIwREFXSTRpU25fNjdheEQyS2VBSFlHRmZiZGtESkF5c2dObGFmUFdaOUdzUHR5Q05ZcjFHZVVuTm5JZHE0dUVRVQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 04:35 AM IST",
-      "brief": "Miley Cyrus Reunites With Dad Billy Ray Cyrus and Elizabeth Hurley in Rare Family Holiday Photos. Covered by InStyle and People.com.",
-      "image": "images/miley-cyrus-reunites-with-dad-billy-ray-cyrus-and-elizabeth-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "how-to-watch-the-2026-kennedy-center-honors-for-free-time-ho",
-      "headline": "How to watch the 2026 Kennedy Center Honors for free: Time, honorees, more - Page Six",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGZWUHF1Q2Jtd0VLZm5jVFJkZWp5bUdpVEtpTHA0YWlxV3JMQ0oyZ1ZNOUlXdUpMUDhMY3ZnTjRnVGxCNmt2V1dzaFg2bF85MTY0VmZDMXBRS0NBRlBnUUJjdG1BQTJDRmxGU2kyeHYtUzhCTjFDUHFkakFsODVvRFRWT1ZyZFBSajFvVWNfeDc5cERGc1BuZ05lU0Nya29EaGJyY3ZpUFVvcnAySktxa25XY0pZTXBV?oc=5"
-        },
         {
           "outlet": "Hollywood Reporter",
           "type": "news",
@@ -971,56 +1033,54 @@
           "url": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 04:30 AM IST",
-      "brief": "How to watch the 2026 Kennedy Center Honors for free: Time, honorees, more. Covered by 3 outlets, including Page Six and Hollywood Reporter.",
-      "image": "images/how-to-watch-the-2026-kennedy-center-honors-for-free-time-ho.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hollywood Reporter"
+      "brief": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free. Covered by Hollywood Reporter and Billboard.",
+      "image": "images/where-to-watch-the-2026-kennedy-center-honors-ceremony-strea.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "norbert-putnam-bassist-for-elvis-presley-and-producer-of-car",
-      "headline": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+      "id": "bbc-sparks-outrage-as-celebrity-mastermind-leaves-fans-with-",
+      "headline": "BBC sparks outrage as Celebrity Mastermind leaves fans with same complaint - AOL.co.uk",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity",
+      "region": "US+UK",
+      "category": "film",
       "topics": [
-        "celebrity"
+        "film"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "TMZ",
+          "outlet": "AOL.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaG1GYkFUYUZSbC1tclJYLW1HSFV0bzNLb0Y2Q0UzUmtHWEsweDZfbENCYUpobHhENVRadUJHZnRBTHVXMHpYanN1bkFoZ0dSaG1NVUJPT0Rxdk4zYmJMLQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUMyUkl3V2hvZDdVOUl6QUF6WEhHV1pabXY5eDJXN0VBbThVUnpRbjdhU0lYV2VwU0hRbWc0Rm04MkVocmlRaTgwSFR2MmQ1eDNRYTVoQlh5bVhsZUl4bXpCQkhjTkJNTWpzRlBaV1ZxYnJhanV6a2VSM2Y0YUhXZi0zNk5mOThUOVVV?oc=5"
         },
         {
-          "outlet": "Variety",
+          "outlet": "AOL.co.uk",
           "type": "news",
-          "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE92QlhwejljbER1X2VLOEtZRDJ0Y0hXTmhxYkQ3V3IyQ18ySUVVODZDdmNEUkJLN3JaZDZ5ZkYtN28tSUxkamJBOVZOY3ZTYjcxQzlCbnpoa04xSUJoU1pTalNpWFhKVUFXZkpLS2NpVVFvdm8zRE4wbUlxMmFPSUZpWkxFVTg1NGVZa0hB?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 04:27 AM IST",
-      "brief": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84. Covered by TMZ and Variety.",
-      "image": "images/norbert-putnam-bassist-for-elvis-presley-and-producer-of-car.jpg",
-      "image_kind": "photo",
-      "image_credit": "Variety"
+      "published_at_ist": "28 Dec 2026, 04:22 AM IST",
+      "brief": "BBC sparks outrage as Celebrity Mastermind leaves fans with same complaint. Covered by AOL.com and AOL.co.uk.",
+      "image": "images/bbc-sparks-outrage-as-celebrity-mastermind-leaves-fans-with-.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "travis-kelce-flips-the-middle-finger-at-49ers-nick-bosa-duri",
-      "headline": "Travis Kelce Flips the Middle Finger at 49ers’ Nick Bosa During Heated Chiefs Game Scuffle - People.com",
+      "id": "travis-kelce-flashes-middle-finger-at-nick-bosa-in-heated-ch",
+      "headline": "Travis Kelce flashes middle finger at Nick Bosa in heated Chiefs-49ers showdown - The Athletic - The New York Times",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
-      "category": "celebrity",
+      "category": "sport",
       "topics": [
-        "celebrity"
+        "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -1035,18 +1095,18 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDA3Z19Ca0tRU3I5X2xUUlZwVWQ1NVdydXRnRm5RXzFnVmxXdG9NSDdrSXVQbFV4MGlsLWpGWjFaTGU1V19GN1pVQmd1VnNjdUZ3Y2p6T3JvQTJ2VXhEZlJ1MEFHLXZuNDc1bVFXb1N3TUp2VGhPbzhaNmN3cVN6U3FDT21jZDlE?oc=5"
         },
         {
-          "outlet": "USA Today",
+          "outlet": "The New York Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmZoWE1udDYxbGZvU1p4d2h5SEpuVDVDZm44SjJUS2ZLUGttRFM0UWxqVGtBX0dkSVJlTWY5RXJsaTlyLXRlTGY2aEZ6WGozMlctZXRwOVBZWkJPbF9mNTdpWWFfSlFKZXlGazJiNEZublpOMGV1NUc2VFpmTXplOEtUN2tIRmFyX0JVQ0pSbTk1WlkyRlZoV01EdjM3TXFOYmlTdDhzcXVwbjlnRFQyT2U5SF9hZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFVUTEVaZXFWbEN1VmNoQTluSERLejFwcGlzVTZKOURvb3p6WTVyTEctYkxVeElSWFVCcUpuZGJ4VXRLNTNwUkhNTFlISDQ1RWVEN1l1NTBlcjluVHBYRW5yQzBpSVRqZ1RTMzV3TGFPaVUzc1RSWGxTWGhBbFF5VnY2QkZrNWxNcEFWRWIybldlSjBfMmZZ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 04:07 AM IST",
-      "brief": "Travis Kelce Flips the Middle Finger at 49ers’ Nick Bosa During Heated Chiefs Game Scuffle. Covered by People.com and USA Today.",
-      "image": "images/travis-kelce-flips-the-middle-finger-at-49ers-nick-bosa-duri.jpg",
-      "image_kind": "placeholder"
+      "brief": "Travis Kelce flashes middle finger at Nick Bosa in heated Chiefs-49ers showdown - The Athletic. Covered by People.com and The New York Times.",
+      "image": "images/travis-kelce-flashes-middle-finger-at-nick-bosa-in-heated-ch.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "josh-widdicombe-reportedly-wants-to-return-to-strictly-in-20",
@@ -1145,45 +1205,14 @@
       "image_credit": ""
     },
     {
-      "id": "kanye-west-drops-footage-of-wedding-ceremony-with-bianca-cen",
-      "headline": "Kanye West Drops Footage of 'Wedding' Ceremony With Bianca Censori - TMZ",
+      "id": "in-brief-3-body-problem-gets-season-2-official-trailer-and-m",
+      "headline": "In brief: '3 Body Problem' gets season 2 official trailer and more - Hometown News Now",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
-      "category": "celebrity",
+      "category": "tv",
       "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "TMZ",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONV9DTV8zUkFMREVFSnFmZzZ2M2RCSGRoUy0zTU5GUl9Ybnd4ZFJzVzMtVDljaTJ1LTJWeEt3YTM4WW8zVExLV3VSR1I5ajhRSzNPVFgxYlpxWHpuN2gzSV83enlXbXRhbjRlY25HODRmSmE1UEFPQXgwWEJaTEcxaFFOSnRldw?oc=5"
-        },
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 02:57 AM IST",
-      "brief": "Kanye West Drops Footage of 'Wedding' Ceremony With Bianca Censori. Covered by TMZ and Billboard.",
-      "image": "images/kanye-west-drops-footage-of-wedding-ceremony-with-bianca-cen.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "2-the-exorcist-martyrs-official-hindi-trailer-2-howl-link",
-      "headline": "दि एक्सॉर्सिस्ट: मार्टर्स | ऑफिशियल ट्रेलर 2 (The Exorcist: Martyrs | Official Hindi Trailer 2) - Howl.link",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
+        "tv"
       ],
       "is_trailer_launch": true,
       "sources": [
@@ -1195,7 +1224,17 @@
         {
           "outlet": "IMDb",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83SjJpcDJPYl82cXZTbTVqNXUxaTIyYWJkUlN3ams2TUROTUdpSnVCNlNPX3NZaERlaEdVSWhOVVB1RHY4blF4Qmp6TXZycjF1N2pFWFpIR0RCdw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxcWFpVDBCSGlsa3k4T19WOTRiNFFRV3F6LWpnQnRwRnRXUzRyWE41c25Bbmprcng1SEV2VnhobndBb2ZOTDNkV09ZeTM3eGRoZlJJUllWeWt3eXQ5YlNYVTZpM1ZPdFYwRGVCMENYN0ZxaXJ2V1ZTTGtMdw?oc=5"
+        },
+        {
+          "outlet": "www.kinoafisha.info",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94TmRZSHNtdFJ6eHdaR1c5d0hLSjJ6MTZpMFBVODYySEljS2ljX01GOWluTlc2MmFVZ1ZjQnN1c0NTMF9SMjF5ekZPR0JlMVVpTXdsVE1tSFFxeFZ3V0NYTHZNU1RUYkZCZ1BkaFBuUVB4a2s0bmhJckV3QklVUQ?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -1228,11 +1267,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yRnMwUTU5TmJEbG1kU2VNLWVOZ3hjYzhfVG1OMjRPdUgyTXpYMi0tWTUtNWdwSWJTWEQtbU5kT0NyUG83SEU5UWZwUDg0MVRPbVFaUE9xZlpwUkVjcGRwTHVwYmJiSFFNSWJVeTluMzlna0J6YW8zM1F3aUU?oc=5"
         },
         {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NamU4ekxMdXJUV3g2bHN6elB4dVZISldnM1VSeVVQMTlMZ3paMWdGRWczamNSVFIwdzNJ?oc=5"
-        },
-        {
           "outlet": "Hometown News Now",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXBUc1RUdHcwREU3a3hmZ2NVLUdXQjVDRzg2Q25pR3l2eWxVSElDVmowQzR0WmEtQ2M2bERwQWRHWGRpb2NSTTJMVm1ielJPWklhRzhtZldSdGJ0czY0UVBNeEN6NDlFczB6aEpmTC1UOGNzQ2gwS1dST1Y0bWtlMzhkSjdTZw?oc=5"
@@ -1248,24 +1282,18 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pemt5VlliVTYxLUtPSm9RejJEUjNmdTlGVHlLcVo5ODFwZURoTWJ6U21Fd2l0WnFrSUx3bXJod1UybHZRSTRXR3dDQVJ3QkNXcmwzdGIwa3R2eGZYS1hrcTFBbzZiR3ktQl85WHNlb3ZCNkMxOGpMTUVEd01nZw?oc=5"
         },
         {
-          "outlet": "www.kinoafisha.info",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94TmRZSHNtdFJ6eHdaR1c5d0hLSjJ6MTZpMFBVODYySEljS2ljX01GOWluTlc2MmFVZ1ZjQnN1c0NTMF9SMjF5ekZPR0JlMVVpTXdsVE1tSFFxeFZ3V0NYTHZNU1RUYkZCZ1BkaFBuUVB4a2s0bmhJckV3QklVUQ?oc=5"
-        },
-        {
           "outlet": "YouTube",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5c3lQVWFXY1F2b0pvVHFpUFc4N0VCcmFTOHA0TmctbGV6OG1OWXJFaTdJZ2ZZNFhQOXA4OEYwZnhpdU1ra1VkcDhqRVZvTi1MMGNldjVKTnpJTjRJ?oc=5"
         }
       ],
-      "source_count": 9,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 02:16 AM IST",
-      "brief": "दि एक्सॉर्सिस्ट: मार्टर्स | ऑफिशियल ट्रेलर 2 (The Exorcist: Martyrs. Covered by 9 outlets, including IMDb and FX.",
-      "image": "images/2-the-exorcist-martyrs-official-hindi-trailer-2-howl-link.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "In brief: '3 Body Problem' gets season 2 official trailer and more. Covered by 8 outlets, including IMDb and www.kinoafisha.info.",
+      "image": "images/in-brief-3-body-problem-gets-season-2-official-trailer-and-m.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "making-the-band-star-denosh-bennett-dies-from-cancer-at-age-",
@@ -1279,11 +1307,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXJFeVlQR2R5Ylk2d1ZyMlVXbmk0QjM0NmdtbW9zcmp3ZmE1WDltdU9Oek5kWmhpZUNaNWdiaWpfUXVwblRxc0N4em9GX2NMZkNpbHEwa2R5d002RFA4Tk51M3NhZTlfeEg0Nm5EaGxrS0o4bWVMcEV6cmNoNjZOV2p3?oc=5"
-        },
         {
           "outlet": "Variety",
           "type": "news",
@@ -1304,40 +1327,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 01:25 AM IST",
-      "brief": "‘Making the Band’ Star Denosh Bennett Dies from Cancer at Age 50: ‘We Lost a One-of-a-Kind Person,’ Husband Says. Covered by 3 outlets, including Deadline and Variety.",
+      "brief": "‘Making the Band’ Star Denosh Bennett Dies from Cancer at Age 50: ‘We Lost a One-of-a-Kind Person,’ Husband Says. Covered by 3 outlets, including Variety and Deadline.",
       "image": "images/making-the-band-star-denosh-bennett-dies-from-cancer-at-age-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "dynasty-actor-maxwell-caulfield-explains-how-he-s-benefited-",
-      "headline": "Dynasty Actor Maxwell Caulfield Explains How He’s ‘Benefited Enormously’ from 18-Year Age Gap with Wife Juliet Mills - People.com",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkFYOUJUbmw5N3RmZ1Z0Ql8wMW5KRWJBUDFnRDIwNUMzMnBrR1R2dHlWb252MmJGVkY0V2RSeXdfa3BublBHZ1kzQV85RTZGYzZYQll5U3BKUTY5NmFuREhNNFJkaG55R2FrZFhxeWs4OEpTT0NRX1IzbDJhSTJ1LVZUZjZTYlhPOWVlc19tWlZkMk1qd1RLaEI1R0JJV2xLZm81aHJJMS1sdVIxMl9tdjVTX3ZnTURzcUNUM1Zfcw?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTm9vUEttOEQxM1FGd0dTOFRiVFFaWUdicngxQjNFdWlOUnJOZ3Y4eUs4UTAxX3RwVnlWWTVrTk1MX3czSkpNanFiOFdWWGNVNVR0OE9hT3VSVzRrQWZ1QXYwYXB0aElfUmcyWFRqVjZNX2RBSGo4VUM0SmRSTXVDVnVMNGdrVXNNNENfWXF4cmhTWjR0Ul9xeG1EYzYzQ0FVWnNuN0hLR3EyWE0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 12:36 AM IST",
-      "brief": "Dynasty Actor Maxwell Caulfield Explains How He’s ‘Benefited Enormously’ from 18-Year Age Gap with Wife Juliet Mills. Covered by Page Six and People.com.",
-      "image": "images/dynasty-actor-maxwell-caulfield-explains-how-he-s-benefited-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "doctor-who-stars-6-part-mystery-series-hits-major-streaming-",
@@ -1468,39 +1461,8 @@
       "image_credit": ""
     },
     {
-      "id": "hgtv-star-ben-napier-says-these-2-things-help-him-maintain-h",
-      "headline": "HGTV Star Ben Napier Says These 2 Things Help Him Maintain His Nearly 100-Lb. Weight Loss - People.com",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXFTM29XLVpBMVUwMXNaVkZ5RlI0UUdMMTItcE9oTlhxYjhwbVNEVGh6Ujhld3ItYkYwZW45NmI0WU5fM3RxVDBLNkJLbWJWNW45c3VSdEx6MXU0RlhxT0dBVlhTQ3JzNm5LdTJHanhzdlQ0cFhhLVcxaTEtMjdHaHZUTFJ6YUh6Z2hvZlJGUW80dnZNQXgwRzFyUC01VXFSYXJfY2NlamYzOUt6VGx2cUVhY1hFd1llU0R6Si1R0gHDAUFVX3lxTE1sYTNEWF9DWnRhU3dWSDB0aVJzSVhBNUdkSzQ4U1FjbXBuNFRHcUtiRi1KMGxvOHZYQXlac3ZVNHFYRjN5NExCQzFmbkdDTUIzSjFySnJvZWZ6M3QxVU0tRFRacWRuWXdwNmRzU1EzV19kdmZrdy1VNjhYc1pVOG5SMEN3Qk94dGZtZTktM0FuV2Ywa0o4Qk90MDJfWnFKREhlUnVQcEtxU3ZGZWRkcGJ6S1AtN0J1Q1ZtR2pheDNBSmFocw?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFBKM1FNWnp6azZZZWRucXlWREprd3M3YTRMU3FTMWRHa0VQcWF1TkF3dVdtRENlc1NsdDRCUFMyb3BpNjk0TURDV1VQekZTdG9VY2R0YjNCOUJrSWhOZ1U5dGVlSi1iMTl5b1hxOXNKMlZNbkVZOURzampOb1BPVGY5VVZoSkRvS3FEV1liNHoyMlBq?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 10:53 PM IST",
-      "brief": "HGTV Star Ben Napier Says These 2 Things Help Him Maintain His Nearly 100-Lb. Weight Loss. Covered by Fox News and People.com.",
-      "image": "images/hgtv-star-ben-napier-says-these-2-things-help-him-maintain-h.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "england-in-south-africa-gus-atkinson-proves-himself-a-true-a",
-      "headline": "England in South Africa: Gus Atkinson proves himself a true all-rounder - Jonathan Agnew - BBC",
+      "id": "south-africa-vs-england-gus-atkinson-boosts-tourists-in-boxi",
+      "headline": "South Africa vs England: Gus Atkinson boosts tourists in Boxing Day Test - BBC",
       "summary": "",
       "date": "2026-12-27",
       "region": "UK",
@@ -1513,37 +1475,26 @@
         {
           "outlet": "BBC Sport",
           "type": "news",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMXR3VUVKcUxDck0tNy0tQjc5bTAxc1hFVmNnc2gzOGVqalVfUjlQWFh1Z1NlRkx1Y25KMUVfVXFSTmtNdE9FT1czUWtOckE1YmV2aTd0dGExTml2RmVoSVRvc3JQZk0?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBndmpqamhkZ0llWXFDbVJyYlIxT0JzbTUzMnlFNm1WRHRYM1pQdS1CNTg5a3N4VnNfRzl5NUttU0pPNmFYWHdlSU41dHNfWlI2WVg5ekx1bENmTllQZlctVmluNGctZklFa1E?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "Sky Sports",
           "type": "news",
           "url": "https://www.skysports.com/cricket/news/12040/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBndmpqamhkZ0llWXFDbVJyYlIxT0JzbTUzMnlFNm1WRHRYM1pQdS1CNTg5a3N4VnNfRzl5NUttU0pPNmFYWHdlSU41dHNfWlI2WVg5ekx1bENmTllQZlctVmluNGctZklFa1E?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 10:10 PM IST",
-      "brief": "England in South Africa: Gus Atkinson proves himself a true all-rounder - Jonathan Agnew. Covered by 3 outlets, including BBC Sport and BBC.",
-      "image": "images/england-in-south-africa-gus-atkinson-proves-himself-a-true-a.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "27 Dec 2026, 09:24 PM IST",
+      "brief": "South Africa vs England: Gus Atkinson boosts tourists in Boxing Day Test. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "image": "images/south-africa-vs-england-gus-atkinson-boosts-tourists-in-boxi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "it-s-over-ruth-jones-explains-why-gavin-stacey-will-never-re",
