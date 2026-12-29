@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 15:25 UTC",
+  "generated_at": "2026-12-29 15:55 UTC",
   "feeds_ok": 11,
   "feeds_failed": [
     "Google News — US Entertainment",
@@ -32,7 +32,7 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — Hollywood",
@@ -58,7 +58,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:39 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -67,7 +67,7 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -85,7 +85,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:57 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 157.7,
+      "newest_age_hours": 158.2,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "items": 1,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 17.2,
+      "newest_age_hours": 17.7,
       "error": null
     },
     {
@@ -120,7 +120,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:50 PM IST",
+      "newest_ist": "29 Dec 2026, 09:20 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -129,8 +129,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "29 Dec 2026, 09:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK TV",
@@ -181,10 +181,10 @@
     {
       "feed": "BBC Sport",
       "ok": true,
-      "items": 88,
+      "items": 89,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -192,17 +192,17 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "29 Dec 2026, 09:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 38,
+      "items": 41,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:27 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "29 Dec 2026, 09:19 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -224,17 +224,17 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 08:55 PM IST",
+  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
   "story_count": 12,
   "us_count": 7,
   "uk_count": 3,
   "us_uk_count": 2,
   "category_counts": {
     "sport": 5,
+    "film": 2,
     "music": 3,
-    "celebrity": 2,
-    "tv": 1,
-    "film": 1
+    "celebrity": 1,
+    "tv": 1
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -264,9 +264,41 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 08:02 PM IST",
+      "published_at_ist": "29 Dec 2026, 09:19 PM IST",
       "brief": "Lions hold off the Giants as Detroit's defense fuels fourth straight win. Covered by BBC Sport and ESPN.",
       "image": "images/lions-hold-off-the-giants-as-detroit-s-defense-fuels-fourth-.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "macaulay-culkin-says-he-and-catherine-o-hara-had-lost-track-",
+      "headline": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/"
+        },
+        {
+          "outlet": "Rolling Stone",
+          "type": "news",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/macaulay-culkin-catherine-ohara-planned-work-together-again-1235684597/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 09:00 PM IST",
+      "brief": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’. Covered by Variety and Rolling Stone.",
+      "image": "images/macaulay-culkin-says-he-and-catherine-o-hara-had-lost-track-.jpg",
       "image_kind": "photo"
     },
     {
@@ -297,9 +329,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 07:47 PM IST",
       "brief": "'My message was wrong': Fofana apologises to Chelsea fans over interview. Covered by BBC Sport and Sky Sports.",
-      "image_credit": "BBC Sport",
       "image": "images/my-message-was-wrong-fofana-apologises-to-chelsea-fans-over-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "BBC Sport"
     },
     {
       "id": "frankie-valli-s-brother-bobby-recalls-final-moments-with-fou",
@@ -403,9 +435,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 07:01 PM IST",
       "brief": "All the reaction as 'soft' England hammered by South Africa in second Test. Covered by BBC Sport and Sky Sports.",
-      "image_credit": "BBC Sport",
       "image": "images/all-the-reaction-as-soft-england-hammered-by-south-africa-in.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "BBC Sport"
     },
     {
       "id": "noah-kahan-gives-thanks-to-fans-for-the-dream-you-ve-let-me-",
@@ -574,7 +606,8 @@
       "published_at_ist": "29 Dec 2026, 06:15 AM IST",
       "brief": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”. Covered by Deadline and Hollywood Reporter.",
       "image": "images/hooray-hogwarts-david-ellison-lauds-harry-potter-tv-series-d.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "daniel-lillford-dies-character-actor-played-private-colonel-",
@@ -605,38 +638,6 @@
       "published_at_ist": "29 Dec 2026, 04:29 AM IST",
       "brief": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’. Covered by Deadline and Hollywood Reporter.",
       "image": "images/daniel-lillford-dies-character-actor-played-private-colonel-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "zac-brown-kendra-scott-split-seven-months-after-wedding-cere",
-      "headline": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 03:31 AM IST",
-      "brief": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony. Covered by Billboard and Rolling Stone.",
-      "image": "images/zac-brown-kendra-scott-split-seven-months-after-wedding-cere.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
