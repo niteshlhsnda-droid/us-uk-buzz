@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 15:55 UTC",
+  "generated_at": "2026-12-29 16:25 UTC",
   "feeds_ok": 11,
   "feeds_failed": [
     "Google News — US Entertainment",
@@ -32,7 +32,7 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — Hollywood",
@@ -57,8 +57,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:39 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 09:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -66,8 +66,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "29 Dec 2026, 09:32 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:35 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 09:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -85,7 +85,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:57 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:11 AM IST",
-      "newest_age_hours": 158.2,
+      "newest_age_hours": 158.7,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "items": 1,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 17.7,
+      "newest_age_hours": 18.2,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -129,8 +129,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "29 Dec 2026, 09:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK TV",
@@ -183,8 +183,8 @@
       "ok": true,
       "items": 89,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:41 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "29 Dec 2026, 09:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -192,17 +192,17 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "29 Dec 2026, 09:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 41,
+      "items": 40,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:19 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "29 Dec 2026, 09:42 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -224,20 +224,57 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
-  "story_count": 12,
-  "us_count": 7,
-  "uk_count": 3,
-  "us_uk_count": 2,
+  "generated_at_ist": "29 Dec 2026, 09:55 PM IST",
+  "story_count": 10,
+  "us_count": 5,
+  "uk_count": 2,
+  "us_uk_count": 3,
   "category_counts": {
     "sport": 5,
-    "film": 2,
-    "music": 3,
+    "film": 1,
+    "music": 2,
     "celebrity": 1,
     "tv": 1
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "pochettino-details-negative-impact-balogun-s-reversed-suspen",
+      "headline": "Pochettino details 'negative impact' Balogun's reversed suspension cast on USMNT",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US+UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "29 Dec 2026, 09:42 PM IST",
+      "brief": "Pochettino details 'negative impact' Balogun's reversed suspension cast on USMNT. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "image_credit": "BBC Sport",
+      "image": "images/pochettino-details-negative-impact-balogun-s-reversed-suspen.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "lions-hold-off-the-giants-as-detroit-s-defense-fuels-fourth-",
       "headline": "Lions hold off the Giants as Detroit's defense fuels fourth straight win",
@@ -299,11 +336,12 @@
       "published_at_ist": "29 Dec 2026, 09:00 PM IST",
       "brief": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’. Covered by Variety and Rolling Stone.",
       "image": "images/macaulay-culkin-says-he-and-catherine-o-hara-had-lost-track-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "my-message-was-wrong-fofana-apologises-to-chelsea-fans-over-",
-      "headline": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+      "headline": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
       "summary": "",
       "date": "2026-12-29",
       "region": "UK",
@@ -328,7 +366,7 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 07:47 PM IST",
-      "brief": "'My message was wrong': Fofana apologises to Chelsea fans over interview. Covered by BBC Sport and Sky Sports.",
+      "brief": "'My message was wrong' - Fofana apologises to Chelsea fans over interview. Covered by BBC Sport and Sky Sports.",
       "image": "images/my-message-was-wrong-fofana-apologises-to-chelsea-fans-over-.jpg",
       "image_kind": "photo",
       "image_credit": "BBC Sport"
@@ -364,38 +402,6 @@
       "image": "images/frankie-valli-s-brother-bobby-recalls-final-moments-with-fou.jpg",
       "image_kind": "photo",
       "image_credit": "Billboard"
-    },
-    {
-      "id": "balogun-controversy-had-negative-impact-on-usa-s-world-cup-a",
-      "headline": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 07:30 PM IST",
-      "brief": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino. Covered by BBC Sport and Sky Sports.",
-      "image": "images/balogun-controversy-had-negative-impact-on-usa-s-world-cup-a.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
     },
     {
       "id": "all-the-reaction-as-soft-england-hammered-by-south-africa-in",
@@ -438,38 +444,6 @@
       "image": "images/all-the-reaction-as-soft-england-hammered-by-south-africa-in.jpg",
       "image_kind": "photo",
       "image_credit": "BBC Sport"
-    },
-    {
-      "id": "noah-kahan-gives-thanks-to-fans-for-the-dream-you-ve-let-me-",
-      "headline": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "music",
-      "topics": [
-        "music"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Billboard",
-          "type": "news",
-          "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 06:37 PM IST",
-      "brief": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’. Covered by Billboard and Rolling Stone.",
-      "image": "images/noah-kahan-gives-thanks-to-fans-for-the-dream-you-ve-let-me-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Billboard"
     },
     {
       "id": "adam-schiff-resurrects-the-princess-bride-quote-to-prove-ded",
@@ -606,38 +580,6 @@
       "published_at_ist": "29 Dec 2026, 06:15 AM IST",
       "brief": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”. Covered by Deadline and Hollywood Reporter.",
       "image": "images/hooray-hogwarts-david-ellison-lauds-harry-potter-tv-series-d.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "daniel-lillford-dies-character-actor-played-private-colonel-",
-      "headline": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": true,
-      "sources": [
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 04:29 AM IST",
-      "brief": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’. Covered by Deadline and Hollywood Reporter.",
-      "image": "images/daniel-lillford-dies-character-actor-played-private-colonel-.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
