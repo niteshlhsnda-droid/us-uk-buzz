@@ -1,24 +1,26 @@
 {
-  "generated_at": "2026-12-31 23:11 UTC",
-  "feeds_ok": 23,
-  "feeds_failed": [],
+  "generated_at": "2026-12-31 23:41 UTC",
+  "feeds_ok": 22,
+  "feeds_failed": [
+    "Google News — US Entertainment"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Entertainment",
-      "ok": true,
-      "items": 70,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:31 AM IST",
-      "newest_age_hours": 1.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Entertainment",
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 01:34 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_ist": "01 Jan 2027, 01:05 AM IST",
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -26,17 +28,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:30 AM IST",
+      "newest_ist": "01 Jan 2027, 04:59 AM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK celebrity",
       "ok": true,
-      "items": 52,
+      "items": 53,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:09 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "01 Jan 2027, 03:30 AM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:55 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -53,8 +55,8 @@
       "ok": true,
       "items": 12,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:04 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "01 Jan 2027, 04:51 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:25 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "01 Jan 2027, 04:48 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:42 PM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 04:00 AM IST",
-      "newest_age_hours": 24.7,
+      "newest_age_hours": 25.2,
       "error": null
     },
     {
@@ -89,7 +91,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:30 AM IST",
+      "newest_ist": "01 Jan 2027, 04:00 AM IST",
       "newest_age_hours": 1.2,
       "error": null
     },
@@ -99,7 +101,7 @@
       "items": 1,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 73.0,
+      "newest_age_hours": 73.5,
       "error": null
     },
     {
@@ -107,8 +109,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:30 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "01 Jan 2027, 05:06 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -117,16 +119,16 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:31 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — Trailers",
       "ok": true,
-      "items": 78,
+      "items": 76,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:03 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:40 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -143,8 +145,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:47 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "01 Jan 2027, 05:02 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -152,8 +154,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:23 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "01 Jan 2027, 04:32 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -161,8 +163,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:39 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "01 Jan 2027, 04:45 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -171,7 +173,7 @@
       "items": 76,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:32 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -180,129 +182,218 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
       "feed": "ESPN",
       "ok": true,
-      "items": 42,
+      "items": 43,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:32 AM IST",
+      "newest_ist": "01 Jan 2027, 05:01 AM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 69,
+      "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:27 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "01 Jan 2027, 04:16 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Sport",
       "ok": true,
-      "items": 43,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:52 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 04:41 AM IST",
-  "story_count": 43,
-  "us_count": 20,
-  "uk_count": 17,
-  "us_uk_count": 6,
+  "generated_at_ist": "01 Jan 2027, 05:11 AM IST",
+  "story_count": 46,
+  "us_count": 22,
+  "uk_count": 20,
+  "us_uk_count": 4,
   "category_counts": {
+    "sport": 17,
+    "film": 7,
+    "music": 2,
     "celebrity": 11,
-    "tv": 11,
-    "sport": 14,
-    "music": 1,
-    "film": 6
+    "tv": 9
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "kiefer-sutherland-hit-with-battery-charge-more-over-alleged-",
-      "headline": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+      "id": "niners-rb-christian-mccaffrey-kidney-expected-to-miss-week-1",
+      "headline": "Niners RB Christian McCaffrey (kidney) expected to miss Week 17 vs. Eagles - NFL.com",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
-      "category": "celebrity",
+      "category": "sport",
       "topics": [
-        "celebrity"
+        "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Deadline",
+          "outlet": "NFL.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1YwM2Z0ay1CZ214UmdpdkEtb2NEUWd2TkI0eDRVcjlvSDI3RjI0X1d2UFVaNEFwSkw4ZlNQMlJZLUloWnd3TldLaEpjandIQk8tYkxzZGhUSy0xY2RxTWtVbUZHT3ktR2pnTjlESWNjbVg3YXoyanJ1QldBZEdLX2JjcU9tZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTkdRUjFwZmg0QXFrM2MxT1FCTExwbUhLWDdlTHlHRW5tOFVUcjRBdzFmM3BmUkc0SExSaUxRN2Rad0pZWFBHaGdKc2RQRUhKQmEwRXpPYWdPM3pPZ0dOQTMxeFlpMi1JMDNoeXhnNExXM24wRy1la1NBTE5nVDJhalVTTWFCdGZnVWExbHVPOE1QcF9hR0k2LWxoUWtxbGJzclExY3BsOThMLXRUc1hJ?oc=5"
         },
         {
-          "outlet": "Deadline",
+          "outlet": "NBC Sports",
           "type": "news",
-          "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUROV1RSbkN2eGZEYWl5Z2NNcVpkS19xUHdEZHFHTU5ocnVacVhqUDlITmNQRWw3eGxfT2diM0F0UWJVMHk5Z1ZjSXNVdG1xR2U4ZUtoR3JUNE41RE81RlZjNEpic3VDZVhjQ2NNU3J2Um1zSGNDTmhIVmdEYkNJa0pucGRuODV0RERmeXpFWjQzZ1Y3V18zUnZ2b25pVGNZY0ZjeGlHOXdHeWNlZjAyakxrVjFPck9O?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 04:31 AM IST",
-      "brief": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty. Covered by Deadline and Rolling Stone.",
-      "image_credit": "Deadline",
-      "image": "images/kiefer-sutherland-hit-with-battery-charge-more-over-alleged-.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "01 Jan 2027, 05:02 AM IST",
+      "brief": "Niners RB Christian McCaffrey (kidney) expected to miss Week 17 vs. Eagles. Covered by NFL.com and NBC Sports.",
+      "image": "images/niners-rb-christian-mccaffrey-kidney-expected-to-miss-week-1.jpg",
+      "image_kind": "placeholder"
     },
     {
-      "id": "netflix-s-his-hers-was-the-most-watched-tv-series-of-2026-di",
-      "headline": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials - Variety",
+      "id": "rose-parade-will-go-ahead-saturday-after-historic-delay-offi",
+      "headline": "Rose Parade will go ahead Saturday after historic delay, officials say - AP News",
       "summary": "",
       "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "tv",
+      "region": "US",
+      "category": "film",
       "topics": [
-        "tv"
+        "film"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "USA Today",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXJkbmh5RWxLWm9YN1B4bW9hYUZKSEY5eXItaWw0c2k2ZVhwZGxJZEVBdU5zMlR2QjdPRnNvUHlqcW1LRXU5MExzQVlmRmt3aWlueU4tOGZjM0s4dFg2U0lqSDliWGVzSU8yRDZ5Mzc2QS1aazFwSy1aZUJBVENVUEJDb0dLaFM5S2kzdGQxSlZjTUZQcnlvMThqdGNoVUd5X0FLWUlKSlROSXpPdVUxVVBuaWxpWGVFcFRTelMtQWN3Ti1QRVdhTQ?oc=5"
+          "url": "https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/"
         },
         {
-          "outlet": "Hollywood Reporter",
+          "outlet": "AP News",
           "type": "news",
-          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTRvTmtZU2dZbVRTV3dwQllDX29yemZwczZYZG5rN2FOZnZVXzdMMWxQcVBEMnBWZDhGY2ZNSGxQTzh3clpRQ2tqaF9XY2lQbDd1TlBvVnBVdGtGRTlGeFJiMlV0UXR3QkMxaGZDVmhveU00U1l1akk5OUdrc25iTlFUTHJ5Q2pKczlEWklfdHhzR215UVFlNF9Oaw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 04:51 AM IST",
+      "brief": "Rose Parade will go ahead Saturday after historic delay, officials say. Covered by Deadline and AP News.",
+      "image_credit": "Deadline",
+      "image": "images/rose-parade-will-go-ahead-saturday-after-historic-delay-offi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "falcons-release-2025-first-rounder-james-pearce-jr-after-pra",
+      "headline": "Falcons release 2025 first-rounder James Pearce Jr. after practice fight with Za'Darius Smith - NFL.com",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU5qMmpFVkM0Q0YtSTlNa2VSSXluMjZldWdQS1B5ZXdmWDFWUE1tWW1QSF80Q1otTTFuSTRNZTVxbzAtel9ZSVlTbDdDbDhLdHhWV3E4Rld4czdQWW9sbWg3UzYyU0ZURnRBQ0x2Sk5XeldmOHdSUmNVcHNOTWYwMHZkNA?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51WmhDNm8xZHFqdTJBLV83S0xZdU9ZSzBaQ0E1YlJtcUNUSW9SOXNSRW5pb0xYYzZaM1JhaEhjanVVbXpWZU1IZVlpUlV4cG5nRGl5NXQ4aGl4MVVQeUNoMjFRRVRHcDRqT1VMa3VsTGZQM24zZnc?oc=5"
+          "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights"
         },
         {
-          "outlet": "Rolling Stone",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/"
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         },
         {
-          "outlet": "Variety",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUI5TmVfWDNlcnVvNlRTUElzQWczOXplNk5adWhXOGkzbzU3TmhjVlY1Q3ZNVU0yMHRad19GWnBpT0JNN0tNdHE5eUExc1U5Y1JYaXY4aTdYWUNoWFRscXJoOXdYVmtrdHQ3TDAtd0ZFM1c1ZWpQc2dTT0hNdTRfTERuT3k0VE85UGdaRy1sdTE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 04:45 AM IST",
+      "brief": "Falcons release 2025 first-rounder James Pearce Jr. after practice fight with Za'Darius Smith. Covered by NFL.com and ESPN.",
+      "image": "images/falcons-release-2025-first-rounder-james-pearce-jr-after-pra.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "warriors-acquire-10-time-nba-all-star-nba-champion-anthony-d",
+      "headline": "Warriors Acquire 10-Time NBA All-Star & NBA Champion Anthony Davis In Trade With Wizards - NBA.com",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zNTNZY0J3ZEt0NDJwREVCd1A2aGEyQVFfSDJSYnZOTzdCUTZibk1wajVRZnppLS02ekg4TXoyMVBYV25ueDd1STNYaTh3VC00SVc2aFBJak94ODRPakZFOV9mQUllRVU?oc=5"
         },
         {
-          "outlet": "Hollywood Reporter",
+          "outlet": "NBA.com",
           "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/stream-nbc-new-years-eve-specials-free-toast-to-2026-nbc100-1236787606/"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bVRfeDdvZDNSb193cXhQM1F5dHNZSFlXWG9hU1poMzdyX1FvVEVpNHFjeW9Wa0thVmRTelZsLVB2dHhVU3UxOS0yNEplaF95bTdpbWxKR0pGNTgtaGpJNFRwaFh4c1Z5emppb0hxNHJwZDNuYURCR2lDN0I?oc=5"
+        },
+        {
+          "outlet": "The New York Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeV96NnRhTUVsdGx1WEdmN2ZXODRPRV9hdzJFbU93ZGFQVTZnTHUwY3N6MnlMTUNva1dYaHBROWRrdXhIM29femlhR3NyUk81bmw0dF9RbEQ0eVBNTFBQUjFLTlNkdE9UZWU3VkZYUHFid3ZJd3VIOEpyM0hCQ3drc2tHYkN3eE13Wk5iTnJlMjFDbXRZQm9DWFdFek9UVUJGNV9Sa2FUUFJONkY4UkhUcg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 04:32 AM IST",
+      "brief": "Warriors Acquire 10-Time NBA All-Star & NBA Champion Anthony Davis In Trade With Wizards. Covered by NBA.com and The New York Times.",
+      "image": "images/warriors-acquire-10-time-nba-all-star-nba-champion-anthony-d.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "how-to-watch-nbc-100-the-countdown-for-free-online-to-see-th",
+      "headline": "How to Watch ‘NBC 100: The Countdown’ for Free Online to See the Network’s Best Moments Over the Past 100 Years",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US+UK",
+      "category": "music",
+      "topics": [
+        "music"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RW8wYU5WUHRyVUpFLTFKei1OMEJFcE0xUkJXQ05fVFVZUE8waWZXY05LS1lodi04eGRIaUhaam0zQzBFSmdIVUVCNDZZN1gwYS15Xzl1Q1VvVUtvUHB4dk9uZzl5WEV2Y3cxV1hvWC16bXNOMkZQSWNsdw?oc=5"
+        },
+        {
+          "outlet": "BeritaJejaring.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQTZXb3g3dUVFNTVBME5Mdm1Oa2hIQXQwenZtUGNmOWl6WVp1M3htQ0lreUdHcDhRWXkwWUllNi11VkxQT0NSOVpLTGs4MlJrc2dVbFRvc1pLYXVXeUJkaTVyWXhxYnRNdXZ2d0FR?oc=5"
+        },
+        {
+          "outlet": "Daily Voice Of Asia",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU09jeXBvNTRjb0VfLTlDd3lrS1g4cG9wSlU4RDF3UzVVWW9CNGt4cEdGdGp4YTV6YVNUcGxBVVE0UFlPUUhhcF92QzZiUzNsdkxKRFU1UGtBMnZSNXpvdjJONjRSVHJpeHZlVmpvQjdXeEhZeWxJaDlkMHhjaVFzdEVFZGNRdFRLMWprVHJhWnhFMUpRMmc?oc=5"
         },
         {
           "outlet": "Hollywood Reporter",
@@ -327,6 +418,11 @@
         {
           "outlet": "Rolling Stone",
           "type": "news",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/"
+        },
+        {
+          "outlet": "Rolling Stone",
+          "type": "news",
           "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nbc-new-years-eve-special-2026-2027-online-free-stream-1235685303/"
         },
         {
@@ -340,24 +436,19 @@
           "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nhl-winter-classic-livestream-mammoth-avalanche-free-1235684686/"
         },
         {
-          "outlet": "Variety",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNV9MTlRRcGpYSktpdF84X081SUowdnQ3dWkza08wRzVBajd2dWVjRjNuZkhqczVpa3V5NWpIbmw0aWxNeU9KdjdKV2JveUw1RWhRaFUwZWpNU0kyZWp2NUZCYlV0NkRIQjBQdnlJQmtwdDlfWC1SaGlfeC02OXY4V080VG55TVVGNUt4MkZCbkszU28?oc=5"
+          "url": "https://www.espn.com/nhl/game/_/gameId/401891812/avalanche-mammoth"
         },
         {
-          "outlet": "BBC",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RW8wYU5WUHRyVUpFLTFKei1OMEJFcE0xUkJXQ05fVFVZUE8waWZXY05LS1lodi04eGRIaUhaam0zQzBFSmdIVUVCNDZZN1gwYS15Xzl1Q1VvVUtvUHB4dk9uZzl5WEV2Y3cxV1hvWC16bXNOMkZQSWNsdw?oc=5"
+          "url": "https://www.espn.com/nhl/story/_/id/50922545/nhl-2026-27-winter-classic-utah-mammoth-arizona-coyotes-fans-relocation-wyshynski"
         },
         {
-          "outlet": "BeritaJejaring.co.id",
+          "outlet": "ESPN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQTZXb3g3dUVFNTVBME5Mdm1Oa2hIQXQwenZtUGNmOWl6WVp1M3htQ0lreUdHcDhRWXkwWUllNi11VkxQT0NSOVpLTGs4MlJrc2dVbFRvc1pLYXVXeUJkaTVyWXhxYnRNdXZ2d0FR?oc=5"
-        },
-        {
-          "outlet": "Daily Voice Of Asia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU09jeXBvNTRjb0VfLTlDd3lrS1g4cG9wSlU4RDF3UzVVWW9CNGt4cEdGdGp4YTV6YVNUcGxBVVE0UFlPUUhhcF92QzZiUzNsdkxKRFU1UGtBMnZSNXpvdjJONjRSVHJpeHZlVmpvQjdXeEhZeWxJaDlkMHhjaVFzdEVFZGNRdFRLMWprVHJhWnhFMUpRMmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVN2bDZLWmswZUVlTHVVcE8tNmRZS1JnekNpZkl2RGJjM181ZFk5dDNEaWJBUXV6aG5TeDltYncwWlJHMVVydmRPWXJLXzN4eDcxVnFyN21xOUlzdG1BRW1xOE90NUtmcDFwcFJleTFWODM3SWw0MGhWcjlkZXNXbXRBODlzOVltSDRCd3lmcmtpVDFFanlKc1F2QnlTYnJmdDBQSDlCaEd2Z0NWbGozWjQyTTRCOXk0ekhDN2pwWElQUGNz?oc=5"
         },
         {
           "outlet": "Variety",
@@ -367,7 +458,17 @@
         {
           "outlet": "Variety",
           "type": "news",
+          "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
           "url": "https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/stream-nbc-new-years-eve-specials-free-toast-to-2026-nbc100-1236787606/"
         },
         {
           "outlet": "Hollywood Reporter",
@@ -380,114 +481,81 @@
           "url": "https://www.billboard.com/culture/product-recommendations/nbc-100-the-countdown-how-to-watch-special-free-online-1236414814/"
         }
       ],
-      "source_count": 9,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 04:30 AM IST",
-      "brief": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials. Covered by 9 outlets, including USA Today and Hollywood Reporter.",
-      "image": "images/netflix-s-his-hers-was-the-most-watched-tv-series-of-2026-di.jpg",
+      "published_at_ist": "01 Jan 2027, 04:31 AM IST",
+      "brief": "How to Watch ‘NBC 100: The Countdown’ for Free Online to See the Network’s Best Moments Over the Past 100 Years. Covered by 8 outlets, including BBC and BeritaJejaring.co.id.",
+      "image_credit": "Hollywood Reporter",
+      "image": "images/how-to-watch-nbc-100-the-countdown-for-free-online-to-see-th.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "houston-rockets-vs-golden-state-warriors-dec-30-2026-nba-blu",
-      "headline": "Houston Rockets vs Golden State Warriors Dec 30, 2026 NBA Blueprint - NBA.com",
+      "id": "kiefer-sutherland-hit-with-battery-charge-more-over-alleged-",
+      "headline": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
-      "category": "sport",
+      "category": "film",
       "topics": [
-        "sport"
+        "film"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NBA.com",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWUUxUWItTkJtdUVDMXFsM014NWZuQ3Jhc2JLTTF4WmtYTGtMalhmQklBcGRxeFR0Zmh3NUFZYUlEaVJwVldLcDltbXpSYUplSy1hbUJ6bUNvOTBwcTYzX0ZEc2RrTGs3Sno5V005aHkyaUZxQndqU193?oc=5"
+          "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/"
         },
         {
-          "outlet": "NBA.com",
+          "outlet": "Rolling Stone",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OQmc2a3FmWi11YW1XNW04MW1JSm9GdktfSmFBZ3hzVlM2MHRxeFMwMVpJcmllaHdEYTZWVHdkUFV0N2JOUjlKZkRnT09BVUJCb3dpeXhQUFlpaGw1dE11Um82bDV1NVdLLUt6RWtRQmRKMXg0V09lSTEtbDR6c1E?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtV1pfV0Q4YXpJaUxjY25IWVZpQ0Fvc1UzOVExOS1tRThiaU1tcEotYk1Fem1acWxCbXVDX0ptVVVtcFBLUnUxWVdPVFVIQXlucU5VZkNRc2pkSVI1YUNJdmJYMVR0cDdNYV8tY2IwTURIaE5ZNDRfdA?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HMG9FMGd2OW5MdmFrUUhlMUpFSFR6blJ0OHUwZXZLbmtRbVp2Tk9lSEphcmQ5UHJzeUtXQkZrU2hFZnoxM2NHNzdXamRiQmYwOFBDdzAwQlU2UkNsaGdVOEthVEg3dUc5REJyRVBmYnFjZjlra1lz?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDF6UWt6clZTZ1ZqMDBPd3VhSkVOUEdJVFNqcHp5THdjLUNrM3U5cXIySmF6dE53V2VHU1FaVW1BeTVsYUVwdEkwbnVDWWVsQ1UtbzR1RnJMLWJJak9PVGJZbDFWOXFlYk9aLXVnajFPeHctWEdHUUo1bVpwXzEzOHRQampPVkR6Y3I1UXZSWko2Zw?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTmJmc19UV1BQY1ExVmZ6SUhaaE9BZm5Zd1h2OEJkZUFvS2Z4WnlwZmhLbVFNa00zYTU0Q0JlcXl5cDhtSkZhbDFQVjRjSEVQRzFZLTlxZzlCYWd6THYycVZPX0llSk0?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEdlExQ3MxWVllVVM2MlVSeUcxb0RSTVlEYlVQdFUzb3o1aWtmVnNwU2xlR3hlRFNXc2VoUlVPQTJzZE9CSU1Qek9QUmFPSWcwYkpWVTRJbGE2azZP?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRzFHZGFlX01XdzB3amRaTXdYMUtIcnUxQ3FWc3E1ak93blFXSWRXWHgxSUxTUUUzbnlsNTRtemlwa1hoYnBpVG5VbXowOVJLN2NzNjZ2cXVIZ3c0c3I5MG9fYUE4b2xjdHN4a3IzQ19UV3VtRF9wSXRHcVdhQQ?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zamRxMGJXN3J6VE95Z21OdXl2b3hSeTcyVnNIZlBTRTRxcnJKMXlLSlliY2dOaGFlc1Z1dzc4ZmM2UVlITEEyMWd5NHJHdzJTLVozcmh1TlNmODNUN0RfMlFqanI4SWxfOGpn?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWZzlJY0oydDlkdlpGMmwzZUliQVVOMW01N0RLeE9kU1hucnIyaTgtWUxRMmpDZEFXSEMyaWM4ZzlFOGtPOTZIV2dMWTIxQVlERzk4MzQ0bkJadE9XY1hSRnExdmVSd1E?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OLTRDQjBZcTJlRmppZjVjSlp2RUJWU1JtZmgteEI0ajdfUFlVd285ZThDYkJpTnlHMi1xRHZKM1NLNXpkSVY0YjF5QjBENnBXX0tHMEIyYmx3SWZDdks4SHpPaG5Xei0tWXBB?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxQZFJFcWRBNDdQWVlzZm0xNFFaTWtlUk1qeW5wMGlQWTJaNlI4RWZvT29WYldtU3pFUUdzbnIySHE4N091a1FoWGlHRFZJRmtuTi1HYlIwY0NLNEhUTG02MVQzZkRQTnUwcHdEejhvRXFVbkd4OW1UT0lsd0dvZTd1NDFHdmQwa0cxcG5Jbi1QRVFudnVvN3luUTAyZ1BDRkFwT1Fhb2l6S0FSdGVBUmpJMktiOURVdE5feENocVR4Rk9hNEVKQ0dyVjgxUkNRU3RpQkpDVEdXWUcxS2pnMHR3YTZsZmZNNG45THRUelctSzljbWVINGVOZlQzdGJ1aW1tUE1tbGI2S3pBQ3ZoalRWWndvN1hrYXdMTmVQT2owZ01FOEF4OS1zbm9uc3FaSm1ldjV3M3ZpaXFlN25rY0x1RXhnRlFnalBZUE5XdzRONmlLSzJiRUJIVjdIWFA2UHR1Y2xPVkpzOHYyek4tcU1QcGRZdGZNUEdOdGxSM3VDeEhXTVhkOHNrRVNETVp2Q1JtcTJkZktZY2hXaHFCSDhpTFdQd2hvd0Z3Ym9QVmd6VzJqQ0ltZkl0YzdfUmdZYTNZak1PTC1mRmNoUmRiaTZHemZTeUZvaHo5TUNhQkRGdGRvamlsMHBqcG5iNkNzU255cThGWU9CdWZKY3NvQlo3LXFvUE1mU0pSd1ZaWFA4MHo0ZDZIU19qV09HSG5uZHlPSl96WVFJeUJBM1Vh?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhNHB0OXp1T2syYWFfVkVZM3VBaGIwUXZ2bUxfbTZfY21UYUZLX1ZFMC1SYmlqZFB3RzhzbGJJZlNoWXotemZqYm1ZbjY1cjVJX0Q4TWVwNHBlNTdGWmgyNHJObDNmMDdVLU1jSkRUNmh3aG8?oc=5"
-        },
-        {
-          "outlet": "Official NBA",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGY0s1eGdhMEpVU3ZxenBSSndxV0tObmtnWW93TVIxS2ljZVplLU1fazBtS2pNMkZRdnhaQ0FIWXJveFY3cW5jM1RmMDlWekxuc2cybktsTTE3YWNnRHRQRVc0VnBhRnh3RElzb3R6RndwWEFKUzVfc0RlUXNTdw?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xTEtvVGNGempBMXBSVFhhZzR1VU52dnhlU2JQQ1hQZElvNWtZSnpqYV9XaGpXQ3REbmtRWl9BT3h2Y2dtNExzUkVpUWJlZGdHSko0RFljQUtfSTZ2NkhEcjFqZUxnSnc?oc=5"
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 04:23 AM IST",
-      "brief": "Houston Rockets vs Golden State Warriors Dec 30, 2026 NBA Blueprint. Covered by NBA.com and Official NBA.",
-      "image": "images/houston-rockets-vs-golden-state-warriors-dec-30-2026-nba-blu.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "published_at_ist": "01 Jan 2027, 04:31 AM IST",
+      "brief": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty. Covered by Deadline and Rolling Stone.",
+      "image": "images/kiefer-sutherland-hit-with-battery-charge-more-over-alleged-.jpg",
+      "image_kind": "photo",
+      "image_credit": "Deadline"
     },
     {
-      "id": "what-the-transfer-portal-costs-now-position-by-position-rang",
-      "headline": "What the transfer portal costs now: Position-by-position ranges as rosters threaten to hit $70 million in 2027 - CBS Sports",
+      "id": "83-54-hollywood-study-finds-that-taylor-swift-s-beauty-is-ma",
+      "headline": "‘83.54%’: Hollywood study finds that Taylor Swift’s beauty is mathematically ideal - thecomeback.com",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "thecomeback.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlA0NVhjdlowWWlWcmJxenQ4Y0hQYno3NGZBcUMzYmFNRUk1VHg2aUkzbVhYOWk5cFlSRkx6TC1qN2N3RVZuZExhcUV2Z2ZVdTViNzFiOUhpU0RmWmNtWUFVMi0wd3Z1U1NXVGE3dC1qUGx2cmhqWFFhcnFSRWczbXY3YkdrVXJ0SHlnNEZPSmsySGdXVWpNR195MGl4akJ0Y2prb2dqbHdjS0E1UGExcjdYdTQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNndOZ05QcWJqQlBhMmVnaDhTWF9qQTJOak9aYTItOWdrczdTWEwzaVVGYzE2Tkcwb0lfSVlwQmpDSUtwcEFtMzl2YjV0aWhsNzQ3QlFLLWJPVnh6NXYwU09YeVpINHhFSmdPcmJUd0owOWVIM1VuSUM2bWp2Z2JWWXY5Xzl4NUt2VmFRaGM2VzFWMlNueVJ4NFd1Mm5WSDBaaFBRVVFFckw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 04:22 AM IST",
+      "brief": "‘83.54%’: Hollywood study finds that Taylor Swift’s beauty is mathematically ideal - thecomeback.com. Covered by thecomeback.com and Yahoo.",
+      "image": "images/83-54-hollywood-study-finds-that-taylor-swift-s-beauty-is-ma.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "nfl-network-s-bucky-brooks-denver-broncos-vs-new-england-pat",
+      "headline": "NFL Network's Bucky Brooks' Denver Broncos vs. New England Patriots game preview | 'The NFL Report' - NFL.com",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -498,24 +566,103 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "ESPN",
+          "outlet": "NFL.com",
           "type": "news",
-          "url": "https://www.espn.com/college-football/story/_/id/50922318/transfer-portal-preview-60-million-rosters"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcllmWVdERzdGRWlNVk9hQkUtOU1VTnFaYUwzV2haWDByYmpyTF8zNEU5VmVXNDd6bkM5ZDRESmRDSU5DbHZrcXVoTkpUdVYxUDN4N0VZTjVUMU9WaVpYemlZWHRLY183WmVKamZCWnNhUWU1SjYxek5NVDVZS0JSNnk0bmxFSkE2dnhNWUMxeC0?oc=5"
         },
         {
-          "outlet": "CBS Sports",
+          "outlet": "NFL.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEo2U1ZmU2JtRkhXdUJmS0J0cGVpaWlWVGk1SDJfZnM3Q2F6bnVucjd5VVNlZldfbWczQll1YjBXTmRXRkxWOG9TM25Cbl9sVDFCa3JSUmsxMkh1b1VhaWpwbXV2T3hpXzFYVmMxSVRZZ3BneUYwUHRHWE91a1kzZUl4d19FS0pTMlJMc2Y4OENCYWtwTHE4cjRHekVXY0JwN29j?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXVjekxEZjRnSkZhSE1nTGV5aWdpQjFnUEVtRy1TX0JMNzJCNlVWYmJEODQ5RlNxbGpqVXdtSGxpdEQ0U2k4c1NxUXlVNnZuQmVGX3NUR1doYkxHcE81NnFKdWpEZVBZUHFpaXFHVzlPMXBDZXRfVEp5NDJobElkSWRn?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjR2RHWkFVMktKc3NGdlU0ZEdCOW5OOHc3eEpzRGFHc1oyT2lJOFZiYkx5X183eVVkUC1TcnR3WTlYVTFVNHlnU3NGSzgwV1BnY0tVemh4TWJaNWZvb01CenZUSGw2UExNWVF4WjBoZHlaT1NfWTlMTHIzYktsV0U?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WdWpyUUF0Z2hpVGtHZU13blJlcURMX3ZHaEE4ODZvSHJxeFRpWDBWdjJPSnJWWUUzX1NyYlllMnVLcUFEb0Mza2JYSjdyUEphbGdCVF9pZzBzOUd1QnA0dDUyMUtZLTQwLXJ2SVF4WGZFSEQwcmVxY2l3?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yMmV3TkNxS1JBbU9ZaHhMZmdKZ3NwYkIyOU1pTVR2SVp1cGNheXpoVU9XV1pPSHYtWHlVWUJnYTA4UEdZdGM4RmZhd0huNXA0RXEtZGdQS29OVE5zaGJKRU1ZeW1NMkh0ekdRYk9PX25YeFVSeE1BdWJR?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wUjAyRVhfMkVWRnlwaG9HTnJQdnBWdEtreV8zV1haTVRZallwTGVrM19RTExpMlIzbmpVRThzaWJjMDFaaHluSmJKV05wTE9uZ2NUX2dSQVVUdmtrMmRyZEJFRjlPUG5PSEZPaEg0U2hMYWtMSGlN?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUS2ZMemNrTzM5VHRZLWF2cVRNbzVWTEJYSTNvbEp6cVRkcTdPMlJmbEZQVUd0TU12eTdJMnF6WU51RThMdUlXWEg0di1veURtZ3pkWnBDN19CdmhYenFvVU5JTnlMNVRJdXZHcmE0SjVTOGc0YU5rd3RB?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sR0JvWmllcFkydDFlQmMzaHdGRmYtOWhheXA2NXBnUU9NdUhlSFhGVTFUa2E5V21iaDFWdGNiTGZvOWUzZ1JmYUZjTXVWdkFiREdCc3FKcThFRXNUd0lsTlNTWlYyTUw4TFhQQ2dZR2pRT0lETkpnR3VCOA?oc=5"
+        },
+        {
+          "outlet": "Steelers.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91MHFUWHl3VWVDSmhhM0s3RFl0NTNYY0Q0NGdBOFNHeGxhMXZxamY5ZHI0cFc1Nkk1T0RBdVBHOWhYdGxzeVJ4NWRoRVFteFdJTFhiRzFsM3NPMmIxdzNFdkhaS0V3bUNZZ2c?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBadlU1NFRaeTBhTnZJNFVSTlJNYjVDeFprd3ZCYXMzb1V5NjRkeWZVeG1sZE9mUlpjMDQ2ejJobHZzak9JdW9VX0M0WVk0V0pUaFJPSEp2N2Zndms3OURkN0ZDRzkxbnlQZzMzRFBtQS16ZW9yQTJiOThB?oc=5"
+        },
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYckNaQXB3MEpIMTdfMzU4N3o4UDhCa1VsSXdwWkxBU0dCVDdHZ1puc0ZYNlkyRjBuc1N4ZFdxUmVfQU9VQXJlblVYTzBUTmJrZ2lIbzNJN2hJVmNYc3hOTTh4OFpOd3JrRU1wdnYzb0VBMlczTHc?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3Away13dy1MRTBiSmJBOVVMVF9uTmVlYXNjbWc1TWtGcC1jNlJUcTh4QmN0dGxJMFh5cXAwZ3E4WDZZSkp3Q2k4TmhHbndqLUtESkgwd2docWxaa3BwbEg0T09raW1ueVN0cDVPVThEV0EtdXJpOGR4Q1pvRHE0ejdHZkM3eVQ0?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGozZHZxMXh6V0pHTHZNZ05aemJLcUZueC1DaHZ4X0lqRmtQckRfT25GT0h0RE5JZG1NVjdHa0ZJYVUzN3NJazU3MkUxOXFiSFNqRGFObDRWNWNtYTlmRGJ4dnMtSnR0SWpCR2NDZld5bkFmeVRKbmtWeTB3WHdHV3kwMHkzMlph?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFpSblN0N2w1UnhiYzBOc1o3Qmw0ZUtEZ3plNkRzM210ejJqSWdPeExWTVdrLThNYlAzcURPOVBXUmtLQWZwZnhCZ1JTdzZCcnp5aWNXQk1vd3ljUmNXNno2ZDVQVXlKSFJrMHExSElkS0pZR19aVlRjYkxfSldyb29OU3JtSEsz?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dKTkxJWjl0Q2t6czdrOVAwclhqOXpRU3ZfakZTZDdIdTA0amZMLU5WWUhKWUtoSTRjTl9qdUh0UzIxVU5BaVo2V191Tlp3dzJCMFJqUEM3RXR5WThrM2FpY1NNNnpqWGhEOVBEX1VzNlRCeGJPdTNIV2ZDNWxXVURwcDB1VzBQ?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSURqRmhOSmR2TURMS2l6Rmk5VmxpUUhVd0lWazdYV0JMS0kzVEwzZ0RrWXpMRTM3SGRDUUw5UXlyNmpvV1ozcmlpOXFSdGNJZjdyYzF0ZUVhN3ZDTlNQUzJKRWxNcTlid3EwbkFXcF94NXpEVDlEY1dtRllfb0lwQXNVQW1jVXB1?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZERTLUpoU2ZrX3E0T1psSjFKMFpkMUVCVnFtY0YtVnFHVlFRa013cUh4Yks3Z0hzU29xTDEtX0x0dS1sRkkzTGJZQi16YzVLNUxJX1ZoYUxzLWNiWExIMFhMREtCY0dDQVU2MnpFOW5GNzhvVmpHSm1ZSWFZM2VNT2pVVGhzdHZ1?oc=5"
+        },
+        {
+          "outlet": "NBA.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd29qRUpjMWxuYVdyVmVvbmstd1Q0bHNOME1kWmFWYnFIZG43SVdVc0lqM1RnWEgyTXhxa1BYY2F3dkhpd0FOVXl0U3JqUkVnVDM4T1NhS2dxQmwySUNYazgwM3FLTkZzRi1QMnNRX1BmbFR5V3dMaHd1WXZmVHNmcnFXSElmbTRs?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 04:21 AM IST",
-      "brief": "What the transfer portal costs now: Position-by-position ranges as rosters threaten to hit $70 million in 2027. Covered by ESPN and CBS Sports.",
-      "image": "images/what-the-transfer-portal-costs-now-position-by-position-rang.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "NFL Network's Bucky Brooks' Denver Broncos vs. New England Patriots game preview. Covered by 3 outlets, including NFL.com and Steelers.com.",
+      "image": "images/nfl-network-s-bucky-brooks-denver-broncos-vs-new-england-pat.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "did-dak-get-robbed-let-s-pick-the-16-biggest-pro-bowl-snubs-",
@@ -584,6 +731,11 @@
         {
           "outlet": "Premier League",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYXFJZnpkRmQ1MC1pNXVWN2poYXVtb1B2YlZLazlURHNJVndkbjNPTzlTeTR3dXE5cDFfc2RhaGg3QktwVjdxN0lVRnk0bGZ4TVRBbGFtS3ppSG02b3BhQWlkTmdpZU43WDZTNE5CTGJ1TVZ1WkxRRFprT0pYSVdXSVBvZUZkZU43d1B3U2tNU3A?oc=5"
+        },
+        {
+          "outlet": "Premier League",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkVhWTVJRlJ2NVJ0THlvSS12ZG5YdmFJU2NYazVIeFFXaGpwWmpVREVYSU5faEwwM2Y2ZlNWOXc0S0tWNnZDbnF6c0N2cUpDYVFXS1VtUlFnbUNCc3RUZHBXeTFKNDNnLWMtTG94X0c3Vk9FSGNxS19oNnFkSFNhOVkxRUhqOWxlTElWVTVkYzVDQzJtQkpwRThicw?oc=5"
         },
         {
@@ -622,19 +774,14 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZUJtT2I0UmlGaTFGVThZbFVhNHJCWjVhaUY3VlFfR3E5azRYRkZSWFd5QnpKMTVPeEV1d1R5TndZMWJmOGRYd0R2eG1EMXRZdGZIQmFIT3JNMTlYM3dZbDZrQWZ1Q2RzZVpJNEpaMVpmVjc5MG5qU3pnbHNwMWFRS2piWkVFYWsyQ1oxTmFKdGxlSFU5VVlF0gGcAUFVX3lxTE1WU0lYZERWYWhiaFU1RFl2enZoLVJFN09LdkV0dEpkRVFTbEE1T3k3MEI3OTFLOTRod2pabWJOaUczZmtJZmJVZm5YQUJtbUp3bTc3eHFkek1SNHJFblcwcEZlNThRUnpkNEE5aFptd0laWHdmcGNhYkhzUEJiX3JESzUxRTdvNEhZMnpBSHZuN1RSWHRJNWt2MFZDdQ?oc=5"
         },
         {
-          "outlet": "Premier League",
+          "outlet": "The Guardian",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BREpfT3NLV0tSMlJjelJ4ZFB6LVdXTlVvQ0YtaWo0R2dhNlp4ZzA2WmVWQ2FoUS1PZl80ZXZCY2J5OXBTcXd5dzJyN2EzTEw5OWZjM21sMjE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5"
         },
         {
           "outlet": "Premier League",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVlEWDNDSzZtMFI0WlR0QlpyQXg5bFd1bEluX2RiY1pxdHg1RGtSOVpVZGhMakZIRXFNb1FVUkpwakdIb2tDTkV5N0tUY3V5NDZqQW5GNWVWWG5ITXczUjJwTHMwbzYwWDZzY3AxRDVXUEZrbUM2OEZVWDVyclVhYWNENlVnZGdXd0pGNU9xNTU?oc=5"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5"
         },
         {
           "outlet": "BBC Sport",
@@ -647,51 +794,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 04:14 AM IST",
       "brief": "January transfer window 2027: what every Premier League club wants. Covered by 7 outlets, including Premier League and Fantasy Premier League.",
-      "image_credit": "BBC Sport",
       "image": "images/january-transfer-window-2027-what-every-premier-league-club-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "falcons-release-2025-first-rounder-james-pearce-jr-after-pra",
-      "headline": "Falcons release 2025 first-rounder James Pearce Jr. after practice fight with Za'Darius Smith - NFL.com",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU5qMmpFVkM0Q0YtSTlNa2VSSXluMjZldWdQS1B5ZXdmWDFWUE1tWW1QSF80Q1otTTFuSTRNZTVxbzAtel9ZSVlTbDdDbDhLdHhWV3E4Rld4czdQWW9sbWg3UzYyU0ZURnRBQ0x2Sk5XeldmOHdSUmNVcHNOTWYwMHZkNA?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights"
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdExDbEtOSjZ3N3NGakVfRTRhTVdaekZsSk1KS1BOLVpvY2U2S3ZGb09tWUY0NEFmVFJPcHJlcmhxRkxadDJ4U0RvOUtOLU9hN3V1X0VGQkhzVHNuY09sQVVVUXdJbjdnX1pVQ0VfeXE3aXgxTmUyYTFtSHppUlRJTE93RmducUNJNnAtcnRacllDZXNmc1ViemFSTU9RNXB0cjIxRm1IYlpQY0hKQkRJUUxOdnhOeXFoY1VJUC02V04zNTdKRnQwSnk3U2p1UHJEbFBMMnF3?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 04:13 AM IST",
-      "brief": "Falcons release 2025 first-rounder James Pearce Jr. after practice fight with Za'Darius Smith. Covered by 3 outlets, including NFL.com and ESPN.",
-      "image": "images/falcons-release-2025-first-rounder-james-pearce-jr-after-pra.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "image_kind": "photo",
+      "image_credit": "BBC Sport"
     },
     {
       "id": "nfl-news-roundup-vikings-waive-veteran-qb-carson-wentz-nfl-c",
@@ -833,7 +938,8 @@
       "published_at_ist": "01 Jan 2027, 04:00 AM IST",
       "brief": "City of West Hollywood Community Update: Suspect Arrested in Connection with December 18 Assault. Covered by 4 outlets, including City of West Hollywood and MyNewsLA.com.",
       "image": "images/city-of-west-hollywood-community-update-suspect-arrested-in-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "shikaari-season-3-teaser-the-times-of-india",
@@ -988,8 +1094,39 @@
       "image_credit": ""
     },
     {
-      "id": "peter-walker-marlboro-man-and-somerset-soap-opera-actor-dies",
-      "headline": "Peter Walker, Marlboro Man and 'Somerset' soap opera actor, dies at 99 - USA Today",
+      "id": "bbc-new-year-s-eve-2026-steps-and-blue-jools-hootenanny-hogm",
+      "headline": "BBC New Year's Eve 2026 - Steps and Blue, Jools' Hootenanny, Hogmanay, Graham Norton and more ring in 2027 across TV, iPlayer, Radio and Sounds - BBC",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWd4U05VbzJHRmVaOGRyLWpTY1ZXdW9laGdyR05xb0h1X3A3ZjNnMm8yYm9BSzRGT2lPR2x2d2RDNjdNNDFuLTFJM3BORWxiN01CWktZTWJBdkRWdXgzbDJyTHAtcTk2Tmw1YnU1eF95dFg2YjV3UEJURXh3eHBoWHFNU0JabEN2cjFjSWJnUEg1a0U?oc=5"
+        },
+        {
+          "outlet": "TVGuide.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMlFOT1VtM09LZElqWGVXb1c0SHZEcUVkUWRYQUJoeElvQUl3QnJCU2tvaVIxRmcyQW51Nmp4WEFUc1dDbVVnU20tOTdra1FvTUxNYmliVU5TM3c5NHVVM0ZlM19OWTlhWHhiSUtUSmhRV3BHVmt6czdfNkpETnp4cVphbkN0LVh3aWhSeVZTUTZyOXZESGVhS0VMVW5UaFgyVFZDSm5PYnV1ZHFlaWNQN1R1bmQ5MU1XdXp2WG5hMS04eVB2Y05YWTAtX3BjTU5lcEE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 03:30 AM IST",
+      "brief": "BBC New Year's Eve 2026 - Steps and Blue, Jools' Hootenanny, Hogmanay, Graham Norton and more ring in 2027 across TV, iPlayer, Radio and Sounds. Covered by BBC and TVGuide.co.uk.",
+      "image": "images/bbc-new-year-s-eve-2026-steps-and-blue-jools-hootenanny-hogm.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "stuart-pollok-producer-on-one-of-the-hollywood-ten-and-a-qui",
+      "headline": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63 - The Hollywood Reporter",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -1000,27 +1137,90 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "USA Today",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFFNZlV5R1pMVEprZ0ZXdWRxdjZlQ19uS0d6eGF2NkhESFM4MURmUDl2bGR2SGJ4dEJiUEFFODhyZUpMRGlESUNnTUhHNC1sV2J0cHgtYjVPUkpYWXpJWnp1REVpNGRuUGJnXzI3ZXpmUTlMa183WWhfYmJsYjBkLUpBcFNlVk03R19vZkZFaU11M1hBdUlKQ04xVjZfWDNZWkNHeDVMRHpGRmF2eWtZQ2FlWEl0LWx2elVPbUdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81cFJkTGFMTG1hUEJLSG5rSVpvaWVZbkxxdEpqekNJRFVCdHg4eUE1Mjl2MUZoLXhGSjRqY3Q3c3ZKZE9CUjVabFZfb2FMOTB5MnJONVBKS21JcGNweENndUJXRVlQM3ZjY2c?oc=5"
         },
         {
-          "outlet": "Variety",
+          "outlet": "The Hollywood Reporter",
           "type": "news",
-          "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTU04eFJVUDV2SzloRUhjSmpzbFJTbEpOYmJOMlEyM2JhUnJBNExNNHVESFRmSGVXM0FMZkg5SVRnNWRLM3RSSm5Xb3RDOVZtNmprVnNMS2NZT1FtOWE0SHlyUTJsR1hPSWFETkFJdm9zTmNsbkp4cmxlVnFjOUNmNG5IMzZRQUpNMkhWaXJPQl9USExpZldjeDNTRlA5RC14TElSaEpQckhyNFh2NlRr?oc=5"
         },
         {
-          "outlet": "Deadline",
+          "outlet": "Hollywood Reporter",
           "type": "news",
-          "url": "https://deadline.com/2026/12/peter-walker-dead-1237260744/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 03:31 AM IST",
-      "brief": "Peter Walker, Marlboro Man and 'Somerset' soap opera actor, dies at 99. Covered by 3 outlets, including USA Today and Variety.",
-      "image": "images/peter-walker-marlboro-man-and-somerset-soap-opera-actor-dies.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 03:14 AM IST",
+      "brief": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63. Covered by 3 outlets, including IMDb and The Hollywood Reporter.",
+      "image": "images/stuart-pollok-producer-on-one-of-the-hollywood-ten-and-a-qui.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "new-orleans-native-lil-wayne-to-be-honored-with-hollywood-wa",
+      "headline": "New Orleans native Lil Wayne to be honored with Hollywood Walk of Fame star - WBRZ",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WBRZ",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEY0YUhnVzZpZ0gtUVFPeGlodGRqWk1nVGNRRU0xR1Z5SFdCWjNPQmJ5RmpRVXhqRWthSVk3YnUwMFR4WVk4V3QtN2tjZXZRaTRIMjU2Z1V3RFN6N0IyZ3p2ZXB1TmpNenRDbmZRRGtaTnMyTzVIRXFMX1ZEZ2J4S3UzcUM2anZOQjV5MjQ3WTZYaG1nMlBiRXp2S0NHWjNqUEp3Uw?oc=5"
+        },
+        {
+          "outlet": "WGNO",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNFRXFaNm1hTWdSb1ByZUgzcWpKalJiek5waGV0aVRqUDVNc3ktVkZXUDRSVzdsLTdkd1lYYjdWMk8xajZ1dDVQcnA5VWFRV2VGNHhQb2t1QU8tTUNEMWxHNTUtaV82NHYzc0lCUFFHSnJYRXJhQUc4c2ltOVFXaTluYUhETXVaaWtiX2lhbXJCQTg2OHBNUdIBngFBVV95cUxQRWZwejBNZEhNbUtQWm1DX3NEY2xzUnZyRWtPbTVXazZNSFhvTFFXVUdaR19ZU2RpdnExNnBlTVVSRkw0dDVYS1drU2ZTNlZrOXRUY0Q2WXkyWkJWbzdteWEtT1ZJNnR2RXZyQXEzbjJCbm15WWpUUTlWVVVxM3pGTkJocDFBWDVaTXRvUUxwek1rSUlieGlOdEd3STJqUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 02:55 AM IST",
+      "brief": "New Orleans native Lil Wayne to be honored with Hollywood Walk of Fame star. Covered by WBRZ and WGNO.",
+      "image": "images/new-orleans-native-lil-wayne-to-be-honored-with-hollywood-wa.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "hollywood-legend-unveils-plans-for-historic-la-gym-site-with",
+      "headline": "Hollywood legend unveils plans for historic LA gym site — with a nefarious past - New York Post",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "film",
+      "topics": [
+        "film"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVJaeENWc2lfcVVtM2VUNHFDVVJpU0ZnT2kzdElPX1JsZnRFQzcxdC1aaE9ZSEtTTnVWVkNPbDB4N09tSXFnZjVobm85MnYxbVdjR2FWSWZTdGlIbXNwZHF2T3dxZV9JdFlSaVVkWUhGT2hjRW41WWxEeE5FTjRaem5wT0dSalB1VF9nM2UyY2pVN2trSEppRlNtaHU4VVBaNi1xeVlmV1UyMGxCQ1E?oc=5"
+        },
+        {
+          "outlet": "New York Post",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQV9naENNdTVKcHlGeDhHSC1pSXR4S1V1WFBzbU9nZnFCYVFzN0FnUjFYTDhIZGJxX3U0c1hmSGtsLUJ6czJOcThwMkQ3TVlVb3F2UWJTUTdkVmFUell0VXRBRmY0NFlJeGlNZTliMHBCN1dwemRMUXRkS05mOE9Gc3FQOVBIR0NlbkIzZ3lRdG9rYUFrMG1hWVMxNFhBbnV5RGp5WkZJSnc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 02:39 AM IST",
+      "brief": "Hollywood legend unveils plans for historic LA gym site. Covered by Yahoo and New York Post.",
+      "image": "images/hollywood-legend-unveils-plans-for-historic-la-gym-site-with.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -1060,165 +1260,11 @@
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 03:30 AM IST",
+      "published_at_ist": "01 Jan 2027, 02:24 AM IST",
       "brief": "Lana Del Rey Announces 2 Upcoming Albums Stove and You’ve Got a Friend Coming Out the Same Day in 2027. Covered by 4 outlets, including Pitchfork and People.com.",
       "image": "images/lana-del-rey-announces-2-upcoming-albums-stove-and-you-ve-go.jpg",
       "image_kind": "photo",
       "image_credit": "Variety"
-    },
-    {
-      "id": "daniel-farke-leeds-manager-signs-new-contract-until-the-summ",
-      "headline": "Daniel Farke: Leeds manager signs new contract until the summer of 2029 - Sky Sports",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVI1dlRqbWJwUVlMQjhpVk51ZWJBVW5VOUFoeGJsbE5DSVdmTHBRR25xTkFQZXBlTnp5WHRldzJpNzJXU2YwZWRMa1g5b3VudmF4SDVESEJpaXMtT1NzcGVyQ0Z5ci02bzRGcllqTzcxSTRuNnRCbzIweGxUajhIZ2ctdU9vTldsR2FvWWVkb1IyVFpYMGlDSDFOemRvZk95SHlIeVZHUEtubWMwbHVkWmFqcWhJaEtuVGNz?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByOHdaNEQtd2pmQlllcVZhYVhPUjcxSFNaamgzaUdDRVB3US1VZ3pHVnhVRnR4eW5fMm9JUnFpRjY2bGhQN25kbkgtS3RvaU43cGQ0dWFkcHNwSWd2ZEZ0WU5TOXN0bTZL?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 03:01 AM IST",
-      "brief": "Daniel Farke: Leeds manager signs new contract until the summer of 2029. Covered by 3 outlets, including BBC Sport and Sky Sports.",
-      "image": "images/daniel-farke-leeds-manager-signs-new-contract-until-the-summ.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "stuart-pollok-producer-on-one-of-the-hollywood-ten-and-a-qui",
-      "headline": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63 - The Hollywood Reporter",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tWjMtUW1ISXpwOGswb2wtZ2xkaFY3eTlzck8xdkhmR1Y5TVQ4ZkNXQUR2bkpHTTdULXdkOHZIYkFHLVl5c3FZbkt5ZGpQMTJiMEVuRWdRQmpqa1UteHdfU1RJeG1OcThjdWc?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTU04eFJVUDV2SzloRUhjSmpzbFJTbEpOYmJOMlEyM2JhUnJBNExNNHVESFRmSGVXM0FMZkg5SVRnNWRLM3RSSm5Xb3RDOVZtNmprVnNMS2NZT1FtOWE0SHlyUTJsR1hPSWFETkFJdm9zTmNsbkp4cmxlVnFjOUNmNG5IMzZRQUpNMkhWaXJPQl9USExpZldjeDNTRlA5RC14TElSaEpQckhyNFh2NlRr?oc=5"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 03:00 AM IST",
-      "brief": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63. Covered by 3 outlets, including IMDb and The Hollywood Reporter.",
-      "image": "images/stuart-pollok-producer-on-one-of-the-hollywood-ten-and-a-qui.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "lil-wayne-set-to-be-the-first-artist-to-get-his-hollywood-wa",
-      "headline": "Lil Wayne Set To Be The First Artist To Get His Hollywood Walk Of Fame Star In 2027 - https://103weup.com/",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WBRZ",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEY0YUhnVzZpZ0gtUVFPeGlodGRqWk1nVGNRRU0xR1Z5SFdCWjNPQmJ5RmpRVXhqRWthSVk3YnUwMFR4WVk4V3QtN2tjZXZRaTRIMjU2Z1V3RFN6N0IyZ3p2ZXB1TmpNenRDbmZRRGtaTnMyTzVIRXFMX1ZEZ2J4S3UzcUM2anZOQjV5MjQ3WTZYaG1nMlBiRXp2S0NHWjNqUEp3Uw?oc=5"
-        },
-        {
-          "outlet": "WGNO",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNFRXFaNm1hTWdSb1ByZUgzcWpKalJiek5waGV0aVRqUDVNc3ktVkZXUDRSVzdsLTdkd1lYYjdWMk8xajZ1dDVQcnA5VWFRV2VGNHhQb2t1QU8tTUNEMWxHNTUtaV82NHYzc0lCUFFHSnJYRXJhQUc4c2ltOVFXaTluYUhETXVaaWtiX2lhbXJCQTg2OHBNUdIBngFBVV95cUxQRWZwejBNZEhNbUtQWm1DX3NEY2xzUnZyRWtPbTVXazZNSFhvTFFXVUdaR19ZU2RpdnExNnBlTVVSRkw0dDVYS1drU2ZTNlZrOXRUY0Q2WXkyWkJWbzdteWEtT1ZJNnR2RXZyQXEzbjJCbm15WWpUUTlWVVVxM3pGTkJocDFBWDVaTXRvUUxwek1rSUlieGlOdEd3STJqUQ?oc=5"
-        },
-        {
-          "outlet": "https://103weup.com/",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdTRVck1VaThVWlYzMDlzLW5Sd2pMT1lZTmZUaDNaaDdxQlBlMmFQeFJCMmpRZXJ1SU9tdlhhYURKNEp4aXFRR2wyQUFkcWZGSld0bm9SS2VUVTBpTUJfZkNnTG5FMUVaZ3lKSmsyeFVpVHVhNXJSUDV3VERRU09UbFdLdEhwTW54MzNpMU9PQzRwU2lWUUZmOE50TVhfQV9HOXFRejVUSXJJc1F5WE53MnhjNG9fUQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 02:55 AM IST",
-      "brief": "Lil Wayne Set To Be The First Artist To Get His Hollywood Walk Of Fame Star In 2027 - https://103weup.com/. Covered by 3 outlets, including WBRZ and WGNO.",
-      "image": "images/lil-wayne-set-to-be-the-first-artist-to-get-his-hollywood-wa.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "hollywood-legend-unveils-plans-for-historic-la-gym-site-with",
-      "headline": "Hollywood legend unveils plans for historic LA gym site — with a nefarious past - New York Post",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVJaeENWc2lfcVVtM2VUNHFDVVJpU0ZnT2kzdElPX1JsZnRFQzcxdC1aaE9ZSEtTTnVWVkNPbDB4N09tSXFnZjVobm85MnYxbVdjR2FWSWZTdGlIbXNwZHF2T3dxZV9JdFlSaVVkWUhGT2hjRW41WWxEeE5FTjRaem5wT0dSalB1VF9nM2UyY2pVN2trSEppRlNtaHU4VVBaNi1xeVlmV1UyMGxCQ1E?oc=5"
-        },
-        {
-          "outlet": "New York Post",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQV9naENNdTVKcHlGeDhHSC1pSXR4S1V1WFBzbU9nZnFCYVFzN0FnUjFYTDhIZGJxX3U0c1hmSGtsLUJ6czJOcThwMkQ3TVlVb3F2UWJTUTdkVmFUell0VXRBRmY0NFlJeGlNZTliMHBCN1dwemRMUXRkS05mOE9Gc3FQOVBIR0NlbkIzZ3lRdG9rYUFrMG1hWVMxNFhBbnV5RGp5WkZJSnc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 02:39 AM IST",
-      "brief": "Hollywood legend unveils plans for historic LA gym site. Covered by Yahoo and New York Post.",
-      "image": "images/hollywood-legend-unveils-plans-for-historic-la-gym-site-with.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "arsenal-ready-to-rival-chelsea-for-100m-scott-amid-lewis-ske",
@@ -1251,6 +1297,57 @@
       "image": "images/arsenal-ready-to-rival-chelsea-for-100m-scott-amid-lewis-ske.jpg",
       "image_kind": "photo",
       "image_credit": "BBC Sport"
+    },
+    {
+      "id": "max-dowman-arsenal-midfielder-signs-first-professional-contr",
+      "headline": "Max Dowman: Arsenal midfielder signs first professional contract with Gunners after turning 17 - Sky Sports",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRWprSG5kRDBIV3ZQX1RIR0FFT0doNFZKbW1MVlpoNVZ2Y0MwaGFDbmFDTDFHVDJ4b0JveURlMXE3NXdaNjJhaUZscVZqM2g3WlFXeUN4Yk55Z2RFUnJ0YVAtSXNKa2ox?oc=5"
+        },
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTlVXVlhFSUdGbzhJV1NaUEh5dnkwS2tRRWh5bks5T3loaV9qQVlsenJYNEtWMGJ3XzhQS1dzaHN0RWREcEtUUklaVlVjSklRc1lZSTk1am5ydjJ5T184OHBlQ2pqTmFoaUlLVU5NLUZVNVFpdDBObEowSEVaUy1Yc29VX2RmT05HYUlaNDRqaERycHRBOXE3b2JuYjE5NTZ4UEtWaFZmaEpIRVBRUlZFc0xwRllEZ0pIQ2wwYUZlWmhvMk5kN0FNQ29WaElxZUZNcnBaR2tBYmgwUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 02:06 AM IST",
+      "brief": "Max Dowman: Arsenal midfielder signs first professional contract with Gunners after turning 17. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "image": "images/max-dowman-arsenal-midfielder-signs-first-professional-contr.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "new-video-games-and-industry-trends-to-watch-in-2027",
@@ -1290,8 +1387,8 @@
       "image_credit": ""
     },
     {
-      "id": "a24-buys-movie-theater-in-los-angeles-the-hollywood-reporter",
-      "headline": "A24 Buys Movie Theater In Los Angeles - The Hollywood Reporter",
+      "id": "hollywood-holiday-2026-fox-11-los-angeles",
+      "headline": "Hollywood Holiday 2026 - FOX 11 Los Angeles",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -1301,11 +1398,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFJDM0REY2UyTEp0V3ZpQVVjcWlKdzRWMERiZG9keWs3WlFZZ1V2MHkzazJNME8tWWxES190Z3ZsTHY5eUdWM2xBR3NRb1kyTnlEblNJYmUtSk4tM0otUjlOSW55ZDlXbmdGOWNXbzh4WVFCX2RuMnhVVDRJWlF3MzBIMnZUWHFlaGZJLUlZaGRObm9aR1MyNlBnTmZPTldDSXBweWJtelo4Zw?oc=5"
-        },
         {
           "outlet": "FOX 11 Los Angeles",
           "type": "news",
@@ -1317,13 +1409,13 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44S2FFeV9FLXJQSDNRbTdfaHdDU3NBeG5IU1hEdWxtVUgzdTJ4SzRXMjMyemxLMGVRcjhscGxWak12dHhLMkk4eFo5YVhVWXdfOFh5X2pBVDYzRFRlS1ZqZzNiUzU1Uzd5b2oxU0NOZnl5UXpaM3lSVFczUQ?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 01:45 AM IST",
-      "brief": "A24 Buys Movie Theater In Los Angeles. Covered by 3 outlets, including The Hollywood Reporter and FOX 11 Los Angeles.",
-      "image": "images/a24-buys-movie-theater-in-los-angeles-the-hollywood-reporter.jpg",
-      "image_kind": "photo"
+      "brief": "Hollywood Holiday 2026 - FOX 11 Los Angeles. Covered by FOX 11 Los Angeles and Yahoo.",
+      "image": "images/hollywood-holiday-2026-fox-11-los-angeles.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "roberto-fernandez-everton-to-open-talks-with-espanyol-strike",
@@ -1359,11 +1451,12 @@
       "published_at_ist": "01 Jan 2027, 01:33 AM IST",
       "brief": "Roberto Fernandez: Everton to open talks with Espanyol striker over move in January. Covered by 3 outlets, including BBC Sport and Sky Sports.",
       "image": "images/roberto-fernandez-everton-to-open-talks-with-espanyol-strike.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
-      "id": "caroline-thompson-who-wrote-edward-scissorhands-the-addams-f",
-      "headline": "Caroline Thompson, Who Wrote ‘Edward Scissorhands,’ ‘The Addams Family,’ and ‘Nightmare Before Christmas,’ Dead at 70 - IndieWire",
+      "id": "peter-walker-marlboro-man-and-somerset-actor-dies-at-99",
+      "headline": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -1374,10 +1467,68 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "IndieWire",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMEZkRVhhMzhVa25EX0RWbFVhU0tpSFdnN1kzTjNSMWl5cW85RXhkbkd2elhRZERGTkp5VzZaSW01Vm1rSllLXzdUeDcxOWlJYTZaRFU2TWRySWpWYTZXaTN3cjIydFZtMWFVVjhaN2gxYVA4aHA4Q2NlVm14RnBXbjNRU21uZVFZZ01ieUVRYVBmVTJSTXFPeTlPZ1IwaFE?oc=5"
+          "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/"
         },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/peter-walker-dead-1237260744/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 01:10 AM IST",
+      "brief": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/peter-walker-marlboro-man-and-somerset-actor-dies-at-99.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "nfl-playoff-picture-2026-updated-afc-and-nfc-standings-brack",
+      "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17 - NBC Sports",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NFL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzN3OEEta1h5ekVzNTlMWHI1bkRqbVFBelc0V1BNR3NRVm9jaXFCVW52ZUlPb0gxSXBSVUs1THhWdlJpYUs2d2txdDNzLUtta1ZCMV94Wm5fRUlXU0FIQmJXY2ZPQWpGSG00cEdRb0l6NVFPRmJVU19iLUlHa3g4aDRteW1PYUVwSHJmZUJlcVg1SzlZMXRkZ1VWeVhLY0ViWVhtNklVNDJ2Zw?oc=5"
+        },
+        {
+          "outlet": "NBC Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQamZBMlRlUnRzcEVraWpXMS0xbUVNbVBWU0hhTDA1UkM3VE8ycng5OW5MamFIaTlNRTc3VE1TcGpKWF9kaG51b2NzNXZBZlQ4UHJEeTlaWXRFVWVpYnVEdjV1RGMxM3g0d1ZMeVFaaWJWTi04MUtHUkJic0pqTWx6VjRNdWxzMV9QVDlpZGstOEt2RVM5YUUyN2FNVkhnZXl0ekxaVmwyTzRqdV90WlNiNWQ5YnlsdGRNVjBsVmlSRFN6VVpuREp1ZlBwY2VYMnFhc2QzdEpmcGY0OFM3cnpfN2NR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 01:06 AM IST",
+      "brief": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17. Covered by NFL.com and NBC Sports.",
+      "image": "images/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-brack.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "caroline-thompson-nightmare-before-christmas-and-edward-scis",
+      "headline": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
           "outlet": "Variety",
           "type": "news",
@@ -1389,48 +1540,13 @@
           "url": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 12:33 AM IST",
-      "brief": "Caroline Thompson, Who Wrote ‘Edward Scissorhands,’ ‘The Addams Family,’ and ‘Nightmare Before Christmas,’ Dead at 70. Covered by 3 outlets, including IndieWire and Variety.",
-      "image": "images/caroline-thompson-who-wrote-edward-scissorhands-the-addams-f.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "oakberry-founder-georgios-frangulis-just-paid-7-6-million-fo",
-      "headline": "Oakberry Founder Georgios Frangulis Just Paid $7.6 Million for a Contemporary House in L.A. - Robb Report",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Robb Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXU3cVI2LTFQajYzQmZzTkRhOGtCQkItcG5pcXI2R29mc1JObWxFck5iTHk1NkpnVUhtcTlXb0FvOHdtSzJhcFVWc19zMjRvX1p3YmFJSEFLcXBWQnlBSXVmZUNUTUhNYWNuUTRyMS1RdDlMaXU5M0pwVWI3aDFwOV9YSzNoVllzZm41SzdZa1ZKdkV2Mmo2a0xhVjBQbm1U?oc=5"
-        },
-        {
-          "outlet": "Robb Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnlBRUhDRDM1eWw4N0M3YkM4c0xvTUh6QnktbmN6RTJlQ1FyeEZGWGg2eFhoZlBJMi1YYUhxN2ZmWEpSaDBDQTBoY0h3SDFOM0F3cE5ZakZMZkU4QTNlWWpMOFg4QW90TVY2d1NvUzFWaXZLRVo0LVBQWmhpSURHOUpjNnAwSXVvU3VNRGZ6VlFUZnNzTHpzSFFwLXBGYnVZT0pn?oc=5"
-        },
-        {
-          "outlet": "Yahoo Lifestyle Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1lIb3FTdlNqSzNzMkhabTVqbTdpeHhvTk8zSGFadGg5TU9Pb3VNT3hCVnEwQTNSX25oamxlUW0tR2I4OUktY2xkbE9JUV80Q2tVc04tams4OW80WW9vY2taS042ejJaSlIwR1NFXzdfLUZqZHRkUU5Vbm4wREwwaTJna3BfUjdvenc?oc=5"
-        }
-      ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:30 AM IST",
-      "brief": "Oakberry Founder Georgios Frangulis Just Paid $7.6 Million for a Contemporary House in L.A. Covered by Robb Report and Yahoo Lifestyle Singapore.",
-      "image": "images/oakberry-founder-georgios-frangulis-just-paid-7-6-million-fo.jpg",
+      "published_at_ist": "01 Jan 2027, 12:33 AM IST",
+      "brief": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/caroline-thompson-nightmare-before-christmas-and-edward-scis.jpg",
       "image_kind": "photo"
     },
     {
@@ -1462,7 +1578,8 @@
       "published_at_ist": "01 Jan 2027, 12:30 AM IST",
       "brief": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Cavaliers. Covered by Yahoo and NBA.com.",
       "image": "images/game-preview-5-things-you-should-know-about-clippers-vs-cava.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "king-s-new-year-s-honours-list-lando-norris-and-jonny-bairst",
@@ -1607,69 +1724,6 @@
       "image_credit": "Hollywood Reporter"
     },
     {
-      "id": "sandra-bullock-shares-rare-throwback-photos-and-videos-of-he",
-      "headline": "Sandra Bullock Shares Rare Throwback Photos and Videos of Her Son Louis in Touching Tribute for His 17th Birthday - People.com",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Entertainment Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV2hsSXdWeU1EUGQxeDQxdWUzZE5nVlVxblJ4c0ZwZUp2NEZZTUVoZWJDTlVHMi1kaEtrcDdIMjF3eDJ2LVVWYjE0VFpYZzdVVy1qU09GU1JYeUowOTBCZGNoRmotd2h1d1E4VG9la3k4YkNnb3I4V3poTDVuUkk?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPam13TzBuQ1Qzc255ODVmYzRPZDdSRzdfTHBiSVRkdTlQNzhzSEVGbHFINnFGeXU4RDI4anlOczNqTkc5Q2MzcWt2MmFjaVJpMWc5WXdlYzRvUmRDZm1FRWgxSFY4MjhHOG5BMG10NVJUeEtTT0NFSTlGa0NOdWxCZHdtN3RESGVlZS1lQW13ZFVYM2hlWXRWM0xn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:02 AM IST",
-      "brief": "Sandra Bullock Shares Rare Throwback Photos and Videos of Her Son Louis in Touching Tribute for His 17th Birthday. Covered by Entertainment Weekly and People.com.",
-      "image": "images/sandra-bullock-shares-rare-throwback-photos-and-videos-of-he.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-br",
-      "headline": "Sydney Sweeney sends red-hot message to boyfriend Scooter Braun in stunning lingerie shoot - Yahoo",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Big Lead",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFJxY1I0QzVvTzRDcHVlOUdWX2xXQTVmeC1jTzlhS1FYRm1weVdoT1RMak8zLW8wSVpJZmlKTlpkN0tKcjBFTHVWdVJVSWcwMXV6dWFXVFlESy1OVGpmNGdlSmJZQXhLaUZZQlBfTWJSdi1wMklUbjZqMjlWNzRhMnpSVlR6ZGg4WHFYZA?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2c5NDBkekpOSFhtOGJzY2JWT0ZLOEF1U1NTcVIwWE5Jd3NXSUQ0WE96TklEN184V18yZkZiS3BpVHF1bVpKREFpSDRKbUt4UWdQUTVTN25PTGNZTzRKMURnLW52UVBsSXo0MVdPeEduclBvalZBT1FPbzNDWkZ0d1FpTlZpWW9NemNZM09CQ2w1cUF0dkR5TWNwYkZPcDA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 10:55 PM IST",
-      "brief": "Sydney Sweeney sends red-hot message to boyfriend Scooter Braun in stunning lingerie shoot. Covered by The Big Lead and Yahoo.",
-      "image": "images/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-br.jpg",
-      "image_kind": "placeholder"
-    },
-    {
       "id": "bbc-and-channel-4-set-new-years-eve-2026-tv-lineup-beritajej",
       "headline": "BBC and Channel 4 Set New Years Eve 2026 TV Lineup - BeritaJejaring.co.id",
       "summary": "",
@@ -1776,43 +1830,6 @@
       "image_credit": ""
     },
     {
-      "id": "nyc-gay-bar-apologizes-after-showing-harry-potter-series-say",
-      "headline": "NYC gay bar apologizes after showing ‘Harry Potter’ series, says staff received death threats - NBC News",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlRNQVNPcDhRbkhfVmNPZkZpZ0FGeG5IR29xV1BtNndTZlFhS2lXekRmS3dQTXhGUkpyZTZhOTlDYU5pTDVaT3hUaU9LV3Q1Q1pVbVlneE14czNINHRrZ2o4Y1FKczktQ19jZ2U1QU83QzY5RXJ0YUtXNmNDSDN3SlFRd3ZKLS1ueGtreS1TakxNZ2lZbUUtelNGTE9LUHk1ODdzM29R?oc=5"
-        },
-        {
-          "outlet": "NBC News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMV9VMUVSTFJJSWN1bkJGR1QxR3ZmNXQ5V1NCUFdwcVNENlJjbno4Q3ZlNWhTZnBKdGNFQlR4UmV3UGg4dFA1SjhTMXJ3VklNS0t4RVJ0ZXVCS3VKSmNkaHhtalZLb0FHRDBoWUJoSHhBMU1LdTd1V3MtOWZzeVIzbnhjUjNfN3RZSHBjSGZwektFdEFMb1JVUHdtR3haOEthYXd2VjlFSkJfV2l6YldxSzBTWGFwWjdlZlUyT2dpOWlWUm9PWldxZzBBblRMZw?oc=5"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 09:03 PM IST",
-      "brief": "NYC gay bar apologizes after showing ‘Harry Potter’ series, says staff received death threats. Covered by 3 outlets, including Fox News and NBC News.",
-      "image": "images/nyc-gay-bar-apologizes-after-showing-harry-potter-series-say.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Entertainment & Arts"
-    },
-    {
       "id": "the-traitors-2027-full-2027-episode-schedule-and-start-date-",
       "headline": "The Traitors 2027: Full 2027 episode schedule and start date - The Independent",
       "summary": "",
@@ -1877,6 +1894,38 @@
       "image_credit": ""
     },
     {
+      "id": "kobbie-mainoo-manchester-united-players-have-clicked-with-ma",
+      "headline": "Kobbie Mainoo: Manchester United players have 'clicked' with Mauricio Pochettino - The National",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The National",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbXpfQnp5MFF0ZWgyV3BoZGVkR3NOdmJTeVFVVmJvYTVMY2JUcHdOeTZaUTVnRFA4X2ZtZDNXb1lfSy1DVGdIVW9SVHZzcTZTd1gtd1BIM29YTjE5U0lwLUZUUEFUYlZDd2ZQbTVrcWJXMmNvZlJETVNhb2w5eGFhSWJSSXVJVkxPUUI0dVdFWkNJSVk5Q3hIeGRweWZmU002YkFJbTh4ZHp1R1Rnd1JwWjNRcjdtejI2TGNFTlR1cFFwQXA5NTF5LWVWMFpxaU95VkhzcTZWUjFvMmhxN2FzOA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 05:31 PM IST",
+      "brief": "Kobbie Mainoo: Manchester United players have 'clicked' with Mauricio Pochettino. Covered by BBC Sport and The National.",
+      "image_credit": "BBC Sport",
+      "image": "images/kobbie-mainoo-manchester-united-players-have-clicked-with-ma.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "most-shocking-celebrity-splits-of-2026-from-strictly-curse-a",
       "headline": "Most shocking celebrity splits of 2026... from Strictly curse and police riddle to star's 'heavy heart' confession - The Irish Sun",
       "summary": "",
@@ -1910,7 +1959,8 @@
       "published_at_ist": "31 Dec 2026, 05:06 PM IST",
       "brief": "Most shocking celebrity splits of 2026... from Strictly curse and police riddle to star's 'heavy heart' confession. Covered by The Sun and The Irish Sun.",
       "image": "images/most-shocking-celebrity-splits-of-2026-from-strictly-curse-a.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "strictly-no-intention-to-leave-show-ballas-bristol-post-news",
@@ -1941,7 +1991,8 @@
       "published_at_ist": "31 Dec 2026, 04:31 PM IST",
       "brief": "Strictly no intention to leave show. Covered by RTE.ie and Magzter.",
       "image": "images/strictly-no-intention-to-leave-show-ballas-bristol-post-news.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "mikel-arteta-explains-why-myles-lewis-skelly-keeps-missing-o",
@@ -2041,7 +2092,8 @@
       "published_at_ist": "31 Dec 2026, 01:08 PM IST",
       "brief": "Meghan Markle torn apart with eight words by Strictly legend after show snub. Covered by AOL.com and Daily Express.",
       "image": "images/meghan-markle-torn-apart-with-eight-words-by-strictly-legend.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "doctor-foster-season-3-release-schedule-when-suranne-jones-s",
@@ -2074,6 +2126,37 @@
       "image": "images/doctor-foster-season-3-release-schedule-when-suranne-jones-s.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "susan-boyle-there-s-more-to-come-i-want-to-sing-the-james-bo",
+      "headline": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme' - BBC",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wR2Fqc21maGwwRlRiN1c3RC1wVjQ4YzYzcHJXMHNERVpLajFXckV6cjFfRzZORTl6aDF4eHRGay1ZM2wtZ0tyT3Y1ZDBTOVlPSDdqQ2swMGpueW8?oc=5"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 11:33 AM IST",
+      "brief": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'. Covered by BBC and BBC Entertainment & Arts.",
+      "image": "images/susan-boyle-there-s-more-to-come-i-want-to-sing-the-james-bo.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "the-traitors-uk-returns-january-1-as-peacock-expands-its-jan",
@@ -2168,7 +2251,8 @@
       "published_at_ist": "30 Dec 2026, 05:27 PM IST",
       "brief": "Emma Watson completes Oxford Uni master's degree. Covered by BBC and BBC Entertainment & Arts.",
       "image": "images/emma-watson-completes-oxford-uni-master-s-degree-bbc.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
