@@ -1,8 +1,11 @@
 {
-  "generated_at": "2027-01-01 15:46 UTC",
-  "feeds_ok": 22,
+  "generated_at": "2027-01-01 16:16 UTC",
+  "feeds_ok": 19,
   "feeds_failed": [
-    "Google News — UK TV"
+    "Google News — Hollywood",
+    "NFL",
+    "NBA",
+    "Premier League"
   ],
   "feed_health": [
     {
@@ -10,8 +13,8 @@
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:12 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "01 Jan 2027, 09:13 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -19,120 +22,12 @@
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:12 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "01 Jan 2027, 08:14 PM IST",
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — Hollywood",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:40 PM IST",
-      "newest_age_hours": 0.6,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK celebrity",
-      "ok": true,
-      "items": 51,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:37 PM IST",
-      "newest_age_hours": 2.6,
-      "error": null
-    },
-    {
-      "feed": "Variety",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:30 PM IST",
-      "newest_age_hours": 2.8,
-      "error": null
-    },
-    {
-      "feed": "Deadline",
-      "ok": true,
-      "items": 12,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:00 PM IST",
-      "newest_age_hours": 1.3,
-      "error": null
-    },
-    {
-      "feed": "Hollywood Reporter",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:00 PM IST",
-      "newest_age_hours": 0.3,
-      "error": null
-    },
-    {
-      "feed": "BBC Entertainment & Arts",
-      "ok": true,
-      "items": 24,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 02:52 PM IST",
-      "newest_age_hours": 6.4,
-      "error": null
-    },
-    {
-      "feed": "Sky News Entertainment",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:00 AM IST",
-      "newest_age_hours": 41.3,
-      "error": null
-    },
-    {
-      "feed": "People",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 1.8,
-      "error": null
-    },
-    {
-      "feed": "Entertainment Tonight",
-      "ok": true,
-      "items": 1,
-      "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 89.5,
-      "error": null
-    },
-    {
-      "feed": "Billboard",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:30 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
-    },
-    {
-      "feed": "Rolling Stone",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:54 PM IST",
-      "newest_age_hours": 0.4,
-      "error": null
-    },
-    {
-      "feed": "Google News — Trailers",
-      "ok": true,
-      "items": 77,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:30 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK TV",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -141,39 +36,147 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "feed": "NFL",
+      "feed": "Google News — UK celebrity",
+      "ok": true,
+      "items": 51,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 06:37 PM IST",
+      "newest_age_hours": 3.1,
+      "error": null
+    },
+    {
+      "feed": "Variety",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:45 PM IST",
+      "newest_age_hours": 0.0,
+      "error": null
+    },
+    {
+      "feed": "Deadline",
+      "ok": true,
+      "items": 12,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 08:00 PM IST",
+      "newest_age_hours": 1.8,
+      "error": null
+    },
+    {
+      "feed": "Hollywood Reporter",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:00 PM IST",
+      "newest_age_hours": 0.8,
+      "error": null
+    },
+    {
+      "feed": "BBC Entertainment & Arts",
+      "ok": true,
+      "items": 24,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 02:52 PM IST",
+      "newest_age_hours": 6.9,
+      "error": null
+    },
+    {
+      "feed": "Sky News Entertainment",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "31 Dec 2026, 04:00 AM IST",
+      "newest_age_hours": 41.8,
+      "error": null
+    },
+    {
+      "feed": "People",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:33 PM IST",
-      "newest_age_hours": 4.7,
+      "newest_ist": "01 Jan 2027, 08:03 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
+    },
+    {
+      "feed": "Entertainment Tonight",
+      "ok": true,
+      "items": 1,
+      "undated_dropped": 0,
+      "newest_ist": "29 Dec 2026, 03:44 AM IST",
+      "newest_age_hours": 90.0,
+      "error": null
+    },
+    {
+      "feed": "Billboard",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:43 PM IST",
+      "newest_age_hours": 0.1,
+      "error": null
+    },
+    {
+      "feed": "Rolling Stone",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:22 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
+    },
+    {
+      "feed": "Google News — Trailers",
+      "ok": true,
+      "items": 72,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:18 PM IST",
+      "newest_age_hours": 0.5,
+      "error": null
+    },
+    {
+      "feed": "Google News — UK TV",
+      "ok": true,
+      "items": 100,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:05 PM IST",
+      "newest_age_hours": 0.7,
+      "error": null
+    },
+    {
+      "feed": "NFL",
+      "ok": false,
+      "items": 0,
+      "undated_dropped": 0,
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "NBA",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:55 PM IST",
-      "newest_age_hours": 2.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Premier League",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:02 PM IST",
-      "newest_age_hours": 0.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "BBC Sport",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:14 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "01 Jan 2027, 09:42 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -181,8 +184,8 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:59 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "01 Jan 2027, 09:36 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -190,477 +193,46 @@
       "ok": true,
       "items": 36,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:02 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "01 Jan 2027, 09:24 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Sport",
       "ok": true,
-      "items": 70,
+      "items": 67,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:04 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "01 Jan 2027, 08:27 PM IST",
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — UK Sport",
       "ok": true,
-      "items": 65,
+      "items": 68,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:14 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "01 Jan 2027, 09:36 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 09:16 PM IST",
-  "story_count": 44,
-  "us_count": 24,
-  "uk_count": 16,
+  "generated_at_ist": "01 Jan 2027, 09:46 PM IST",
+  "story_count": 40,
+  "us_count": 18,
+  "uk_count": 18,
   "us_uk_count": 4,
   "category_counts": {
-    "sport": 19,
-    "tv": 5,
-    "film": 10,
-    "celebrity": 8,
-    "music": 2
+    "film": 4,
+    "celebrity": 12,
+    "sport": 14,
+    "tv": 7,
+    "music": 3
   },
   "method": "RSS (Google News US/UK + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "world-darts-championship-2027-live-gary-anderson-vs-ross-smi",
-      "headline": "World Darts Championship 2027 LIVE: Gary Anderson vs Ross Smith in quarter-finals - scores, results & updates - BBC",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QajlNNmplOURDTU0tLVhLaUN5a3FJTERJZzVORmpMbXBfUzdSNlQ3M25Md01JdGpLVjZwV19zSXhPR21lTFFGb3RhbV94VEd6dzdBNmJySmpZaUdlU1dmRXJR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 09:14 PM IST",
-      "brief": "World Darts Championship 2027 LIVE: Gary Anderson vs Ross Smith in quarter-finals - scores, results & updates. Covered by Sky Sports and BBC.",
-      "image": "images/world-darts-championship-2027-live-gary-anderson-vs-ross-smi.jpg",
-      "image_kind": "photo",
-      "image_credit": "Sky Sports"
-    },
-    {
-      "id": "championship-west-ham-lead-bristol-city-bolton-boro-blackbur",
-      "headline": "Championship: West Ham lead Bristol City; Bolton, Boro, Blackburn, QPR, Pompey and Swansea also winning - BBC",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15azFQbDkzX2V1SHI1SXFCQUdyU3p3NlQyREIxQl9jalhXRDVkWmlmejRSbm15UE5nMDJQUTBoY1VVam9tcFJGLVFqNDFESUcxcVdOb0dCZ0xXSEtfNnNUUnR6ZnNmUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 09:10 PM IST",
-      "brief": "Championship: West Ham lead Bristol City; Bolton, Boro, Blackburn, QPR, Pompey and Swansea also winning. Covered by Sky Sports and BBC.",
-      "image": "images/championship-west-ham-lead-bristol-city-bolton-boro-blackbur.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "watch-moises-caicedo-s-player-of-the-matchweek-performance-v",
-      "headline": "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich - Premier League",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWh6WnpBUF9JcWZqczdPSDU5Ym9BUDliemF4bXVKYmM0c05JMnhQanJrOC1VX2NOZHdPb1hYNUJUdDFsQjVGMVpTOF9Zc2FCWGRLTGY3Uzl5ek93VklTTF82UU1FMy1Ed1kzS0U5cVRTYzI1czNtRVlTQWVweXFyTmt4dFVuckIyTFAwU21LRmpGYWI0dFVBXzFpNDNxcEtraWUxYllB?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHdZbHBZWXVleXFTazh3bEY1YjVzX2tDZGJpd21lREVZQURHajh6X2tJc2NyM2wzelRUNkhiYThsTVI0Wm1DVEZOdWlxWnF0bzRzY1RqZExVRExCQTZnYkNwUkNJSHM4T0ZEQVlUa3pHYkZreVpzY3FYcDFmUEJ1M1U4aDJoMmhmMXg1SXZMOVU4MjlORUxJ?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSF9EenFFSUUzUUJFcmVWNFh3OWR1SGVYOTBTenNzc194a3BrSHBIRUpCWGJpWmEzUFViYWRGUGdVaE5acHZEOTQyWXowSzJaNzRaWHkyM29rNGx1WW0wOGR0eXhHTGpjWEpGMUFyRkEwVkcwMi1YVlBkVDFySVRfZUlnbW12dU40US0xQXlNbEJCRXRqTFRIdDFIaw?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXdjUzZIZXNEeklWdWpLRm96cGUxd3FlM3h4ekZ3MEJObTg0SVJZNkEydDFzSXZNRjZCYWpvZHpTcTU0MW1QbzhvMEVFOUJUZG9VUXhScFk5NV9nLVo5MlFqTFBfYmFNOUxfNDlUYThlVWpjSVJJb2NBWUVNTXV3ZFptOFRXWmRRRV9YZWd1dWpHTXNQdnVaTTEtajBjQWp4aHlkSEMzZVhVY3Z1UXhJSWZPSHE?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSm9YQW51ZlY5cmJUYXJ4RVBSNFpqZkFvMFYyZ1hDSW44QXE1UVE2d3NFdEZmeFVUbEUtZXRybUJ4ODl3U1Z3WHV1ZDdZdTVabUlsUk41cmppNWM?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTg1SHY0RG9YNnM4NV81Y0VwaWpodzdnNzE2eS0wRmhlckQ1S203SGZLYnVPeGJqMDFzZGFGZ3M1TllwQUpWcVV4MTk0aEJ5MFFVaEg2cXNYTG5rc1pZdVlUcjlHd3V3MURUeDNwZHUteExrME0wN09JZ3Q5Tzd6ODBldWdIOEhNdmp3NXNpSkJTM0ZKWEc2LWd5cU5kQQ?oc=5"
-        },
-        {
-          "outlet": "Fantasy Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbjFaaGQ4QkRxWWFEUTl4Y2wwZ1daQ0R4NGpfdWk2YTl0eE8zVGxIdElvRnpobFQwTC1xRE8ybHo5czlxZlgyS1FTY3dGaHBhNzU2d1pha1hxeWtSTElid0NJamRRZFcyc0xLbg?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjczVkhYTFJfY3ZHc0NIekxqa3pJSGpTME1Ucm1URzFBajVDczYyMVU0eXlNTE9LWWlPUlJtWWt5ZTVyQmFwMDVPX0dGYURDTnVvM2pWV2hOaVZCM2JGY1dRMVRMSElkMEwtdkpuT3NUajNGOGJrbVQ2X2NYM2RBXw?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcm5CcTNCTTBtb3hsSHFwUkU2YXVmazd2LXlIenVjLW4xb19sd1V3aWZLVFZzVzRpcXhXTGU1TExxTUVBRW9VUlFwcWdrWFRHREttMjZkbFdDVjdIbWZRTXYwOHR5Q1pHSXlwcVZ1Nmx6eDhhaGljdVBId2hLenJiRVBWaGd6bWhELVdyTnJFbzZ3Wlc4SVBfZHVyYVQ1SjVDVGY5dER1ZEpNdlU?oc=5"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGRQS0Jxc196T0F5cnVyai1WNDNHclZJbnI4RDMyVXNiOUpKNnFDLUpGbGtjSzFpNEtlTVk0THlQbEdodkJVLUZrOTFRZTRxeXFmbjBlNlBySTQzYWFPVGNMRVo5dUdQb1duS0xMei1sSEtSUHNGemFwUjNPejVmSi1n?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
-        },
-        {
-          "outlet": "Premier League",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KX3F0R01ZbEtBLUtTTjF0eEh2dnE5cW1TVEdRRFhsd3E1b1lzc2Rtbi1DMEx6eUxDWHZxOEVEX3pJZ19kXzJhaUFvVXZObEVFT0ZXM2F5Q1lMejF1MlRvOFBmRWdyenM5dkNR?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 09:02 PM IST",
-      "brief": "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich. Covered by 4 outlets, including Premier League and Fantasy Premier League.",
-      "image": "images/watch-moises-caicedo-s-player-of-the-matchweek-performance-v.jpg",
-      "image_kind": "photo",
-      "image_credit": "BBC Sport"
-    },
-    {
-      "id": "ravens-bengals-on-thursday-night-football-what-we-learned-fr",
-      "headline": "Ravens-Bengals on 'Thursday Night Football': What We Learned from Cincinnati's 37-30 overtime win - NFL.com",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aOElFOTJoNFRWMzVHX19STGc0czg3ZTk2TTQyNUp6RkRia0xqOVhNNi1jZkE5WmxCa1FBS29DbEJ3N2VUSmt5ZGgxSXVzUFR4UU1NbHJEUk12MHZNZFF3RkN5SE5uakt5ZnpKemlPZy1qUXp6UWVNUDBQUXc?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWt3MndhRl9qTU9zNjZJa0tIMGczeU40TjBkODhLdFgyTTR3ejBtV1JiRlM1ZVpyazliWk8xZld6NjlJdnM0NXhCVlRXa3lUR1RySXJfQlJRZnhGVVNLUXhMeG5JNVpEclVjamExdw?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wbGQ5SWpSTFlfUWxfMkFVemFzdTU3Q21TSnVRa3lDakI2N2ltektGM1A0TUl1T3VWRXhFSEFaVkhpa0hqWGNRbzh3YWwyYXFzRThnNFRxNEtUbzJxT2Q4U0VCWUtFeDJMdm95M2xsYzlqQkh6ckhwdA?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW9tSFMzcGRVWU1DbUt3dFNSQUpfdExSV2dUbXFjVDRrckxCZ0xYWHJFU3VUR1ltQmlIaEE3eWFMRE1MSFVhTUd6WmJnWmFHMDhsS3VTV3ZtVTRJdzNRakw1LTE2UXQxRmF3ZjN0MUZUdms0TDZ5b05hQVJJNnEwSGt2OXBsTmVMTXd2VWpB?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelA0NlE3TG5WUW5PWGJmc3pwMjhMVzdWUWtLOWxOODQxcmdnVHhMU0lvSXgyVGRodUlfbDlIUVdQZ1J5LXJrQjFOcF83NnV0enVjV1F3S0JLZ1lfX3lGa28ybVJFRmtOdXhNWTRrZWNhZ0d3R0FkSFB4WjZqMVk1TjVfd3NtYVBZaXl1MDRielBVXzdhM3lrblh1RkpTNHdETFBEaVVGRVV5YUYwYl81ajc2UWo1QnRETlEw?oc=5"
-        },
-        {
-          "outlet": "NFL Communications",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYnRYNnRhV2hnNmsyZ3NBLXJpbVBQeklyTWNjdUxJMC1peVRjeENTSVRsMkhlSEhmNnJhbDVJRGU0eXlHYVdyZEZZRkdwbHFMWE1fZHFrMHRiQ0dYQ2RHSGRwZFdOTTFvaU9ac1h0RjVUXzVuR2tHQnA3bVdiZ2VjbjJ4eGlYaTE4ZnZSNWI2ZUc1MEpTdmYwZ1RhM0tBMi12WlpUdFJVTXJBQTZwS04wOQ?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWxRTkN1SFJwejNNMVo2a2xDZk1kalF1OUZFVHpUUDU0VFV1MTh0US1GUDRDMzNSaHBYM24xWDRjQXh3eHpyb0hnT2UxdXktX24zTldBclE5VmN1VGRpblkwZmc3Z2tYWHoyX01LVlJxZDloQ1J0MlZaQkRjY3RHMndPSDFySVdhV2pLWmJycmVQUGxJRUE?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOE5na184RnU4VmU4dHZjeFFsRkd6VjAyeG5zOWJReVFGRnlEeXF2U0pqbTE1ZFctT3hqdUJaR3ZoMVYtelJuU1poOGxfbXJqZXFlODZBNkRNUTBmZVIwdThaUmRtWTF0VGp2cEl5VXZzcDdVbHpxMFMwMTF6cjl1cUQyR1c4TnlIcDBGdXlTZHdYRi1Zb0h5MXB4bGQ?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CbExsRklVNGpuYVVhNHc5cEpQWTBoWjJWQ3JjTG5fRFBSRzZDNnpUWXlYZ3d0cVNLQjA3eHpzeHJqd1FNMmRXZHcyLVV2dnhXeW03SUVSZVZIS2FtVkRjb3hFSC1DRXZhT0JDdTF3WEt0VUZ3?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nS0k3XzkxaWN4cVh6elVUS0xfSVZnS3lILTYzNWRUMmtJYmNhLTR1bWV0Z0EzRFpJT1lKY2Uzb3kxdm1NTERlOHZIeWI5b0UtY3p0ZVEwcXppUFUtUTZZVlI3VUExemozN1A0SnlabTFLcGFy?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:59 PM IST",
-      "brief": "Ravens-Bengals on 'Thursday Night Football': What We Learned from Cincinnati's 37-30 overtime win. Covered by 6 outlets, including NFL.com and NFL Communications.",
-      "image": "images/ravens-bengals-on-thursday-night-football-what-we-learned-fr.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "washington-university-women-s-basketball-coach-lisa-stone-ha",
-      "headline": "Washington University women's basketball coach Lisa Stone has 'potentially life-threatening injuries' after being hit by car - Yahoo Sports",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV09MNUVBNnpxbm1UbUlNXy1fX28xSnZuS3BaZk8yWXJUb2dCQ0hsY1lWRDd3RU9OYnZhSzVEenZ5a2UtTUZ1LXpDeTlxRUh1Q2pidWEtZWN3dWdOeVctc3g4R2tfZGhpVlA1bzNSb0NMMHczclYyMk04ZmZxTUlOVElNZm1aMjUzX2tUcE5YaDFPTTlfTTgwVXllS0QzY3JSVEpFUENtVkZIbFM5dWQ3NkhxcWF3M1R6eWc?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50932789/washu-lisa-stone-hit-vehicle-jogging-hospital"
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNZnNBRkZ4dmZIREczSGtLbkZqYnNULTRicERzQ1dvaDNBQTItZ1ZiVXFlZC1rWnF2WkQ3dEhELWRkT25OTlMwbFNESFQ1c2dSUWtmbzlHbC1ndzVTM09BcnJQZXlTVl9rTEZUeUJGTHJsbXV4VEFsQk5Yb2hBSW5Tc05yXzRSZ3U5cFZEcDZsMUZyY1VUNi1abFhrc09sLUw4bVJOMXF2eS1wUlh6ajU0Q0dENk1nOGlkdVNFQU8zb2ZKSE1GQWNhLUhJWWxvWnRVZUN6ZnhLZEF6cjlRem1WNEpocFZLSUJjQTc2aVJNR3RRTU83cWppWEJ5Um1XVW1Gd2pMa05nNTVFd0Ztby1zbk1JaTY4TE9Sci1OTkROS2VpOU9DMDBUY05uMkxHaVFrVmU4?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:52 PM IST",
-      "brief": "Washington University women's basketball coach Lisa Stone has 'potentially life-threatening injuries' after being hit by car. Covered by 3 outlets, including People.com and ESPN.",
-      "image": "images/washington-university-women-s-basketball-coach-lisa-stone-ha.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "shikaari-season-3-teaser-the-times-of-india",
-      "headline": "Shikaari Season 3 Teaser​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ - The Times of India",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "tv",
-      "topics": [
-        "tv"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "StarWars.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tRWg3QTNLS3VhcjBpRmR6YXIyODRLN2xiYnY5NzE3M1JCY3ZaWDV1a0FSMlJqN2JObjctQThsRFYwcTVNNThISk55U3ptOEMtRmtadUhXUXVzdUl2cEt1ZjJBbkp2alZuLU0tYjhBNW1QUURFRGc?oc=5"
-        },
-        {
-          "outlet": "Bespin Bulletin",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVlZa2tBQk5DcjhwbDFNaTdvS3h3SEpVcEdUUktJTFNZVTUtbzV5dWItdTVxRjBQeVRpdE5HOUdhUWZCazBEbHo0cGRHdm9Ka3VwM1BBSU1OQkNCN2pxRGZpa1BFeHBGWDk2RTN6TzdWZmNEVUtFUF9DSVIzUDZxQTNCbllZQVkwY3dZ?oc=5"
-        },
-        {
-          "outlet": "A.V. Club",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zMlBmRmdmbTkycklFWWJYcTBSOWh4dk1TczR5OHVMU3VxSjFBMlU0Z3IzUGowZkhFMWJ6NUFkMlpfX3g2MlhFQ0tFWG9UTERLWGE0em8tMzVSaUpBRXZTaHZtcEFHN1dpOS1tSEFoT2U4bUE?oc=5"
-        },
-        {
-          "outlet": "StarWars.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XM213MWhrWGl3d1ItRWt2a0hjUXhwSldEaF9UdHNOVm5naTRnZk03dGdGRW5pbmh5ZjgxT1J0dUE2YUszZ3Q3VnJBNDdGVnA3c0ZNWHhhUHdrSmtxRmFTcjk3eHNjRjZoVlJPLWU5dTY2VGs3Z2VrUGY2RjZ4Zw?oc=5"
-        },
-        {
-          "outlet": "Digg",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80THJtdVF0d3Q3TTh3SWE5dmZ0TEc3V0lqRXRqME1zWVRjMzlHMUpQcWl3QkNkT19memxtYjhSSTRnUmVfa1huZHh4SXZQMXla?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZVBoQURrSnZOb0RrT0lneGZyMDhKNi13RkVBTUJ2N0k3MkxWa2pZemxGZXNPcG1qQm16VGhmbEg2WFhjSURzRFJyLWNSS216dFJ1TDczS2NReExYSmZYRzc1TlVTY3JNMi1FRDhQVnZsSE41VGliZEtUV2dlMXZ5a1RtOE84d3VVWE94QVNwQk5Cd3RfY293LVhmX2ZUd1dtYUlrQ2EwcTAtbkxoNFA4Y1doMjNhVk44Z0JXOEVTbG03V1NjLVV1RkVlT200Z3VjR29CaWozc1VvVnVBa0dtS1FB?oc=5"
-        },
-        {
-          "outlet": "WDW News Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnBsYjh4Y3NVc2dnaEVBRWhxcV9rM2U4NnN4dFpaVU5nS3Z3bU9XZWhoWjd1VTg2WXVCZ2hleWJVLTZXRnN6bWoxdURFdVdIckkyaHI2YVZjanBPQ1RadjBRMU5jYWhPSmxIWWRZN1p2SjVhU2haOENUdFRxME1RbXJ1cm8?oc=5"
-        },
-        {
-          "outlet": "Popped News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDR5NXFOOEIwUU1WaDJnNkZhV2pVYWZkZ1BCNENaRHRrMVVld0lXb09Hb2FGVUpEN25yRVZpTG9fMXpGV1B1MllUTDFQMDFHaWwxUlE4djZWdTd0TWE5aXJMdS1mTXl6Vk9pUUhtUGloRmhUd1F3aGV0YmVldVJ4YkdRam9XNTZUSXM3bnJCR2NiMHp3Y0E?oc=5"
-        },
-        {
-          "outlet": "Epicstream",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQU56b1lOb2RmLXVqbGFZU0Y1OXVVWFljaU5HSi1xVjdtV3FfRlZqdVFTQkNFTHdTVGlwNTJvcmlMaFpXNE5JdEgzSm9lQ1QxOXBGYS1Ua19GSTVlNUN4NWtVUEtxTmRXeGlzU2FzLXRXWG44b24xOG5HVk1JUnk2OEE0TkdjcldQSEV0ZFpFWEYwM01vTTFTX19qeUl4a2NjcFE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IQ1F0cUM2aWwzekdQaW5waGF3c0VVOXZkOExtanZYaC1yb3ByYmc4R3JqSjlrVHB6di1tdjhxUmg1cG9xUW1JVW1tMmRFUmlnb3luTlI2MFk0MEVoWXhaNDRfRG1YcFdERGc?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRGEwX29VYVJ2NjR4Nk1FR01wTzVjb2JLYUY5ZDFyQTFVZFgyYlFranJwVlV6UWd2Rm1VQWJ0Y3VseV9DZTRfWEV0VHlfRmc4SWp0UXltZ0RWUQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNUVCdEViMk5ONGpQMktOOE9rVk5Xdy11NkViT1ZUend1Y0dYT2FBdnloZjA2ZzlTZXJMTWpXeS1ueXoxd2poTTc4TXY1Q2xsdUE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zajJWbzR1S1pXczhjcWNXc2xPS3Nhc1ZxLVNIT0JxLU5LUGtKRFFtdmhRUTZONXVOZ2FJNTJWOHlCWlc1ZUdQZGt3MTA5andJTlRWT0llb3BZdw?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94alUxUlMzNXQxeElFYWJkeTJ4M2xTd3dleUxEWFFtRGtoSUJ1a2E3RWhmUEJ1OEZwTFVieFlEeC14TVNMam41aG5mSmpIc1IxdE0tX1R2SzF4SURSWnZmdGdOc3hjaXpYT0pFMFFudlREeGsyX0tR?oc=5"
-        },
-        {
-          "outlet": "Goss.ie",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHByYm9MVUJ6WVF3UWpiRnJzcV9USGEzT0doTmNCREZPdVRpR0xzNHg3cWxKeVl3bVBNQ0x3M3M1b2RyXzRieFFBc1dnSXRzeG1oRjlZbG1FTjE2ejhzUTE2M0NySk5ic1d6S0F3Z3cycU1ucXJtLWgtaGY5YXIzcndfUURjc2dnbG5UQUhFbFN0dkt1VUlmMGI2NGFRSjFLelVYR0JIRXl3ZERP?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRM2doRjBDbld2MTdwbFZGdmNGLUpCWnl4WVYwZGhVOGplcXMyWVhaU2FRWndIWURpdldxZng3NzdVb1U4NmNreHVWUFoyV0JyUDZhTEg1SGNHQQ?oc=5"
-        },
-        {
-          "outlet": "IGN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnVFX1FtNExuLUZoZWc3MnNJVnQ3a3Z2bTg1M0JmWms0MmNSZ3JpWkZhSy1HOUxsaGpoWG94aTNzX3hSaUd3Q0t5R3Zfb2kwVEZNam5heFp1R3lEU0pHYU1KZmxkN3hlRzROZFdYMG9xbnk1MUJLeUdlQ1pPTmN1eWtvQzlWZUNHNVZHbXBIMEdGaUNYRnNN?oc=5"
-        },
-        {
-          "outlet": "IGN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wdkswTnBndVB4c1QxMHRJcFI0Mjk2T2c3bmxaWHZUYllKUDUwckVnUmVXMVlsVXFyTzZySkh0WG02dFNDRHc2VmhiZkQ0YkVWUGxwZUJUVkd1NmJXRUMwYzJucVd0dF9WU29yR0hiSHFlTDdvcVBRb1ZR?oc=5"
-        },
-        {
-          "outlet": "IGN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejhSYzVyMm56TlIwTTV4QnJNejRXNEFscGJTZlJQcjR1UTdaVEJheHBPLWh0UFlzRWMwS25USUJyS2dtWGJLQ0hpVnBlNzhaZ043VEZmdE5BTjFKUzJCRFExUlBtMUtiUk05OHpYRlJsY3NZWlE2RWludFJyMEpDOA?oc=5"
-        },
-        {
-          "outlet": "IGN India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmtqeEJEZUpLZ29nbjhTN25JOWhmMkJKVktoOFJ6UDNFSmxwVk9ZbVFkbHp3T0t4bDg3VjVjeG9rZlZfUld4aG5NWjlYNGpBWjBPd3hQdWZ2Zk4tczVoaFVuX0ZWaHlVNVFmdTluMi1lSmdYMkFYbmZYbkVQYWlvQVJLSnNSZw?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSFk5eU1XaXZUVU9meGZCRUkya1NyY2llYmo1c3N0U1FCajE3NDdWLWVGRks5clBjTjRRVjdiaUxIT0FpVmpaVXNBaDFhRFlaSkJCT0sxN2ZUTF9SWEVRUHRNaFZvNzV3eFhCejd6M3FPNUJHeER1LVJMLU1pV3FRVEdvMnpTempHOTZXMlBJR1NCeVFONnB1ZEZtOWdlSmFWdS10bDVEUmtBdzVhc1VrZl9pUkRJaEpkY1YybkdQZEFvTkRTRHhSVXpFSdIB0AFBVV95cUxNamgwSzdSeEFFQXp6YVFaWVdhMXljbUdsMWVNZXFzWXRadERWWG9Ya1VLOV9tTWJWcVZ0cjJPRGo5TnhQaFRkMG1sNnRoTV9nbXUtM1FjeU1PNnhJMzNneFFHQ2s3R3ByczJEN2JtYTgxeExXYzdrRlk4WjVzR3hOaXB4ckR0M0RxUEVXY2Z5TGJrTlg0VlZnc1RISUhneWZhbnV4ZDVTUGlWR0FBOW5ZaGJ2RDVKUzJIM1A1VWlUWk9vbm9Jem4xY2w5R3hjSFZS?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NKNXJDUDA3aXg0bXE0X3Z5cG5fc3NmMkJtOHRtVERSaFJxWERSTFU0Y0I3UVNZRU5fN1BydWt3MklGOEdyT1BjN1lqOS0zdzVvYkhDX191WWMyLVFyQmE2aGdGaVR6QjlJdEJZT0x4THpnQkMyNnlPcS1aTmRfeGpZeGZsSjR6Zl85dUxEOG10ZEdfOFdVNjkzSzQ1anVEeEU3NnUyUTZ3S0JJbEd4WmxaemJZNG5vX25RT9IBwgFBVV95cUxOMmRmQmduWkt0cmc0TmNydVZabEtoUXdmR2JqNHY3THdjQkt0ZllNdDg2TUZoNkRQdFBsZUpaNEFzekM4R2lQZy1ZY1d0SVVNTjd6UFdNUkdVLVBVWFo3Y0hSS2N5VU5LZThjT3FxTUlnU2tiQWJ3ZEFNRzFwSXczQm03a2Q2djVTMUNLbWxPZ3llSzdlMS14emNqN0hFUnd0WXRFN0c0OTBKMkFuLUU5Y0MtYnJpYVFFUTJsZWlGTVhZUQ?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXpIS3hOaEdRQWROcnVZSkwyVDhId0lTbTl2WllRUW44TUo3RzV4RFRsay00Qi1JTF8weXhqY1ZCUlFva0Nud0l4OG5VZmtOcDJ6djdFMW8xLTlYOGtYcUxXakJIT1Y0SldQbjNyRTY5Y3R6RXdOSXB5dkw4OFFLTU5pRVdpTE1NZ2l1Sk1vRU51Rm0yX05QVEd2SXhnZ3hxQU00TkRKMkhXUHRtbldYSXROY1ZnOUI5ZW9RTkxNV0xzYWZIOTNvMm9wZ01HMjZ0LThza3dZdljSAd4BQVVfeXFMT0pTVEJ1VktZVFpKTTAxNFVTMDdhZzNNc0dxWXlQNmNlV19zTnVOWFh5eGItNDd5VG1qN29jOWhpOTg2ZGRzSEg4eXdUZHhMZEhqbXEycEpTNXF1UGk3WlRKVkJIcUNiX1BwekVWYXNrUzhhRmVxNTBVYlNXVV91cExBb0E2bjVKbzUzVnI5YklGV2ZXTTdPQXNFQldOOEtUbTJjMmtZQXprUU5uOVkyZ2VYRU5uT3RxUmxIaHZ5QlpCMmZ4bzNCYy1kRzFVWnZiWkFNSnZ2d09VdHZQOHNn?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEJUNlhNaTJPZzFxWTZidU8tUnBJcFpRazQzMlRoMmZnZHUtaUN5NGlyMGJaV01VblJaZ2dBV3UxdzdXMmJxLTVJVUN6aVFQVWRkXzk2c1pETXJHUGd0Mk4zem5TMW9NZ2tSRWtpMEJ3VFRYOHpTN2Y5RVRzWktrbjU0WEptSTU3ZEd4b1NWclNRYkNSRWFJXzJpRFhwNGdlc1YybU5QNFgtNHJuRFFXSG5VajBBaEHSAbwBQVVfeXFMUFIyOUtDWW9BM1UtYXZHN01KOTYwbm1VNlc2YlRxcjg5VTFVM0ZfVHdiajZWNm5uYXNfanpvbXBQTkpuR1R2RkQzRFF6bU9Jc3ZKUC1KSVdJbmhXV0MxODBUZVg0eWVuM1ozVXY5TWpIc2s5VEluV2huU1VGbGxfRUVBOTJZdmh1RnN0b2l6eVNoMzF3Vnlsc2xMMi1CdmlYOG1TNmpzbTBBUDBOZkxvVDk1Tk1SQndqUVZtUWI?oc=5"
-        },
-        {
-          "outlet": "Official NBA",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45ZGRSNlFGTUw1b1NYVnNyS0dfeXlJUThaV29RYjF6cEZjcldPQUdaVHVCVHhFeG4tbHpFQTBRUktDbzZDemM0eFRFNjRkQ2dBX1hJMHNnVTVWNmpVbFZkZlJ5bkxBNUVjZ3JSVVdB?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWC1TLVAwYzFjdXdqRE5xNWwtZVlBN1V0Mk1iZUhzSzQyOE5oNko4cE9KMVgzb05NRlJKWG4xdGw5RV9pdXhHdXdmVXhWb1FTVXF0bld0WnREWlRYc2w3YTVIR2FHYWU4eWgzVV9ld1MwajR2cVIwdEJHanJwZFBxeFJEY3hsTWtrZGpGdDRLVFZjNHc3ZzFLYmZ0eVZ2U2gxeHowS2kwWEJWWnlUOWtuU0p5WjBhY0lBdTUxQWxvS1FOS2h0MEp4SXhTVmRDZmlWblpYNnRTSlljM3hTV0dYTUt4MXJzdVdWYTVkVEtYbWFfYTRoWHhwQWZKZEZLTFNCMk5oclcxck1JcDgxWEdrSm0yN29HWnJpak92bk9xYmU0cHlvVUhJcnNsWHhWb21zTG0wOGExMGN0ZUo4NmJ4bHljQWk4M3FodlZOY9IB0gJBVV95cUxNN2toM29xcXVDWklzQnVwZG5WVGlmSGU4eFFRQUlOa0NGMTVGT2xHQmxOa1hZLXI4VVBKQ2VIaE1sWXRqNDhHQzdhQXFFUnY0al94MWlSYXMzQS11dlRzVnhOS18wZmRBcURfMEFKd1piZUJsckhzc3ctRDNPQ0pzZnRjS1k4U3NXdmhGTWViaGpmNnZtZDFwbEhNZDRJOTBoMUFZQm9iaUp1VjJCQW9scGtaY09IUFBCSzNmM05oc3UyWjBrNEdQYUxiWkRpWnNIdXFjTWNBemtPWHlDRmdFWDJncTNFZ3g1VkJGeDAwWjJwTTc5RF8yVThSTUxnejhfODhrSldQSDJ4MG1jalRfUHFTclVlbVQtck9uZ3dWUXBVa1BTS08wazB0WG1UWllnTEh5emNWMkFLVzFOQ1NYUTZkU3hwQUhuWmpHdTcxOExWZw?oc=5"
-        }
-      ],
-      "source_count": 15,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:30 PM IST",
-      "brief": "Shikaari Season 3 Teaser​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 15 outlets, including StarWars.com and Bespin Bulletin.",
-      "image": "images/shikaari-season-3-teaser-the-times-of-india.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-most-anticipated-movies-of-2027",
-      "headline": "The Most Anticipated Movies of 2027",
+      "id": "the-most-anticipated-movies-of-2027-the-hollywood-reporter",
+      "headline": "The Most Anticipated Movies of 2027 - The Hollywood Reporter",
       "summary": "",
       "date": "2027-01-01",
       "region": "US",
@@ -670,6 +242,16 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3BCREYyd1NlUzZxc2xwLVBJRW5nV1JrR3pKMk91dXFUanlBNHU2MkJubjNTNkkxMU5pQzg5NmI5Y2FYemdGcjg3WkwxWVlPZExpZzNRWUVFUFYwdHMxdzlWQ0hMVVhzUmc2NmRaaWczeG0yTlVieGx1M1g3N3pZSA?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/"
+        },
         {
           "outlet": "Hollywood Reporter",
           "type": "news",
@@ -681,160 +263,14 @@
           "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/most-anticipated-movies-2027-1235669725/"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 08:30 PM IST",
-      "brief": "The Most Anticipated Movies of 2027. Covered by Hollywood Reporter and Rolling Stone.",
-      "image": "images/the-most-anticipated-movies-of-2027.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hollywood Reporter"
-    },
-    {
-      "id": "hollywood-is-changing-how-indiewire-is-evolving-with-it-indi",
-      "headline": "Hollywood Is Changing, How IndieWire Is Evolving with It - IndieWire",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQmZvTUFSR1hPOVhvSGYzamxDMXo3UXkzRmdvZjJsdGlRNEszcm0ya2lXMzFjMUc2YzBlZTFodkJSYkg1bGYxUWxYcndMRGhBS3c0ZVlGNjVLeWpySDQtc3J0eFd0RVgzT1dwWjdB?oc=5"
-        },
-        {
-          "outlet": "IndieWire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2QyRGNLdi1mTWZQbXJLTUhSUjJkN1RRQUlsemZxUjFlQm9xZG44TXVDSHFKZ2FKR2IwQk1maFhaUkNjSm9ITDdjQk5EQzZGd3BoQnNyeWtwODN0amE3ZFA5aDVzNmxSMTdNX0ZKX181Wk5kandzaHQzMlFBNUplWF9VQm5Nc3JKZmgxV0lfQk9LRlNlUGIxOERJQ3djUmNlb0tr?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 08:14 PM IST",
-      "brief": "Hollywood Is Changing, How IndieWire Is Evolving with It. Covered by IMDb and IndieWire.",
-      "image": "images/hollywood-is-changing-how-indiewire-is-evolving-with-it-indi.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "watch-carly-rae-jepsen-perform-gta-6-hit-run-away-with-me-fo",
-      "headline": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "celebrity",
-      "topics": [
-        "celebrity"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "HuffPost UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc05ocDFKdklqYUlYcmxLQkpYZHFmeXNHZE9rbEphZ0swbTdEQjVpd0VWajg1QUE0SHdFUF9vOTlKMnlWcktZS1JFVTd5WEhNSDRlRHl2S3ZfRnlfc01ERnZsa1dkZkNGb0paRXVwOFdWR3J4VkxsbGJTQjdWN0J5QlRDcFFfd1BzX2FKcmRvNTYza29BQmlRbWFYNFRISVA1UnBic1o4SF96QQ?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RW8wYU5WUHRyVUpFLTFKei1OMEJFcE0xUkJXQ05fVFVZUE8waWZXY05LS1lodi04eGRIaUhaam0zQzBFSmdIVUVCNDZZN1gwYS15Xzl1Q1VvVUtvUHB4dk9uZzl5WEV2Y3cxV1hvWC16bXNOMkZQSWNsdw?oc=5"
-        },
-        {
-          "outlet": "CultureCues",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXJYT1A2TGZZNlFFWExPdVYta2F6UnRuM1RTcms5ZVNPWmQ2SU1zTzhRVmlrYngtcEp1UDluUmJkX1JTNVJZdy1GMk9ocTA1M1BJZy1NdXlVWFA1OWpTM0JVVFFCc3kxdHdTc1JncF9IYlotX1RrdHQyWDREek56TF96Q2ZaVGZsYnRwamRsemlLdFVDN2NqNWxkVjB1a3M?oc=5"
-        },
-        {
-          "outlet": "BeritaJejaring.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQTZXb3g3dUVFNTVBME5Mdm1Oa2hIQXQwenZtUGNmOWl6WVp1M3htQ0lreUdHcDhRWXkwWUllNi11VkxQT0NSOVpLTGs4MlJrc2dVbFRvc1pLYXVXeUJkaTVyWXhxYnRNdXZ2d0FR?oc=5"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/"
-        }
-      ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:13 PM IST",
-      "brief": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’. Covered by 5 outlets, including HuffPost UK and BBC.",
-      "image": "images/watch-carly-rae-jepsen-perform-gta-6-hit-run-away-with-me-fo.jpg",
-      "image_kind": "photo",
-      "image_credit": "Rolling Stone"
-    },
-    {
-      "id": "kiefer-sutherland-hit-with-battery-charge-more-over-alleged-",
-      "headline": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Independent",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1JXNlNjc1dTZThSZ2pJR21NNUx6Y05YaDNVZ2FHbzNNZHphNnNQZXlMT2x3SFE4UTNGQ05MNmFERXdIajl1OWgxUm9xaFlrT1YzVVBScDZuRjNkRElyTnZMV2EwSTlUUTNvZkhzOWJOa18tNnpOUjJUYjNkSWVvMnVzV3oyS2F4bjZEekdScU5GUXRyOTlwTVp3MVRPdVJLRVJSc0FGY0xpcjJlZ2h5RTNYN1pPQ3FySzNGS1NkaEVTekk?oc=5"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV21DQnpsbWk0WldYblZqemp2MzhsLWx0QWlHdDkwVUYxY1dSOERWaElqU1g5MFZSX1h0eF9ZSVJsbEsyRFk1NFl2Y2kxc2dEYlJaQXhReHdZcnBvSXJtdGI1c1FRd3FDWGtYTVBxcGxKUmNPQTcwSlEtMG5URlphbTNYOF84aUlBM0U5UDBHczBZX0ZkR2xFSndHYUJrYmVES0pB?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUURoQldKNkJCblR6Y0J5WWdsQ0tZTlhfVnRqZGJpY3l0TTQ3bGxXNS03QVhaWlNRdmhOcUpvNjJEUkdyY2hnSGVlbmtGNDdHNlhIMFpSVkN3NE93b3V5UWFFRDFYTWJpQU5jODVvX3dFNHJMMEJVcmlhQzBTaTdOeFgtdkZ1YV94ZlVud1JCYS1ISzE2UXA5WDM0NHh5QXNEVUNQM0l4TUN1Q09tWVJBZk91MGFNOVU?oc=5"
-        },
-        {
-          "outlet": "The Telegraph",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxQRlRkR3I4WVVZak4zbVhJMTNHMm9FNVl0azBPOXRmdXhiYVhRcHpULTVGREFWdE9UTVNFVGJuaGdIYnFGcXN6eW5RZXVaTTh0c2ZyWjFlMy1VSlJENUo3c0xNQzlkZU14NjB1VEhndGtoOElmWVVVWmhFRV9VdUVHZVFQVl8zekNhbUlqbjRwYS1yVlhIdG5JOUE?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/"
-        },
-        {
-          "outlet": "BBC Entertainment & Arts",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXExQjZ4bWQydkxmc1FDX1I4OEMyQjF3Q2dDbDdIMERlWFAtNG1yU0dqdXVaMy1XQTNFbWZnSDFmNWM5dDFLODFlMkZTVXI1RHpPa3AwYlFxa3J4Y1BDVFRzR3FTQjB3a0RNRDZ0NmVyb0ZWNUl2NFh1RXVqY29kaTZIU2gxY0NOVDNxTkVuQ3V0by00VDV1VXpRbU5FZ0tjRGc?oc=5"
-        }
-      ],
-      "source_count": 8,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:12 PM IST",
-      "brief": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty. Covered by 8 outlets, including The Independent and The Guardian.",
-      "image": "images/kiefer-sutherland-hit-with-battery-charge-more-over-alleged-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Deadline"
+      "published_at_ist": "01 Jan 2027, 09:45 PM IST",
+      "brief": "The Most Anticipated Movies of 2027. Covered by 4 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "Variety",
+      "image": "images/the-most-anticipated-movies-of-2027-the-hollywood-reporter.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "taylor-swift-shares-her-high-hopes-for-2027-in-surprise-appe",
@@ -876,6 +312,11 @@
         {
           "outlet": "Billboard",
           "type": "news",
+          "url": "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/"
+        },
+        {
+          "outlet": "Billboard",
+          "type": "news",
           "url": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/"
         },
         {
@@ -912,10 +353,437 @@
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 08:07 PM IST",
+      "published_at_ist": "01 Jan 2027, 09:43 PM IST",
       "brief": "Taylor Swift Shares Her ‘High Hopes’ for 2027 in Surprise Appearance on Dick Clark’s New Year’s Rockin’ Eve. Covered by 6 outlets, including Syracuse.com and Variety.",
       "image": "images/taylor-swift-shares-her-high-hopes-for-2027-in-surprise-appe.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "smith-storms-past-anderson-to-set-up-semi-final-date-with-jo",
+      "headline": "Smith storms past Anderson to set up semi-final date with Joyce",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 09:42 PM IST",
+      "brief": "Smith storms past Anderson to set up semi-final date with Joyce. Covered by BBC Sport and Sky Sports.",
+      "image_credit": "BBC Sport",
+      "image": "images/smith-storms-past-anderson-to-set-up-semi-final-date-with-jo.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "darts-live-world-championship-cheating-row-erupts-as-luke-li",
+      "headline": "Darts LIVE: World Championship cheating row erupts as Luke Littler issues ban - Daily Express",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace"
+        },
+        {
+          "outlet": "Daily Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR01fajJYeG14UllFQy1PN3lmeHZuc0x6SlM0ZU16V2tNVU41YkZROEVHZHptdVBoSWpRYzdyaTM1cnhGVjhJZXVZWFMzd08xa1BWZnNka2hLODFOSE1TTjZnYTJST1lkcVQ0eEltX011N3k4djFDd1lBdTN3Y0g4cFBfangzM19JdEtfUk9qcVA1bXQtZW9lR3lZWVRURDI4dGM0WHpPSm_SAa4BQVVfeXFMUDM4VGotRlhXRzA2ZXFveWNoc3prRnJTRVF0VTlvYjRfN040WFBXaWlNTkZFM242aEg1SEdOcGJPVHdsV0NzWGJRTE5yZTNCa3A4UGV3eXF4d2loVHI4ZkFGam54dTFSRno4REtYc1E3bmlDRHJ5TkJ1YUR5bXRTVTRSRENjX0tUYW0tUXlvZ0VwVkhFemFqQ2tQWkVTY29DRDNEaGxoWjhFd05LMmZR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 09:36 PM IST",
+      "brief": "Darts LIVE: World Championship cheating row erupts as Luke Littler issues ban. Covered by Sky Sports and Daily Express.",
+      "image_credit": "Sky Sports",
+      "image": "images/darts-live-world-championship-cheating-row-erupts-as-luke-li.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "dave-chappelle-makes-homophobic-joke-about-andy-cohen-s-enga",
+      "headline": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’ - Variety",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3VLQkJxWkxxM3RQZVZJNU9NNDRVRVhaT19LN1B1N0tSek9fN1NXdTgxNUpIN0RXVWF4SFdiMFVXZEJZNjNWeExtM2hyZkJjMk9USDNVX2E1NEZmdFIwWU40U1J2Uktnek1uaTYzY1h1UVk4TzhHOXpDaGJjSDNtbVA5d0pZYUZYVTFISGFyV2NsU2JILTNjUVBuY0FXdw?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/"
+        },
+        {
+          "outlet": "Rolling Stone",
+          "type": "news",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/dave-chappelle-andy-cohen-engagement-joke-new-years-eve-1235687339/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 09:22 PM IST",
+      "brief": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’. Covered by Variety and Rolling Stone.",
+      "image_credit": "Variety",
+      "image": "images/dave-chappelle-makes-homophobic-joke-about-andy-cohen-s-enga.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "critic-pulls-harry-potter-rotten-tomatoes-review-following-b",
+      "headline": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWtMTXdWN2kzUmVmNG40X1NQT1hRYUkyc0dTTkJ0eXZ3OWZWNmJhQWZwaUNJY2wtcXpNdmxKZ1BHTFk0RUtmYUNJdmxZM29tZHZuSmVKUWt3VHZIWFU4LVJPNndhOU0ycmtrMWw0YWFQa1VWVW1VVkVza09XSV9KcnZGbDBQVE1EUXlmNEhsZW9zcW9PUm1NaW00aWFBamRMQlBhMmp3Q0RndWtwS1BHRHdlbWZ6eEo5TVZHWXlVaVZhTEZPVDVQLQ?oc=5"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 09:13 PM IST",
+      "brief": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show. Covered by USA Today and Hollywood Reporter.",
+      "image": "images/critic-pulls-harry-potter-rotten-tomatoes-review-following-b.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "bengals-pull-off-ot-stunner-against-ravens-to-clinch-afc-nor",
+      "headline": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US+UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 08:59 PM IST",
+      "brief": "Bengals pull off OT stunner against Ravens to clinch AFC North. Covered by 3 outlets, including BBC Sport and Sky Sports.",
+      "image_credit": "BBC Sport",
+      "image": "images/bengals-pull-off-ot-stunner-against-ravens-to-clinch-afc-nor.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "washington-university-women-s-basketball-coach-lisa-stone-ha",
+      "headline": "Washington University women's basketball coach Lisa Stone has 'potentially life-threatening injuries' after being hit by car - Yahoo Sports",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV09MNUVBNnpxbm1UbUlNXy1fX28xSnZuS3BaZk8yWXJUb2dCQ0hsY1lWRDd3RU9OYnZhSzVEenZ5a2UtTUZ1LXpDeTlxRUh1Q2pidWEtZWN3dWdOeVctc3g4R2tfZGhpVlA1bzNSb0NMMHczclYyMk04ZmZxTUlOVElNZm1aMjUzX2tUcE5YaDFPTTlfTTgwVXllS0QzY3JSVEpFUENtVkZIbFM5dWQ3NkhxcWF3M1R6eWc?oc=5"
+        },
+        {
+          "outlet": "ESPN",
+          "type": "news",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50932789/washu-lisa-stone-hit-vehicle-jogging-hospital"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNZnNBRkZ4dmZIREczSGtLbkZqYnNULTRicERzQ1dvaDNBQTItZ1ZiVXFlZC1rWnF2WkQ3dEhELWRkT25OTlMwbFNESFQ1c2dSUWtmbzlHbC1ndzVTM09BcnJQZXlTVl9rTEZUeUJGTHJsbXV4VEFsQk5Yb2hBSW5Tc05yXzRSZ3U5cFZEcDZsMUZyY1VUNi1abFhrc09sLUw4bVJOMXF2eS1wUlh6ajU0Q0dENk1nOGlkdVNFQU8zb2ZKSE1GQWNhLUhJWWxvWnRVZUN6ZnhLZEF6cjlRem1WNEpocFZLSUJjQTc2aVJNR3RRTU83cWppWEJ5Um1XVW1Gd2pMa05nNTVFd0Ztby1zbk1JaTY4TE9Sci1OTkROS2VpOU9DMDBUY05uMkxHaVFrVmU4?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 08:52 PM IST",
+      "brief": "Washington University women's basketball coach Lisa Stone has 'potentially life-threatening injuries' after being hit by car. Covered by 3 outlets, including People.com and ESPN.",
+      "image": "images/washington-university-women-s-basketball-coach-lisa-stone-ha.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "sheffield-wednesday-v-huddersfield-town-league-one-stats-hea",
+      "headline": "Sheffield Wednesday v Huddersfield Town: League One stats & head-to-head - BBC",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FZ3FXdnVhQ2R5NjNtQ0J4Z3NWUmJGcTdmSUlkbzZQQ1BPNkZoeE9YNXJPQmF6ZklaeElucl9RRnNNM3JTZWtmaEtnWmdZZ2hCdVZIOWtxMnd1dVhRSEFDdUc0eTIwUQ?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JM3NNbFRYX3JkUFRlX0pBc01OWGhBTjExS3hNUTNCbGtfRmtOQkhpeVFpTEJNMkRHazJicktNR1hIbC1LU1NqeThPQnFaQlJ1eHpncVNYTklxbHZJWHV1T3hvbVQ1dw?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IXzQ1WUY4Y0hTdFNhR280UXRxTE92QTR6QjhMeWNYN2I4eXYtcXZuQWRzWXdvZ29jd05hY2tZbDJMaHlXVS1Yb3ZGZmd0eVF0ZXk2elh0LW95N3FEMkI4dE1kam1VZw?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta0JhcG80blI4TGk5TDNZM29pRklma0FTZGQ3R24xU3NsNmZUZ0ZFR0NYbEtiVmNiS2N3MHl2UmRvS0dJWTRCYWhiZlBPQ1ptM1VKQmFYU2FaRW5nRS1DdzRDV2V0QQ?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnNnRpTi1zSlpHMFpjSEtmNUNMVUZKdVg0YldFOHBjbV9hdXRNVXdHekF6MkhHODhhZy1mZFF6a3d1ektHMFhwaDNGRG1zMVMtXzFlOFhXZ3ZXOE52V0M1bDJmSHBEdw?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSQU9qOWd2ZzVVZlJvendWdmVwby03V2JmMzVXcDVpN2tEZ00xd0RCdDFfXzhKRTVJN2RaY0owQ0ttdTVmUzFyNEdiUXpBb0FPcWR5WU5JS2ZsY3l2YXJuRDBLdGJnZw?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZFV5Q21nVzNWUDRpQjhXamVPOTJ2d0hEYnNtbzgzaGJRSHlZamhlUTlGVzJiYlNuSDBnT2hrRTljdFdhWEFXQnUwdnRUMm04My1OUTdTNDhGZG9hc1NCaEM1akE5Zw?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsS2FnRGJ5N2RNVTAxNFpiUThPZmxFOFQ5U0xkUlNObVl4UmIwTTRyc2ZDczEyX1VoSmo2ejJTaS1BX1RtZ2FYRGlobUZ4LWJCY3VUUmJHWHJEM3JxVngzOEg3V1loQQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 08:31 PM IST",
+      "brief": "Sheffield Wednesday v Huddersfield Town: League One stats & head-to-head. Covered by Sky Sports and BBC.",
+      "image": "images/sheffield-wednesday-v-huddersfield-town-league-one-stats-hea.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "the-force-is-strong-with-this-one-diseny-drops-an-official-t",
+      "headline": "“The Force Is Strong With This One!” Diseny+ Drops An Official Trailer For ‘Ahsoka’ Season Two - NewsBreak: Local News & Alerts",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": true,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94alUxUlMzNXQxeElFYWJkeTJ4M2xTd3dleUxEWFFtRGtoSUJ1a2E3RWhmUEJ1OEZwTFVieFlEeC14TVNMam41aG5mSmpIc1IxdE0tX1R2SzF4SURSWnZmdGdOc3hjaXpYT0pFMFFudlREeGsyX0tR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zajJWbzR1S1pXczhjcWNXc2xPS3Nhc1ZxLVNIT0JxLU5LUGtKRFFtdmhRUTZONXVOZ2FJNTJWOHlCWlc1ZUdQZGt3MTA5andJTlRWT0llb3BZdw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XenhZWW1IUnB0dEpsSGNyQTRVVVR2Q0pmN3VnNUZCNlIzU3Z5ZUxOUWtXOWJfNFc0RUgtbEhqd2pXSUdaRjZMam9wR2RJNlRQbWRxalhnbVVQQQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IQ1F0cUM2aWwzekdQaW5waGF3c0VVOXZkOExtanZYaC1yb3ByYmc4R3JqSjlrVHB6di1tdjhxUmg1cG9xUW1JVW1tMmRFUmlnb3luTlI2MFk0MEVoWXhaNDRfRG1YcFdERGc?oc=5"
+        },
+        {
+          "outlet": "A.V. Club",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zMlBmRmdmbTkycklFWWJYcTBSOWh4dk1TczR5OHVMU3VxSjFBMlU0Z3IzUGowZkhFMWJ6NUFkMlpfX3g2MlhFQ0tFWG9UTERLWGE0em8tMzVSaUpBRXZTaHZtcEFHN1dpOS1tSEFoT2U4bUE?oc=5"
+        },
+        {
+          "outlet": "StarWars.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XM213MWhrWGl3d1ItRWt2a0hjUXhwSldEaF9UdHNOVm5naTRnZk03dGdGRW5pbmh5ZjgxT1J0dUE2YUszZ3Q3VnJBNDdGVnA3c0ZNWHhhUHdrSmtxRmFTcjk3eHNjRjZoVlJPLWU5dTY2VGs3Z2VrUGY2RjZ4Zw?oc=5"
+        },
+        {
+          "outlet": "Digg",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80THJtdVF0d3Q3TTh3SWE5dmZ0TEc3V0lqRXRqME1zWVRjMzlHMUpQcWl3QkNkT19memxtYjhSSTRnUmVfa1huZHh4SXZQMXla?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EeEh1X0NLTkpmT3ByOWZXMTg0UDdhZlkwUkxhUmdDVWp5T1JWNFdtM216cjI3VFJZV2d2eE0xQVNDaFpLNzJZQ1ZFRmE2dHJhaVpFcng5WVNPb2FPWFFQMjZZMVRVajMyZG5DYk0yUkFlamFnOTNVVFZ6bw?oc=5"
+        },
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZVBoQURrSnZOb0RrT0lneGZyMDhKNi13RkVBTUJ2N0k3MkxWa2pZemxGZXNPcG1qQm16VGhmbEg2WFhjSURzRFJyLWNSS216dFJ1TDczS2NReExYSmZYRzc1TlVTY3JNMi1FRDhQVnZsSE41VGliZEtUV2dlMXZ5a1RtOE84d3VVWE94QVNwQk5Cd3RfY293LVhmX2ZUd1dtYUlrQ2EwcTAtbkxoNFA4Y1doMjNhVk44Z0JXOEVTbG03V1NjLVV1RkVlT200Z3VjR29CaWozc1VvVnVBa0dtS1FB?oc=5"
+        },
+        {
+          "outlet": "WDW News Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnBsYjh4Y3NVc2dnaEVBRWhxcV9rM2U4NnN4dFpaVU5nS3Z3bU9XZWhoWjd1VTg2WXVCZ2hleWJVLTZXRnN6bWoxdURFdVdIckkyaHI2YVZjanBPQ1RadjBRMU5jYWhPSmxIWWRZN1p2SjVhU2haOENUdFRxME1RbXJ1cm8?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNUVCdEViMk5ONGpQMktOOE9rVk5Xdy11NkViT1ZUend1Y0dYT2FBdnloZjA2ZzlTZXJMTWpXeS1ueXoxd2poTTc4TXY1Q2xsdUE?oc=5"
+        },
+        {
+          "outlet": "Big 102.1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbU1MTV9GZmtmbHJlWlhJVUtNWVBDQTRQcWxyNEJGamZmUmNMa1dCOENHZ1BnVnE2cVJoaFpEbFpSZkVkcDF4ZXdfQnE3Y3VoMnRxNEozbnUySlRYQ1VHTWw0SHlJeXZwT0tJOVJ0MG1ac056aDA0SlpRWUtiQUp2bW84M0luWGoxTWQtWlFpdzZlYUxsLWNEVWRBZVNBdEdPeG9URnB4Y2lvenVTM01ZM1QzOUVaWWJVNjJPelhJV0dSTzZ2bmQw?oc=5"
+        },
+        {
+          "outlet": "Popped News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDR5NXFOOEIwUU1WaDJnNkZhV2pVYWZkZ1BCNENaRHRrMVVld0lXb09Hb2FGVUpEN25yRVZpTG9fMXpGV1B1MllUTDFQMDFHaWwxUlE4djZWdTd0TWE5aXJMdS1mTXl6Vk9pUUhtUGloRmhUd1F3aGV0YmVldVJ4YkdRam9XNTZUSXM3bnJCR2NiMHp3Y0E?oc=5"
+        },
+        {
+          "outlet": "Epicstream",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQU56b1lOb2RmLXVqbGFZU0Y1OXVVWFljaU5HSi1xVjdtV3FfRlZqdVFTQkNFTHdTVGlwNTJvcmlMaFpXNE5JdEgzSm9lQ1QxOXBGYS1Ua19GSTVlNUN4NWtVUEtxTmRXeGlzU2FzLXRXWG44b24xOG5HVk1JUnk2OEE0TkdjcldQSEV0ZFpFWEYwM01vTTFTX19qeUl4a2NjcFE?oc=5"
+        },
+        {
+          "outlet": "Bespin Bulletin",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVlZa2tBQk5DcjhwbDFNaTdvS3h3SEpVcEdUUktJTFNZVTUtbzV5dWItdTVxRjBQeVRpdE5HOUdhUWZCazBEbHo0cGRHdm9Ka3VwM1BBSU1OQkNCN2pxRGZpa1BFeHBGWDk2RTN6TzdWZmNEVUtFUF9DSVIzUDZxQTNCbllZQVkwY3dZ?oc=5"
+        }
+      ],
+      "source_count": 11,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 08:30 PM IST",
+      "brief": "“The Force Is Strong With This One!” Diseny+ Drops An Official Trailer For ‘Ahsoka’ Season Two - NewsBreak: Local News & Alerts. Covered by 11 outlets, including BBC and IMDb.",
+      "image": "images/the-force-is-strong-with-this-one-diseny-drops-an-official-t.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "watch-carly-rae-jepsen-perform-gta-6-hit-run-away-with-me-fo",
+      "headline": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US+UK",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "HuffPost UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc05ocDFKdklqYUlYcmxLQkpYZHFmeXNHZE9rbEphZ0swbTdEQjVpd0VWajg1QUE0SHdFUF9vOTlKMnlWcktZS1JFVTd5WEhNSDRlRHl2S3ZfRnlfc01ERnZsa1dkZkNGb0paRXVwOFdWR3J4VkxsbGJTQjdWN0J5QlRDcFFfd1BzX2FKcmRvNTYza29BQmlRbWFYNFRISVA1UnBic1o4SF96QQ?oc=5"
+        },
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RW8wYU5WUHRyVUpFLTFKei1OMEJFcE0xUkJXQ05fVFVZUE8waWZXY05LS1lodi04eGRIaUhaam0zQzBFSmdIVUVCNDZZN1gwYS15Xzl1Q1VvVUtvUHB4dk9uZzl5WEV2Y3cxV1hvWC16bXNOMkZQSWNsdw?oc=5"
+        },
+        {
+          "outlet": "CultureCues",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXJYT1A2TGZZNlFFWExPdVYta2F6UnRuM1RTcms5ZVNPWmQ2SU1zTzhRVmlrYngtcEp1UDluUmJkX1JTNVJZdy1GMk9ocTA1M1BJZy1NdXlVWFA1OWpTM0JVVFFCc3kxdHdTc1JncF9IYlotX1RrdHQyWDREek56TF96Q2ZaVGZsYnRwamRsemlLdFVDN2NqNWxkVjB1a3M?oc=5"
+        },
+        {
+          "outlet": "BeritaJejaring.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQTZXb3g3dUVFNTVBME5Mdm1Oa2hIQXQwenZtUGNmOWl6WVp1M3htQ0lreUdHcDhRWXkwWUllNi11VkxQT0NSOVpLTGs4MlJrc2dVbFRvc1pLYXVXeUJkaTVyWXhxYnRNdXZ2d0FR?oc=5"
+        },
+        {
+          "outlet": "The Argus",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQamk0ZU02OFF3NWNGVDRIQWRwenRwZENHVmJiM0xHM2l1Ykw1bkZ5Tm1GdWwwRUVadUVtbVZvRTluUHZhUnU4NHhhTEc5b0Z3aElXSnNhTUpfTGl5S19ManRZaDN2ZG1wcFVBWmNvRVdkVEFmMWVVYXZGTVJITzRJUDBYWGVmdThFVll1Mw?oc=5"
+        },
+        {
+          "outlet": "Rolling Stone",
+          "type": "news",
+          "url": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/"
+        },
+        {
+          "outlet": "Rolling Stone",
+          "type": "news",
+          "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 08:13 PM IST",
+      "brief": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’. Covered by 6 outlets, including HuffPost UK and BBC.",
+      "image": "images/watch-carly-rae-jepsen-perform-gta-6-hit-run-away-with-me-fo.jpg",
+      "image_kind": "photo",
+      "image_credit": "Rolling Stone"
     },
     {
       "id": "iowa-vs-notre-dame-livestream-how-to-watch-the-cotton-bowl-o",
@@ -955,40 +823,59 @@
       "image_credit": "Billboard"
     },
     {
-      "id": "ken-jeong-partners-with-mochi-health-as-celebrity-ambassador",
-      "headline": "Ken Jeong Partners With Mochi Health as Celebrity Ambassador: Don’t Ask Ken. Ask Mochi. - itemonline.com",
+      "id": "strictly-come-dancing-live-tour-2027-full-line-up-tour-dates",
+      "headline": "Strictly Come Dancing Live Tour 2027: Full line-up, tour dates, London O2 tickets and who is missing - London Evening Standard",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
-      "category": "film",
+      "region": "UK",
+      "category": "music",
       "topics": [
-        "film"
+        "music"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Eagle-Tribune",
+          "outlet": "London Evening Standard",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOakkyVmR5Q2I4MDJ3ek1SRUU4ckd5YnhmTUZzbVoyblRVOC1rZ3d1Slk4MmFpSFh1NWxWM1pscDFGMnhQSXRYVVZnLXR4czNZRUpnOG0zYWMySTVaaXVNb1lVR3lFNVJoNkRsa0hXWW4zNkRZTFVyTW10eHBmWU5zWFhfRGxROUpVd0QtVjJaUktOVWQyWG1GQTZVUk9WNTlDMG9oUElGQlNLYWlFSW1HUG1IVk4yMTZGNkctUmF2bjdBb1NuUkFSdmpTdVE4ZGFvWThkX2djY2NpQWxnNGVfeDZ6NGQ4Q2NrRi0xWDZaOUNjSDBjMERPUEpoRk1JSVk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQekF6WDZITzI5Wm9lZ3lmVlRaTUpuSzllR2FNVnIzMzZiOWlwdU1YOE1nQ0xyM2E4aUlqREh0V01FNGI1Z0RYd21XTU1QNUlXdUJrTzduZ0ktMVFMVEUwTXR2OXljdENEalpuc0tSV3pvTV82bkpac3ZPNm15bHVLNFAwTllKQjVKNm9sZ2Q3clhGU2xtUGVuM3RWZVpicFFYSmNZVHEtdXI3c2pqbVpaMw?oc=5"
         },
         {
-          "outlet": "itemonline.com",
+          "outlet": "BBC",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSnRNYU54dFlNQ0JsbXFZbFdqZENPNkNwLWhkRFVDT2VQaHVJMEV6SzBOOXRGWFlzbTZ1S0ROZEtPSjFodUhXdzZ3OHpkOWpScmV1SGo2QTM5VjU2bW5weE1MS2ZQai1SN0RmeFdwUERpaGw0SFJPSklXUlgzUkJhSXhlakx5cjZUVzc3TjhrRURHZU9zTFAwblBuOVUwc2FRQXZyOEtELXBpeF9mNU15YldVbEttamExY2dhcnRaY1pZdFcxaHo3a2N4S0hCMnJ1Vzk2b3B0emh1bXFrbXlmb2pBd2p6dnV6YllhaHZiTDRJY2s?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rUUZNWEc1LUx5YmlteVJUY0tTZjl1Q2I0dFZIVmt5NEZ2M2lNeExiaU5LaG9STFFIMDdtblZqWlQ1YWR0b0VyNFRQWDFLS3pqQm5sYmlrMXd3RGNfRVE?oc=5"
+        },
+        {
+          "outlet": "www.the-sun.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1lMRjJYTmtOcExOaXVYU242Q3BycE1PTUh3bjN6SnlWNkRNeDlQLURLdjlEM1ctbEZyeHE2cXhab2dTYTllSWp5MjcyckJJR2ZDVHlkZF85cVR2TWpQdGtYX1AxVVJPY0w0dWlNZWRLdi1HNFN1ZkNrcnpPcXJkdnFDZkhvYlZtWXpGbjFaZ2tuZ0ZjMzFYMFVnVFExX2t3Q3VJUjNRU2VCV3JTVjZjcmRPYWs?oc=5"
+        },
+        {
+          "outlet": "Daily Star",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZdXktN0oxeDlxUTZ5SmRYSFFqakFiQ0hLdXgyNHBxci0wS2FhTmJNdXRxM3RRR2xLVkZsVkhqQXQ4cldDMkg3VmdfYnhWLWlqX1FETmZlQ1VzTXY4c0w0Yy1EN3V1RllJSDVScDZIMzNnVVB4LXlBOTNUQQ?oc=5"
+        },
+        {
+          "outlet": "Chattr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnphVFRNYnV5SzVfZDN0YjMzc0NYUkpCaElZUGZLNnRacEhLRDRKZ1RkcXI0RTZkOVhCTl9sNmFld3lMaWFjU3lLbHpoTE02VDJYMHFKS2NfYU1LX2g1eG5ucjFYOTJIckpHMW5SOEVXNzkwUUxGbjhuUDlhNGg2NnlDMzRoSmpWb3R4OWlnZHZrTEFMX2FaSXRKaWdNTkU?oc=5"
+        },
+        {
+          "outlet": "Daily Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZBdkstNUUwNWVvMHloelYyR1psVXE0Qy1hXzJ3VERVWFc5WFVlLW9NYUEyUFo0MUQxNXphb2tMQnZscldhNVRfN2FpNER2UDZjQ2NaNFZOWlJ2Wm81S2JGTkc2Wi1IbGdoelpqeDk3amx3dXpOVzJySDhMaHplM0VPZHphLTQ1N3JB0gGQAUFVX3lxTFBXeUM4Tm9Xa2hZQVdCZUFkalJtNDRqcGJoTTdmaFozWEh5SVRRRE0zZFhMWllQWVdaVWNtOE41QndUOHhLWlZLYXkwYUl1Szg1eWdOcDBXeEZiRXdhMjYzLXVmRGxrMWVZVmdhUmNtME5zdEJ4eGY0VEZwc1FiTUw0SHpibnhVTWxNSUZOMTFWbQ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 07:32 PM IST",
-      "brief": "Ken Jeong Partners With Mochi Health as Celebrity Ambassador: Don’t Ask Ken. Ask Mochi. - itemonline.com. Covered by Eagle-Tribune and itemonline.com.",
-      "image": "images/ken-jeong-partners-with-mochi-health-as-celebrity-ambassador.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 07:25 PM IST",
+      "brief": "Strictly Come Dancing Live Tour 2027: Full line-up, tour dates, London O2 tickets and who is missing. Covered by 6 outlets, including London Evening Standard and BBC.",
+      "image": "images/strictly-come-dancing-live-tour-2027-full-line-up-tour-dates.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "louie-p-rez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-",
-      "headline": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73 - BBC",
+      "id": "louie-p-rez-co-founder-of-la-bamba-hit-makers-los-lobos-dies",
+      "headline": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73 - The Guardian",
       "summary": "",
       "date": "2027-01-01",
       "region": "US",
@@ -999,9 +886,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The New York Times",
+          "outlet": "The Guardian",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEx1YnBzd3d1clB2NTZNamZNTW9xVXNHUm5sN3Nlbnh4SkRISmVFX2hsczBhd0FOMHF0MnpRcjhCTjhleXpaeV9QMnBPYW9USHlpX1owd3VHR21YZFhYRE9HTm1ZNzhSRFM4SlRYY09BVTB5NFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSUFfdDVVcTRFNW1BMGdVUXoyajZCM2JYY3BkLXJOZ1p5WnhfWFc4RGoxT3BUR0htQ19sbWQ2bDdDM050d0N4TEhjUXhhUlRxa3NVczZ4ZzVySmIwZl9uakprX1dLSXJXMm42RHY4VV9URGpsaElpZl82bkdkMzdPSEpvT0VuQkFN?oc=5"
         },
         {
           "outlet": "BBC",
@@ -1023,9 +910,8 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 07:18 PM IST",
-      "brief": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73. Covered by 4 outlets, including The New York Times and BBC.",
-      "image_credit": "Variety",
-      "image": "images/louie-p-rez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-.jpg",
+      "brief": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73. Covered by 4 outlets, including The Guardian and BBC.",
+      "image": "images/louie-p-rez-co-founder-of-la-bamba-hit-makers-los-lobos-dies.jpg",
       "image_kind": "photo"
     },
     {
@@ -1059,37 +945,6 @@
       "image": "images/falcons-release-james-pearce-jr-after-fights-with-teammate-z.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "lil-wayne-to-receive-star-on-hollywood-walk-of-fame-fox-8-li",
-      "headline": "Lil Wayne to receive star on Hollywood Walk of Fame - FOX 8 Live WVUE",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSd0Z3MUNBbWdwM1B1YzlEaEc4U3Z4WHQ4S1ZOamJzeDM3RklvQ18tYU95eUUwVEtKYnFpWUdlcXg0WDB2bE54MUc1emdQWU1ZeVd3VERVNUJyQlk5aUFUQzhIbUVfUGFQanppemVNSUN3Uy1XSk41dUlxOGlvZw?oc=5"
-        },
-        {
-          "outlet": "FOX 8 Live WVUE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWFKd3F6S2tRUXNWZHFERXdoZllIUzlVZ0NXVGlZeEdvcUc0T2ZjekVTWjdKZzVTWlpVTm42WVByOF9UOFNELXpEUl9GTjNKX2dfUVdqT09kUTVuM0VJdUEwZkphUlNscmgzRXRXTUoxZDg1WDFteDRuaWNWdGh0TENpdmE1OWpVdHBxMS1n?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 06:15 PM IST",
-      "brief": "Lil Wayne to receive star on Hollywood Walk of Fame - FOX 8 Live WVUE. Covered by AOL.com and FOX 8 Live WVUE.",
-      "image": "images/lil-wayne-to-receive-star-on-hollywood-walk-of-fame-fox-8-li.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "nhl-tonight-what-to-watch-in-the-first-five-games-of-2027",
@@ -1134,6 +989,58 @@
       "image_credit": ""
     },
     {
+      "id": "kiefer-sutherland-hit-with-battery-charge-more-over-alleged-",
+      "headline": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US+UK",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1JXNlNjc1dTZThSZ2pJR21NNUx6Y05YaDNVZ2FHbzNNZHphNnNQZXlMT2x3SFE4UTNGQ05MNmFERXdIajl1OWgxUm9xaFlrT1YzVVBScDZuRjNkRElyTnZMV2EwSTlUUTNvZkhzOWJOa18tNnpOUjJUYjNkSWVvMnVzV3oyS2F4bjZEekdScU5GUXRyOTlwTVp3MVRPdVJLRVJSc0FGY0xpcjJlZ2h5RTNYN1pPQ3FySzNGS1NkaEVTekk?oc=5"
+        },
+        {
+          "outlet": "The Telegraph",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxQRlRkR3I4WVVZak4zbVhJMTNHMm9FNVl0azBPOXRmdXhiYVhRcHpULTVGREFWdE9UTVNFVGJuaGdIYnFGcXN6eW5RZXVaTTh0c2ZyWjFlMy1VSlJENUo3c0xNQzlkZU14NjB1VEhndGtoOElmWVVVWmhFRV9VdUVHZVFQVl8zekNhbUlqbjRwYS1yVlhIdG5JOUE?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/"
+        },
+        {
+          "outlet": "BBC Entertainment & Arts",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXExQjZ4bWQydkxmc1FDX1I4OEMyQjF3Q2dDbDdIMERlWFAtNG1yU0dqdXVaMy1XQTNFbWZnSDFmNWM5dDFLODFlMkZTVXI1RHpPa3AwYlFxa3J4Y1BDVFRzR3FTQjB3a0RNRDZ0NmVyb0ZWNUl2NFh1RXVqY29kaTZIU2gxY0NOVDNxTkVuQ3V0by00VDV1VXpRbU5FZ0tjRGc?oc=5"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 06:09 PM IST",
+      "brief": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty. Covered by 6 outlets, including The Independent and The Telegraph.",
+      "image": "images/kiefer-sutherland-hit-with-battery-charge-more-over-alleged-.jpg",
+      "image_kind": "photo",
+      "image_credit": "Deadline"
+    },
+    {
       "id": "fantasy-football-week-17-start-em-sit-em-kaelon-black-vaults",
       "headline": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury - CBS Sports",
       "summary": "",
@@ -1146,19 +1053,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEpZTTQxbDU0UVNVUXZ5cXV4WGZ1R1pWWHZ2elB1Qnl5MTB3RXRsM044Qk5VVGRnLUtMYkE0Yk1lM3BWTzRKYmdfNXZYYmpyWU9lUms0NUgxNUpKakVkZkVTX1Bva1BFS3hNMkRLejBwSmtXeHJxclRmMUJsRWk4NGdPbmxuQUJxZlh3LS05SU5BSC1qWUtWMTdkRWc?oc=5"
-        },
-        {
           "outlet": "ESPN",
           "type": "news",
           "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
-        },
-        {
-          "outlet": "The New York Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVURKU09WWTV0cXYtNEdjR1g4Vmhrdks1S1BBZ190R3FXS2t2YzNpNko5UWFHajRKZHpiT2RfdVBPSnd6ZkxDQ2tRQjVOYjllTkhvLTRVd2cwdjJEd3hQWDVnVHVGeEFmLUhrcnNQcnRJZ1pKZUZMRHJESVJEQWFRejZqeVYtaW9VbTM0bHRjOHVCYzZKOUxzVTFJd3JlZ1k?oc=5"
         },
         {
           "outlet": "CBS Sports",
@@ -1166,13 +1063,14 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFpaV0I2eHVrYV9VNW1iLU5jbm16NlZKUlZsV0tIcHFLd1hjamNmOUlsR3Y4TzgwMjEwRkl6V1EwWVN2WDRNbzFYQk5MaTNhNEFfdkN4VTlFRGVwWkUzamJrZGU5WHNoNW9CeHItVGswT0VtTWkzbi02QWlEOUhWclVJcVhCQWcwS2N3alNHOHViTUIwTWhFQlc4QVQ3Nm9jUU85RTlOUlUzUVhrSTYzeGtMZE52MGNRSV9GOEtBY0ZQT01zV1Itb1VvVGJLaTA?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 06:04 PM IST",
-      "brief": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury. Covered by 4 outlets, including NFL.com and ESPN.",
+      "brief": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury. Covered by ESPN and CBS Sports.",
       "image": "images/fantasy-football-week-17-start-em-sit-em-kaelon-black-vaults.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-traitors-2027-full-episode-schedule-and-start-date-revea",
@@ -1212,38 +1110,6 @@
       "image_credit": ""
     },
     {
-      "id": "blacksmith-makes-weapons-for-hollywood-horror-film-yahoo-lif",
-      "headline": "Blacksmith makes weapons for Hollywood horror film - Yahoo Lifestyle Australia",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo Lifestyle Australia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSy1ISHRUM1ZmQzlQRWRIck1TTkFVanVWc2JORm0zNGlvU1FCU0hDY2E3VVFUTG1ZWW5EbkFiZkQzNHpZN1FsNFNlaFhZSWRROGFVdXVhSUJUREpjQ3dKZ1NsWmdOUDVlWVNxNzlndnhidEtudXNiZlMwNjBPMEFxeFJ2M3E1Y3otNTBFUmNlSnk?oc=5"
-        },
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtbl93YzR2NHRibVNZcGZUZ1hud1QwczVfVnFJRGkwN0FzV1B2WkQ2VDlTeGlxMzdqWENONWJkaEduU0RNNmpkTmQwTmtFbXNRWUxTUUxoTTQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 05:51 PM IST",
-      "brief": "Blacksmith makes weapons for Hollywood horror film. Covered by Yahoo Lifestyle Australia and BBC.",
-      "image": "images/blacksmith-makes-weapons-for-hollywood-horror-film-yahoo-lif.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "sandra-bullock-shares-rare-photos-of-son-louis-on-his-17th-b",
       "headline": "Sandra Bullock shares rare photos of son Louis on his 17th birthday - USA Today",
       "summary": "",
@@ -1272,7 +1138,8 @@
       "published_at_ist": "01 Jan 2027, 05:33 PM IST",
       "brief": "Sandra Bullock shares rare photos of son Louis on his 17th birthday. Covered by Newser and USA Today.",
       "image": "images/sandra-bullock-shares-rare-photos-of-son-louis-on-his-17th-b.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "the-traitors-season-5-release-schedule-when-is-the-next-epis",
@@ -1340,57 +1207,6 @@
       "published_at_ist": "01 Jan 2027, 04:58 PM IST",
       "brief": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing. Covered by Variety and People.com.",
       "image": "images/suspect-arrested-after-argument-about-talking-in-movie-theat.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "game-recap-spurs-115-hornets-93-dec-31-nba-com",
-      "headline": "Game Recap: Spurs 115, Hornets 93 (Dec. 31) - NBA.com",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWUUxUWItTkJtdUVDMXFsM014NWZuQ3Jhc2JLTTF4WmtYTGtMalhmQklBcGRxeFR0Zmh3NUFZYUlEaVJwVldLcDltbXpSYUplSy1hbUJ6bUNvOTBwcTYzX0ZEc2RrTGs3Sno5V005aHkyaUZxQndqU193?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTW5ybEQxczQyRmhWMVNBYUQyd0FlWXhfaFZ4QlowVkkwWDl1Slk4QllQVkUzMkZpQk9VMWxmQ0lUMHRnVWkwd2MtVTlxRUQ2ZWJPSkZzOXVZNVY0MUpuWUdTV3FDU25vdnlnYWY5TDJ2U3FnOGxv?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00dUU3bHpRYTBpWUpfRHVqNi1fUy1zVnM4VnlSTmJDbEcwUWR0eUJkM2pOUUdxcGRBWHIwdGNTTi1heDdUZVNQbFBUYm1YNmdmLTJyRnY0cVIxWHFKU1NCZ19IQlowZGJjVHZ1Rkl3SGtMcHN1SEpfN1VfOEw?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10UWhnWTFlMHRyNU1FV2tpeHF3M0loM0thUjhxVTI2aWRGZzlBN2t3d0oySnpaZWJEai1OZE0wd0lqdkJ4bnVTcGRnWW9JVUNIUkRzVU5xSWhCNVI5Sk5R?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5neFhjYmY5dWRTV0JKeV9TN1F4MnM1OUpHdU1zTTltR1ZqVWp6SFcyRUc2VVY1V3hfY0tXLWVRVG9VbTlDOGZzaU5kaThDMjFTdV9JQjNiaGczRWFJT1ZGUGdKQktOS01pVnlFZQ?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11ZkI5djRGakItRGIzWkRMdVZUMWdpay1YcXUxenFpWlA5ekkyODZST3I5dXZzT1FOLVRYU0RkUlhtYl9RZDRwUnhQMVU3bVUwU1YyS1JaZldPaE5kZ20xajhpLV9kVVpCQ1g4Mw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 04:31 PM IST",
-      "brief": "Game Recap: Spurs 115, Hornets 93 (Dec. 31). Covered by NBA.com and ESPN.",
-      "image": "images/game-recap-spurs-115-hornets-93-dec-31-nba-com.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -1432,176 +1248,35 @@
       "image_credit": ""
     },
     {
-      "id": "week-17-injury-report-titans-steelers-com",
-      "headline": "Week 17 Injury Report (Titans) - Steelers.com",
+      "id": "anthony-davis-trade-from-wizards-to-warriors-goes-through-af",
+      "headline": "Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone - AP News",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
+      "region": "US+UK",
       "category": "sport",
       "topics": [
         "sport"
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "NFL Pro",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvS3VBTFFNNVBEdnNicVduLWxRN2RaRVd2aXlLUUZQRUt5clg0U1MtOTA2OVhJUGh1SmhRZm96R2dpV1BhMlB6WUEyQWdjVGd6alhmaTlKNUkwcUVmU2VoNGJ6XzhHRmZHYmczTXdXUE1seGo1NFE?oc=5"
-        },
-        {
-          "outlet": "Steelers.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91MHFUWHl3VWVDSmhhM0s3RFl0NTNYY0Q0NGdBOFNHeGxhMXZxamY5ZHI0cFc1Nkk1T0RBdVBHOWhYdGxzeVJ4NWRoRVFteFdJTFhiRzFsM3NPMmIxdzNFdkhaS0V3bUNZZ2c?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTJZNmRoUkRqanpCa3hBY3ZBeUp1bER5VGJzRXAxa0NiNFBQUlduUnhZYkpzMjU3aHFtYkt3Umx6VzJmQkY4Z08wcFBDNUJrVkFDdGxEY3VTcU4tNXRpdUhmSWRzYkZ1YkZjZXdPWWZyVndUTzN0UmMtS1FlNEJqbGZqVlYzX0p1?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGxkamNrOUFMdG9Nb2RyX3hmVHBTMDkzc0F0enpNWWljUVo4NWFQS3gweUI2dzNmUXp3RFZNYURNLVczc25GQmxQb3VVZ2dqNDV5VlNFbmhTZzlDTTlSZjJfQTJCbzk1T241ZUk0RlNnUUVCUW4tdmtJOE55eGhYR1g2dHhaSW9M?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGozZHZxMXh6V0pHTHZNZ05aemJLcUZueC1DaHZ4X0lqRmtQckRfT25GT0h0RE5JZG1NVjdHa0ZJYVUzN3NJazU3MkUxOXFiSFNqRGFObDRWNWNtYTlmRGJ4dnMtSnR0SWpCR2NDZld5bkFmeVRKbmtWeTB3WHdHV3kwMHkzMlph?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpNRnVxUnZXdDVYeXd1T0h5NEx4V2ZKR0xqcUlSSXNMdFVhaFVyU2hnRXlkU0o1eHBUeHI1bGVlZEc1MkpUNnlaUmxZdDEtY2d3MWZWby1QTzI0dUhmNmlKeXc4M3V3aU1OSVlnM2JueFgxdVhUWW5VTzIxSE5IdDNqenpvMUt1?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSURqRmhOSmR2TURMS2l6Rmk5VmxpUUhVd0lWazdYV0JMS0kzVEwzZ0RrWXpMRTM3SGRDUUw5UXlyNmpvV1ozcmlpOXFSdGNJZjdyYzF0ZUVhN3ZDTlNQUzJKRWxNcTlid3EwbkFXcF94NXpEVDlEY1dtRllfb0lwQXNVQW1jVXB1?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 04:08 PM IST",
-      "brief": "Week 17 Injury Report (Titans). Covered by 3 outlets, including NFL Pro and Steelers.com.",
-      "image": "images/week-17-injury-report-titans-steelers-com.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "man-utd-beware-you-will-be-ripped-off-in-january-transfer-wi",
-      "headline": "Man Utd beware: You will be ripped off in January transfer window - The Telegraph",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TjNzekQ4cDdhcnVLSzJoaktYRWxva3Y3bG53dlNHVzl5UjhVX3ZJSjVjQjFWRXQ5TEZCUHJkWFNjbC1yTGZFSFd1NDJYb2Q1ai14UUhqV0EzcC00MFczbzMtaVlpZmhu?oc=5"
-        },
-        {
-          "outlet": "The Telegraph",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQko2Q3Vkd19NdHFaYXhSakplM0FNeUttbW1YZ2FLWEdyTEdHSkMwYkl4M0wtXzZnUlR4ejBmdExSWVVHYTNhdlJFUUpsVE1SV1o1b0VQWFd2R1Z0Q3dhU3FiTUh0YWlTUkFZTkhTYWZjZDY0STF3RFJ5QTc1REQ2Q1c2UEFJNU9DUWhHV1d1V3ZsbHRWLUQ4Mm83ZUNxdzhXclNn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 04:03 PM IST",
-      "brief": "Man Utd beware: You will be ripped off in January transfer window. Covered by BBC and The Telegraph.",
-      "image": "images/man-utd-beware-you-will-be-ripped-off-in-january-transfer-wi.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "jj-gabriel-transfer-news-real-madrid-agree-deal-with-manches",
-      "headline": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet - Sky Sports",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFZfcXFrM0lhaXpfeEhQMjg3a3FvVVpBSmJxbG9PTmhLT0N4REdhT1JEaW9pS2NDcWo4WEVBdDBlQk1xWmo4MzBQc3RmeHRLdHFqTWZZRWNkcTdYX0gwbGl3VHBLa3Y2SWdnMjNVOERLTDdVMllYZXRHR2JEZXA2YXp0SWdLejVFWmZ4N3owX2FHY28tNFl3LXkzVFJoeG5nN0xlODQtZDc4QWpvNkQtdEJLNnNRMkotbi1RdVpJeWJKUVl3bEtGMTFaQmlfazVsTHRncTFqd2NreGNxWUIwQw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 03:43 PM IST",
-      "brief": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet. Covered by BBC Sport and Sky Sports.",
-      "image": "images/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manches.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "with-anthony-davis-trade-to-warriors-official-wizards-will-c",
-      "headline": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green - CBS Sports",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zNTNZY0J3ZEt0NDJwREVCd1A2aGEyQVFfSDJSYnZOTzdCUTZibk1wajVRZnppLS02ekg4TXoyMVBYV25ueDd1STNYaTh3VC00SVc2aFBJak94ODRPakZFOV9mQUllRVU?oc=5"
-        },
-        {
-          "outlet": "NBA.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bVRfeDdvZDNSb193cXhQM1F5dHNZSFlXWG9hU1poMzdyX1FvVEVpNHFjeW9Wa0thVmRTelZsLVB2dHhVU3UxOS0yNEplaF95bTdpbWxKR0pGNTgtaGpJNFRwaFh4c1Z5emppb0hxNHJwZDNuYURCR2lDN0I?oc=5"
-        },
         {
           "outlet": "BBC Sport",
           "type": "news",
           "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outlet": "CBS Sports",
+          "outlet": "AP News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3FkNnF3ejNHYmF0bE1ma0ZsUkx2bl9TNjBqaENtVjh0ZFZCZTA4RkVaUHJYbU41RTUzMXRzel9VZ05iOU8wMktUWGR2ZHJiLW9QamRDTzRWSHBUT0dOVVpXdElMQkVoUmU1M1NCMnBvN01lU0F2b0g1VjhiQlBfSFJtNXY2MlVsR05OOXJMZUdMR2dZckRST19GQXY1SXppUExzdXA2T053M2RQVkVvVUNR?oc=5"
-        },
-        {
-          "outlet": "CBS Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZE5ERUpiaXpaOTNKX1NTWXA0aVRiVnZJWVBQWmFfMXZsbG1FRGdTU1VCODFiM3ZBbk9yN291NWdId1V3X3JEZG45V0ZPUldXZm1ZY0RQMXBENEVEMzhQUXBiNkxCRVRqb2NuZ3h5aDAzbDJVX1hkYlhFNnpIc29EZDJwVEgxZjltYThFU2pPQ3JNaW1Ib0hfRWoyNDduc0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 03:02 PM IST",
-      "brief": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green. Covered by 3 outlets, including NBA.com and BBC Sport.",
+      "brief": "Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone. Covered by BBC Sport and AP News.",
       "image_credit": "BBC Sport",
-      "image": "images/with-anthony-davis-trade-to-warriors-official-wizards-will-c.jpg",
+      "image": "images/anthony-davis-trade-from-wizards-to-warriors-goes-through-af.jpg",
       "image_kind": "photo"
     },
     {
@@ -1633,7 +1308,8 @@
       "published_at_ist": "01 Jan 2027, 02:52 PM IST",
       "brief": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore? Covered by BBC and BBC Entertainment & Arts.",
       "image": "images/ian-charleson-who-was-the-man-who-inspired-acclaimed-new-fil.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "furious-bbc-viewers-switch-off-minutes-into-new-year-s-eve-l",
@@ -1664,7 +1340,75 @@
       "published_at_ist": "01 Jan 2027, 01:39 PM IST",
       "brief": "Furious BBC viewers 'switch off' minutes into New Year's Eve line-up in same complaint. Covered by Daily Express and AOL.co.uk.",
       "image": "images/furious-bbc-viewers-switch-off-minutes-into-new-year-s-eve-l.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "ricky-gervais-hits-out-at-new-year-honours-list-as-he-takes-",
+      "headline": "Ricky Gervais hits out at New Year Honours list as he takes aim at Sarah Millican's MBE - The Mirror",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "UK",
+      "category": "celebrity",
+      "topics": [
+        "celebrity"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Mirror",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1V1YmdGeFNBZFM1bGRSMkIwUG9LM3JpZnFhbi1YcnpFTmp6dTZWaFk0TnpTRXdVaHZMeU9XcUVCTmdSSE1WR1M5ek5ONUJZT2F3T0JINXpjckJxUnZiZHNDVDVsQ05DbFJhN2xNcVVUZ2xlVzNLUzJWcGIyNkVCZjd6aGIxUdIBiwFBVV95cUxNcE04U2llcXpUNEZLcFV2cGxOS01iMFhOSGgzaFpsckZnaFZha2RuNXAtRjM4RlIweVg3amc4eUZFdEJPMldKM2J1WXRLMlhHa1BKczlvelM4R09zWlgtd0dfbWxRQXJUSGdNdGljSml5NHU1aFlDRHBLZ1BvdUd5eVFMMTBlNF9oVWNr?oc=5"
+        },
+        {
+          "outlet": "Yahoo News UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRng3UWVjeVVOLTFpX3BmSmxVc2F1Yk95ZDFteC1VWFhLNFFpcVVjUFFkcC00cU41NExuZjNZTktvYlc1LVF2a1g2YUpFOFNMVDVpMGVWR3B2ZGd0MW5qNV9jN2l5bkwzbl84RklrZm5qcFJ3RlFSR0YxN3cxaEtWN1Nn?oc=5"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRHR3UVllNmFiVWtjM2luYmdOWnY3UHpRUzY5Z29fWEVzUm1hMzF2RHJ1Tmt3NW9vMnVRUzlSRXNJU1VRbFo0TWotQ3R2SlNfemxveF83YldNSmVGYnFkLU5FUEEySl9UWG1kQmNkN0RvbW5xdk83bE5Ya3RKOFdxX0pFMnpsbHNrdG5nUUVGbVA?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 01:36 PM IST",
+      "brief": "Ricky Gervais hits out at New Year Honours list as he takes aim at Sarah Millican's MBE. Covered by 3 outlets, including The Mirror and Yahoo News UK.",
+      "image": "images/ricky-gervais-hits-out-at-new-year-honours-list-as-he-takes-.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "the-traitors-series-5-contestants-meet-the-players-joining-c",
+      "headline": "The Traitors Series 5 Contestants - Meet the players joining Claudia Winkleman in the castle and find out who's keeping secrets already - BBC",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "UK",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzR5dGVzNWJFalJuYzZ3b3RzTFFXV3B1STlIM3BXMlNaQTBZR3N3eU5MT3ZxWnBvRExjd1dXSzdnc3NablJMd2hQTy11VW9OcU1sZmt4a1pibC1RZlNZTkdtblM4LVRxMWdNaTdNOVdraXBPV0I5dVFFdWxObzd0NmFyaTk?oc=5"
+        },
+        {
+          "outlet": "The Independent",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmE2NHhyOUV0dGYyYUpDSE1kam9JVG80S2lGeHlEQURhc1ZpX29lRkFUUktYY21xalVJazRFdW54R2hManVSM3RHakJ1NzRBQ0x4Znh5VVFOeW10X0RSMlEyUURBNmkwVkNLSUVidWVKVzRBT3dVZFRZQmJpTTZpRGZpdzVMN05SLWl0c3ZTVFJ4aW5HUlM0M1VYQ2VDemtDUkhGZXFIRDU2Qm1UMm92eXZ3?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 12:30 PM IST",
+      "brief": "The Traitors Series 5 Contestants - Meet the players joining Claudia Winkleman in the castle and find out who's keeping secrets already. Covered by BBC and The Independent.",
+      "image": "images/the-traitors-series-5-contestants-meet-the-players-joining-c.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "alicia-keys-to-return-as-host-for-the-third-time-at-the-2027",
@@ -1707,56 +1451,15 @@
           "outlet": "Billboard",
           "type": "news",
           "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/"
-        },
-        {
-          "outlet": "Rolling Stone",
-          "type": "news",
-          "url": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 10:51 AM IST",
-      "brief": "Alicia Keys to Return as Host for the Third Time at the 2027 Grammys. Covered by 7 outlets, including Yahoo and Variety.",
+      "brief": "Alicia Keys to Return as Host for the Third Time at the 2027 Grammys. Covered by 6 outlets, including Yahoo and Variety.",
       "image": "images/alicia-keys-to-return-as-host-for-the-third-time-at-the-2027.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "dressed-for-the-occasion-joe-burrow-leads-best-nfl-arrivals-",
-      "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17 - ESPN",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1BLRFdQcUtWTHFWRDFObDU4bl9fTkxLUElfSTF4cTNxYkxvc1phNVQ3X095NEJaNTFzSEVsa0x1Y096YTVVRjB4QWlWX3BmQkZ0YXBESm1GVTJuME9SSlVQWEVncEdHR3lYQUZ2YjVuUVplUHNjdjY4c2lOQ2xsNVJna004UzBVV29ZNFdTV3c?oc=5"
-        },
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdHRZUFo3Sk1kSGRGdk9TRjlxeHJDUExNdkRrT1RVWGtqWWV0OVZERi1QSnhIVzBLcTE0MWd4MjZjaGdFZUFBZzhzb3NMOGZ2YktvTW9mbHVuTlcybk1VU0NUUElDbVcwWk5EZFEzelVxcFVpb3FhTEJ4M2RxYVpyYktBN2sybjMzZVFz?oc=5"
-        },
-        {
-          "outlet": "ESPN",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5d3ZQNDNjdms3eTBSS0pvX2M0ZXpyY2VZUEVyS2l1b21TR2NLdWliR2pmWWhJWjJTR29KZVZaX25vci1TV3lZZWcwVXhkWUNvNHBXWVRUbXlRdXJZbGN4TzNTRG55cTdKcWxWU0ZlNlMwQkZJd1VRRkRZaDhKZw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 10:49 AM IST",
-      "brief": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17. Covered by NFL.com and ESPN.",
-      "image": "images/dressed-for-the-occasion-joe-burrow-leads-best-nfl-arrivals-.jpg",
-      "image_kind": "placeholder",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -1797,38 +1500,6 @@
       "image_credit": ""
     },
     {
-      "id": "the-men-s-footballers-who-could-be-on-the-move-in-january",
-      "headline": "The men's footballers who could be on the move in January",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "sport",
-      "topics": [
-        "sport"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NFL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mTnliczc3UTdnOGVPWHQ2TmpjUG1lMTBRZmlPTm5jRTBBblNKM0pkZC10Q0lEQWJWVzQ1NnEzQkZFaFhNR0dWRm1yMVhLY09BclNfVWxWb3BCYkpoVlI2elpjUQ?oc=5"
-        },
-        {
-          "outlet": "BBC Sport",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 10:06 AM IST",
-      "brief": "The men's footballers who could be on the move in January. Covered by NFL.com and BBC Sport.",
-      "image": "images/the-men-s-footballers-who-could-be-on-the-move-in-january.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "the-traitors-series-5-bbc-reveals-23-contestants-including-p",
       "headline": "The Traitors Series 5: BBC Reveals 23 Contestants Including Poker Player and Wrestler - KarloBag.eu",
       "summary": "",
@@ -1859,42 +1530,6 @@
       "image": "images/the-traitors-series-5-bbc-reveals-23-contestants-including-p.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "critic-pulls-harry-potter-rotten-tomatoes-review-following-b",
-      "headline": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show - The Hollywood Reporter",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "film",
-      "topics": [
-        "film"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenZBY00xa0VlRGlfc1NfUzV4dXQ5S0YycjdHZlhfZ0NLVEQzUXJuVzE0LU5wSGk2VFllTFlBQWVRZXJ6MFRGUzlXWFRXTTBPcnN5cXRXMkRhVTZVVUxLMmljVUREVGhIeWsxejY1OFF3RHJVRFhMb2pYaDNrSkVlVWk0eC1VeWhnTW04ZDBHTGNQclItOXJzdHh1cDloZ2ZjVFNodUp4dEF2QXZHSS1FWGpHd2lBUlk?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/"
-        },
-        {
-          "outlet": "Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 07:20 AM IST",
-      "brief": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
-      "image": "images/critic-pulls-harry-potter-rotten-tomatoes-review-following-b.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "bbc-leads-british-tv-ratings-with-37-top-50-shows-in-2026-de",
@@ -1957,7 +1592,70 @@
       "published_at_ist": "01 Jan 2027, 04:04 AM IST",
       "brief": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble. Covered by Variety and Deadline.",
       "image": "images/media-stocks-winners-losers-in-2026-shares-catch-year-end-br.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "shikaari-season-3-teaser-the-times-of-india",
+      "headline": "Shikaari Season 3 Teaser​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ - The Times of India",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "tv",
+      "topics": [
+        "tv"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWC1TLVAwYzFjdXdqRE5xNWwtZVlBN1V0Mk1iZUhzSzQyOE5oNko4cE9KMVgzb05NRlJKWG4xdGw5RV9pdXhHdXdmVXhWb1FTVXF0bld0WnREWlRYc2w3YTVIR2FHYWU4eWgzVV9ld1MwajR2cVIwdEJHanJwZFBxeFJEY3hsTWtrZGpGdDRLVFZjNHc3ZzFLYmZ0eVZ2U2gxeHowS2kwWEJWWnlUOWtuU0p5WjBhY0lBdTUxQWxvS1FOS2h0MEp4SXhTVmRDZmlWblpYNnRTSlljM3hTV0dYTUt4MXJzdVdWYTVkVEtYbWFfYTRoWHhwQWZKZEZLTFNCMk5oclcxck1JcDgxWEdrSm0yN29HWnJpak92bk9xYmU0cHlvVUhJcnNsWHhWb21zTG0wOGExMGN0ZUo4NmJ4bHljQWk4M3FodlZOY9IB0gJBVV95cUxNN2toM29xcXVDWklzQnVwZG5WVGlmSGU4eFFRQUlOa0NGMTVGT2xHQmxOa1hZLXI4VVBKQ2VIaE1sWXRqNDhHQzdhQXFFUnY0al94MWlSYXMzQS11dlRzVnhOS18wZmRBcURfMEFKd1piZUJsckhzc3ctRDNPQ0pzZnRjS1k4U3NXdmhGTWViaGpmNnZtZDFwbEhNZDRJOTBoMUFZQm9iaUp1VjJCQW9scGtaY09IUFBCSzNmM05oc3UyWjBrNEdQYUxiWkRpWnNIdXFjTWNBemtPWHlDRmdFWDJncTNFZ3g1VkJGeDAwWjJwTTc5RF8yVThSTUxnejhfODhrSldQSDJ4MG1jalRfUHFTclVlbVQtck9uZ3dWUXBVa1BTS08wazB0WG1UWllnTEh5emNWMkFLVzFOQ1NYUTZkU3hwQUhuWmpHdTcxOExWZw?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSFk5eU1XaXZUVU9meGZCRUkya1NyY2llYmo1c3N0U1FCajE3NDdWLWVGRks5clBjTjRRVjdiaUxIT0FpVmpaVXNBaDFhRFlaSkJCT0sxN2ZUTF9SWEVRUHRNaFZvNzV3eFhCejd6M3FPNUJHeER1LVJMLU1pV3FRVEdvMnpTempHOTZXMlBJR1NCeVFONnB1ZEZtOWdlSmFWdS10bDVEUmtBdzVhc1VrZl9pUkRJaEpkY1YybkdQZEFvTkRTRHhSVXpFSdIB0AFBVV95cUxNamgwSzdSeEFFQXp6YVFaWVdhMXljbUdsMWVNZXFzWXRadERWWG9Ya1VLOV9tTWJWcVZ0cjJPRGo5TnhQaFRkMG1sNnRoTV9nbXUtM1FjeU1PNnhJMzNneFFHQ2s3R3ByczJEN2JtYTgxeExXYzdrRlk4WjVzR3hOaXB4ckR0M0RxUEVXY2Z5TGJrTlg0VlZnc1RISUhneWZhbnV4ZDVTUGlWR0FBOW5ZaGJ2RDVKUzJIM1A1VWlUWk9vbm9Jem4xY2w5R3hjSFZS?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NKNXJDUDA3aXg0bXE0X3Z5cG5fc3NmMkJtOHRtVERSaFJxWERSTFU0Y0I3UVNZRU5fN1BydWt3MklGOEdyT1BjN1lqOS0zdzVvYkhDX191WWMyLVFyQmE2aGdGaVR6QjlJdEJZT0x4THpnQkMyNnlPcS1aTmRfeGpZeGZsSjR6Zl85dUxEOG10ZEdfOFdVNjkzSzQ1anVEeEU3NnUyUTZ3S0JJbEd4WmxaemJZNG5vX25RT9IBwgFBVV95cUxOMmRmQmduWkt0cmc0TmNydVZabEtoUXdmR2JqNHY3THdjQkt0ZllNdDg2TUZoNkRQdFBsZUpaNEFzekM4R2lQZy1ZY1d0SVVNTjd6UFdNUkdVLVBVWFo3Y0hSS2N5VU5LZThjT3FxTUlnU2tiQWJ3ZEFNRzFwSXczQm03a2Q2djVTMUNLbWxPZ3llSzdlMS14emNqN0hFUnd0WXRFN0c0OTBKMkFuLUU5Y0MtYnJpYVFFUTJsZWlGTVhZUQ?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXpIS3hOaEdRQWROcnVZSkwyVDhId0lTbTl2WllRUW44TUo3RzV4RFRsay00Qi1JTF8weXhqY1ZCUlFva0Nud0l4OG5VZmtOcDJ6djdFMW8xLTlYOGtYcUxXakJIT1Y0SldQbjNyRTY5Y3R6RXdOSXB5dkw4OFFLTU5pRVdpTE1NZ2l1Sk1vRU51Rm0yX05QVEd2SXhnZ3hxQU00TkRKMkhXUHRtbldYSXROY1ZnOUI5ZW9RTkxNV0xzYWZIOTNvMm9wZ01HMjZ0LThza3dZdljSAd4BQVVfeXFMT0pTVEJ1VktZVFpKTTAxNFVTMDdhZzNNc0dxWXlQNmNlV19zTnVOWFh5eGItNDd5VG1qN29jOWhpOTg2ZGRzSEg4eXdUZHhMZEhqbXEycEpTNXF1UGk3WlRKVkJIcUNiX1BwekVWYXNrUzhhRmVxNTBVYlNXVV91cExBb0E2bjVKbzUzVnI5YklGV2ZXTTdPQXNFQldOOEtUbTJjMmtZQXprUU5uOVkyZ2VYRU5uT3RxUmxIaHZ5QlpCMmZ4bzNCYy1kRzFVWnZiWkFNSnZ2d09VdHZQOHNn?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEJUNlhNaTJPZzFxWTZidU8tUnBJcFpRazQzMlRoMmZnZHUtaUN5NGlyMGJaV01VblJaZ2dBV3UxdzdXMmJxLTVJVUN6aVFQVWRkXzk2c1pETXJHUGd0Mk4zem5TMW9NZ2tSRWtpMEJ3VFRYOHpTN2Y5RVRzWktrbjU0WEptSTU3ZEd4b1NWclNRYkNSRWFJXzJpRFhwNGdlc1YybU5QNFgtNHJuRFFXSG5VajBBaEHSAbwBQVVfeXFMUFIyOUtDWW9BM1UtYXZHN01KOTYwbm1VNlc2YlRxcjg5VTFVM0ZfVHdiajZWNm5uYXNfanpvbXBQTkpuR1R2RkQzRFF6bU9Jc3ZKUC1KSVdJbmhXV0MxODBUZVg0eWVuM1ozVXY5TWpIc2s5VEluV2huU1VGbGxfRUVBOTJZdmh1RnN0b2l6eVNoMzF3Vnlsc2xMMi1CdmlYOG1TNmpzbTBBUDBOZkxvVDk1Tk1SQndqUVZtUWI?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlsbzlORnZJS3lzYU50Q2I1LVpBSWVUejR1WWhjXzAzSmk2anZ5M2U3SWRveFV1SnNsWXlGRlp6dHpianl1YW5nT2tYNXg1TW1zekJhWHNTZXZzb0tzSFNBZjJlTGNDVW13N2loMS1lNjNqM0tGUm5nTjF3Rzk5X0pXZlZ6WEs0LWtFbzc3czBnNnJHRGh5TzJHWmw5b2pvajU2bnJ1SVVaY1JMU29TdlpnMzFaRjZwNHNnZTh2OGdZWFhRSG1PZ0RNSGxsSG_SAdQBQVVfeXFMTTZpQ2k4eUlPS1g4RUcwSWlmU0ZBcTJMUEZJVzFnTk1jNnhwQk8tdXlJVE9oS2h0eHpkdmJIMlpfUkV0Zlpva0VpYkFfQ0k0azAzWnJBczlsX3VwTXlpTk9QX1Awa1RqUzdMeUdKTkdub3ZnRzFRMm9QMkwzNkNrV0VPQWVwT3NkM0l1LVlnN1dpOGgwX2xjYkpreWJfRkVBcExQc2dTcWRyTVZkSURqRnpFcjRqRW5rczRVMTl3cGVlVUxCNGNkTEx4bWp4TGl2TnNZREM?oc=5"
+        },
+        {
+          "outlet": "IGN India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmtqeEJEZUpLZ29nbjhTN25JOWhmMkJKVktoOFJ6UDNFSmxwVk9ZbVFkbHp3T0t4bDg3VjVjeG9rZlZfUld4aG5NWjlYNGpBWjBPd3hQdWZ2Zk4tczVoaFVuX0ZWaHlVNVFmdTluMi1lSmdYMkFYbmZYbkVQYWlvQVJLSnNSZw?oc=5"
+        },
+        {
+          "outlet": "IGN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejhSYzVyMm56TlIwTTV4QnJNejRXNEFscGJTZlJQcjR1UTdaVEJheHBPLWh0UFlzRWMwS25USUJyS2dtWGJLQ0hpVnBlNzhaZ043VEZmdE5BTjFKUzJCRFExUlBtMUtiUk05OHpYRlJsY3NZWlE2RWludFJyMEpDOA?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 03:02 AM IST",
+      "brief": "Shikaari Season 3 Teaser​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​. Covered by 3 outlets, including The Times of India and IGN India.",
+      "image": "images/shikaari-season-3-teaser-the-times-of-india.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "bob-iger-bids-adieu-to-disney-as-he-steps-down-from-board-fi",
@@ -1988,7 +1686,8 @@
       "published_at_ist": "01 Jan 2027, 02:51 AM IST",
       "brief": "Bob Iger Bids Adieu to Disney as He Steps Down From Board: “Filled With Gratitude and Optimism”. Covered by The Hollywood Reporter and Deadline.",
       "image": "images/bob-iger-bids-adieu-to-disney-as-he-steps-down-from-board-fi.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "everton-to-open-talks-with-espanyol-striker-fernandez",
@@ -2048,13 +1747,33 @@
           "outlet": "Sky News Entertainment",
           "type": "news",
           "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+        },
+        {
+          "outlet": "Metro.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjBkYmp6NnRUMDVqLTlRTEdSbnh5b2VDVk8wT0FZaFZMV1NCNFFiMnZJOUtpcEd6Y2ZWQVVzeVNTR1Y4emxMYnJRM2ZyeXZaSTdPclhQbml4OUxaMHFvX3hPeEpOdHpqUEZpZlEwREJGX2Y3eTU2ZWhUOEl2YjZyMkcycndwbVZ0Z3FXUHNqOUhSalplcGRSbm9XQVp0UloyLXc?oc=5"
+        },
+        {
+          "outlet": "Rayo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEhvbWhUNjUtS0trSHRBYVNmSWwxYm9QZUN3ejFtR2xpc2hJUmpCbno4MUhjMkFhYjkzRDFUbWxQaHZJTXpfQ0FwOFR1bC16Q0dvdGVoWnNUNFhTR0FvMDJiTUhYWFQ1QzhiZGpkN3p4YXRWNmh1cm9SSjNjcXV2R2szcVBkMm9vWHhRbGRqZkNUTGlpZ1VZLURWRXFncDFKU0dBUnFWeEFvVWJZamlOSw?oc=5"
+        },
+        {
+          "outlet": "PinkNews",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3pMS21PSUpwNlJYX25oRVZ1N29yT3VsNkVNZ3RuQ3RvN04xMDNBM0gyVWgyNTR3R29vRldLVW1Fd1NmeVVkRzZnQmFRcURNT2x2ZTlhcC1Od0F5bVFwcHZua2hVQjVhWFlIMHNmUnR3bS0zcDVkLWFwMXZYMGNaaHFadzFJU1VBdklCSkRuQ0o?oc=5"
+        },
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYS1taVc5YlprVkQ3V0ZPTTJwOE1ZeWdtTGRFQmI5UnZuNnhXOVpZd0NFMnBnTjBjcVVkbW1IaUlubjJWaFdKRzRUU3pvOFZ2RkVBTjRjSU16WGZRX2dyc2RkazRjZ3lmdEQ5cGVGZUhyS0tmVFlZcjNlV1NHSmZJNk8tZjdIbnJNUDR3dkFfUTRPQUtqUGlrQU5BcWpDWXRmamg5RUFPRQ?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 11:42 PM IST",
-      "brief": "New Year Honours 2027: Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead list. Covered by 3 outlets, including BBC and BBC Entertainment & Arts.",
+      "brief": "New Year Honours 2027: Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead list. Covered by 7 outlets, including BBC and BBC Entertainment & Arts.",
       "image": "images/new-year-honours-2027-wallace-gromit-s-nick-park-strictly-s-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -2077,28 +1796,54 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdmN6UHZxV1hvTDZhazJTd2RVM3ptdWwzWEdTT2FXdW91U1dlZzI4c2xFRjRoQUZ3OVRpdWdNcUhuQWdfTzhaMnVqQllPa2FjeDNsaVVieWgwSjNMM0FaS3cxWDR2UkZWa1NseA?oc=5"
         },
         {
-          "outlet": "Demokratis.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZWHJwbmxtTy1nZ1hXWGhyMzJuNTcwMHJCRDV3cVd1RWZCOU1ubDBrR0pUTkV3ZUU0YmlXT2NZTnQzVFNDek0tVTV1TkMyWktIak5MX1lqUGQzczZ4Y09UT0ZQdzliVDRW?oc=5"
-        },
-        {
           "outlet": "cwibc.co.id",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04cU9xRGoxdXpIc2x5dlYxcXl1UWs5bEJHRTFtZ3VtaW9vNXBGckM5eU94YkdkLWhUTGZ2R0d3eU8xb3Vtc2RPSmpsUnByTFFzSGVkdG1COXpaRVF4UXc?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "31 Dec 2026, 10:50 PM IST",
-      "brief": "BBC and Channel 4 Set New Years Eve 2026 TV Lineup. Covered by 3 outlets, including BeritaJejaring.co.id and Demokratis.co.id.",
+      "brief": "BBC and Channel 4 Set New Years Eve 2026 TV Lineup. Covered by BeritaJejaring.co.id and cwibc.co.id.",
       "image": "images/bbc-and-channel-4-set-new-years-eve-2026-tv-lineup-beritajej.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "dowman-signs-first-professional-arsenal-contract-after-turni",
-      "headline": "Dowman signs first professional Arsenal contract after turning 17",
+      "id": "real-madrid-agree-deal-with-man-utd-to-sign-16-year-old-jj-g",
+      "headline": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "sport",
+      "topics": [
+        "sport"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Sky Sports",
+          "type": "news",
+          "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 09:58 PM IST",
+      "brief": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel. Covered by BBC Sport and Sky Sports.",
+      "image": "images/real-madrid-agree-deal-with-man-utd-to-sign-16-year-old-jj-g.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "arsenal-s-dowman-signs-first-professional-contract",
+      "headline": "Arsenal's Dowman signs first professional contract",
       "summary": "",
       "date": "2026-12-31",
       "region": "UK",
@@ -2122,21 +1867,16 @@
           "outlet": "BBC Sport",
           "type": "news",
           "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Sky Sports",
-          "type": "news",
-          "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "31 Dec 2026, 07:30 PM IST",
-      "brief": "Dowman signs first professional Arsenal contract after turning 17. Covered by BBC Sport and Sky Sports.",
-      "image": "images/dowman-signs-first-professional-arsenal-contract-after-turni.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Arsenal's Dowman signs first professional contract. Covered by BBC Sport and Sky Sports.",
+      "image_credit": "BBC Sport",
+      "image": "images/arsenal-s-dowman-signs-first-professional-contract.jpg",
+      "image_kind": "photo"
     }
   ]
 }
